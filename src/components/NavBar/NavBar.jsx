@@ -19,12 +19,11 @@ function NavBar() {
         <li className='pi_opensans'><a href='#Comunidade'>Comunidade</a></li>
         <li className='pi_opensans'><a href='#SobreNos'>Sobre Nós</a></li>
       </ul>
-      <div className='app_user_center'>
+      <div className='app_navbar_usercenter'>
         {/* colocar aqui o icon do user e linkar a central do usuario */}
         <a href=''><img src='' alt='User' /></a>
         {/* o login e registro do user, ainda nao fiz essa parte mas o botao vai levar p la */}
-        <button className='app_navbar_btn'><a href=''>Logar</a></button>
-        <button className='app_navbar_btn'><a href=''>Registrar</a></button>
+        <button className='app_navbar_login'><a href=''>Logar / Registrar</a></button>
       </div>
 
     </nav>
