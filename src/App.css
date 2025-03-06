@@ -1,38 +1,41 @@
-.App {
-  text-align: center;
+/* padding */
+.section_padding {
+  padding: 4rem 6rem;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+;flex_center {
+  display:flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: center;
+}
+/* bg do aplicativo*/
+.app_bg {
+  background-color: #030000;
+  background-size: cover;
+}
+/* config pra botao */
+.app_btn {
+  border-radius: 25px; 
+  min-height: 50px; 
+  max-height: 50px;
+  min-width: 120px; 
+  width: fit-content; 
+  padding: 0 20px; 
+  font-weight: bold; 
+  text-align: center; 
+  background-color: #4400ff; 
+  color: white; 
+  border: none; 
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease; /* transicao do btn */
 }
 
-.App-link {
-  color: #61dafb;
+/* Efeito ao passar o mouse sobre o botão */
+.app_btn:hover {
+  background-color: #000000; 
+  transform: translateY(-3px); 
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Efeito ao clicar no botão */
+.app_btn:active {
+  transform: translateY(0);
 }
