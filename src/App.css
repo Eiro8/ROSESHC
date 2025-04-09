@@ -3,7 +3,7 @@
   padding: 4rem 6rem;
 }
 
-;flex_center {
+.flex_center {
   display:flex;
   justify-content: center;
   align-items: center;
@@ -38,4 +38,12 @@
 /* Efeito ao clicar no botão */
 .app_btn:active {
   transform: translateY(0);
+}
+
+/* app_wrapper*/
+.app_wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
 }

@@ -1,50 +1,92 @@
 /* div da nabar sla pq to comentando isso obv q é a navbar wtf bomboclat*/
 .app_navbar {
+    background-color: var(--color-preto);
+    color: var(--color-cinzac);
     width: 100%;
-    height: 15vh;
+    height: 10vh;
     min-height: 40px;
     display: flex;
     flex-direction: row;
-    border: 2px solid white;
     position:static;
     justify-content: space-between;
     align-items: center;
-}
+} 
 /* div da logo */
 .app_navbar-logo {
-    border: 2px solid red;
-    width: 10%;
+    width: fit-content;
     height: 100%;
     justify-content: flex-start;
 }
-/* a logo, autoexplicativo lol*/
 .app_navbar-logo .logo {
     height: 100%;
     min-height: 30px;
 }
-/* div da barra de links da navbar */
 .app_navbar-links {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style-type: none;
+    max-width: fit-content;
+}
+
+.app_navbar-links li{
+    margin: 0 1rem;
+    cursor: pointer;
+}
+.app_navbar-links li:hover{
+    color: var(--color-branco);
+    transition-duration: 0.4s;
+    border-bottom: solid 1px var(--color-roses);
+}
+.app_navbar-login{
+    height: 100%;
+    width: fit-content;
     align-items: center;
     justify-content: center;
     display: flex;
-    gap: 2%;
-   width: 60%;
-   height: 100%;
-   border: 2px solid green;
+    width: fit-content;
+    border: 3px aqua solid;
 }
-/* div do login registro e user*/
-.app_navbar_usercenter {
-    height: 100%;
-    align-items: center;
-    display: flex;
+/* animacao tosca  do login, repeti sla pq*/
+.app_navbar-login:hover{
+    color: var(--color-branco);
+    transition-duration: 0.4s;
+    border-bottom: solid 1px var(--color-roses);
+}
+/* o hamburguer, vai ter todos os links dentro dele*/
+.app_navbar-smallscreen {
+    display: none;
+}
+/* o overlay da navbar, configurando os elementos dentro do hamburger */
+.app_navbar-smallscreen-overlay {
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: 0;
     width: 20%;
-    justify-content: flex-end;
-    gap: 20%;
-    border: 2px solid yellow;
+    height: 100%;
+    background: var(--color-roses);
+    transition: 0.5s ease;
+    z-index: 5;
 }
-/* o botao da navbar*/
-.app_user_center .app_navbar_login {
-    margin-right: 25%;
+.app_navbar-smallscreen-overlay .overlay_close {
+    font-size: 27px;
+    color: var(--color-branco);
+    cursor: pointer;
+    position: absolute;
+    top: 20px;
+    right: 20px;
 }
 
 
+@media screen and (max-width:1150px) {
+    .app_navbar-links{
+        display: none;
+    }
+
+    .app_navbar-smallscreen {
+        display: flex;
+    }
+    
+}
