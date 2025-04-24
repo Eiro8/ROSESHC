@@ -29,8 +29,6 @@ const NavBar = () => {
 
         <div className='app_navbar-smallscreen'>
           <GiHamburgerMenu color='#fff' fontSize={27} onClick={() => setToggleMenu(true)}/>
-           
-           
            {toggleMenu && (
             <div className='app_navbar-smallscreen_overlay flex__center slide-bottom'>
               <GiHamburgerMenu color='#fff' fontSize={27} onClick={() => setToggleMenu(false)}/>
@@ -44,7 +42,7 @@ const NavBar = () => {
               </ul>
             </div>
            )}
-        </div>
+        </div> 
 
 
         
