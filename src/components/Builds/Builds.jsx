@@ -5,9 +5,9 @@ import { IoMdArrowDropleft } from "react-icons/io";
 import { IoMdContact } from "react-icons/io";
 import imagemTeste from '../../assets/RosesArt.jpg'; // quando for adicionar imagens, substituir essa imagem test nas builds
 
-const delay = 5000;
-
 function Builds() {
+
+
 
 
   const carroselRef = useRef(null);
