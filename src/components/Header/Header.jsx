@@ -9,7 +9,7 @@ function Header() {
     <div className='app_header'>
       <div className='app_header-background'>
         <div className='app_header-text'>
-          <text className='app_header-Title texto'>E aí? Oque deseja fazer?</text></div>
+          <p className='app_header-Title texto'>E aí? Oque deseja fazer?</p></div>
         <div className='app_header-button'>
         <a href='#Comunidade'><button className='app_header-Button button texto'>Ver Comunidade</button></a>
           <a href='#Builder'><button className='app_header-Button button texto'>Montar PC</button></a>

@@ -1,10 +1,37 @@
 .app_build-Box {
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    justify-content: center;
+    background-color: var(--color-preto);
+    width: 100%;
+    align-items: center;
+}
+
+.app_build {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    justify-content: center;
+    background-color: var(--color-preto);
+}
+.app_build-Box_Titulo{
+    font-size: 4em;
+    color: var(--color-roses);
+}
+.app_build-titulo {
+    width: 100%;
+}
+
+.app_build-Carrosel_Box {
     position: relative;
     width: 100%;
-    height: 30vh;
-    overflow: hidden;
-    display: flex;
+    overflow-y: hidden;
     background-color: var(--color-preto);
+    display: flex;
     gap: 30px;
 }
 
@@ -14,9 +41,9 @@
     transform: translateY(-50%);
     z-index: 2;
     cursor: pointer;
-    background: black;
+    background: var(--color-preto);
     border-radius: 100px;
-    
+
 }
 
 .arrow:hover {
@@ -36,20 +63,23 @@
     display: flex;
     scroll-behavior: smooth;
     gap: 20px;
-    height: 100%;
-    padding: 20px;
+    height: 30vh;
+    padding: 40px;
+
     -ms-overflow-style: none;
     scrollbar-width: none;
     overflow-x: auto;
-    white-space:nowrap;
+    white-space: nowrap;
+    overflow-y: hidden;
 }
-.app_build-Carrosel ::-webkit-scrollbar{
+
+.app_build-Carrosel ::-webkit-scrollbar {
     display: none;
 }
 
 .app_build {
-    min-width: 300px;
-    max-width: 500px;
+    max-height: 25vh;
+    width: 25%;
     display: flex;
     flex-direction: column;
     flex-shrink: 0;
@@ -61,50 +91,88 @@
     overflow: hidden;
     position: relative;
 }
-.app_build-User{
+
+.app_build-User {
     display: flex;
     gap: 15px;
-    border-bottom: 1px solid black;
+    border-bottom: 1px solid var(--color-preto);
 }
-.app_build-Descricao{
+
+.app_build-Descricao {
     max-width: 100%;
-    overflow-y: hidden;
-    text-overflow: ellipsis;
-    white-space: wrap;
+    overflow: hidden;         /* Esconde o que passa */
+    text-overflow: ellipsis;  /* Adiciona "..." */
+    /*white-space: nowrap;       Fica tudo em uma linha só */
     font-size: 15px;
     font-weight: bold;
 }
-.app_build-AD{
-    min-width: 300px;
-    max-width: 500px;
-    display: flex;
-    flex-direction: column;
-    font-size: 1em;
-    flex-shrink: 0;
-    background: var(--color-branco);
-    padding: 10px;
-    border-radius: 8px;
+
+.app_build-link_box {
     position: relative;
-    font-weight: bold;
-    white-space: wrap;
-    overflow-x: hidden;
-    justify-content: space-between;
-    align-items: center;
-}
-.app_build-AD button{
-    height: 40px;
-    font-size: 1em;
-}
-.app_build-ad-data{
     display: flex;
-    flex-direction: column;
-    align-items: center;
+    justify-content: center;
+    background-color: var(--color-preto);
 }
 
-@media screen and (max-width:1000px){
+.app_build-link_box button {
+    
+    font-size: 1.5em;
+    justify-content: center;
+
+}
+@media screen and ( max-width:1280px){
     .app_build{
-        max-width: 100px;
+        width: 40%;
+    }
+}
+@media screen and (max-width:1024px){
+    .app_build-Box_Titulo{
+        font-size: 2em;
     }
 
+    .app_build-Carrosel{
+        height: 100%;
+        width: 100%;
+    }
+    .app_build-Descricao{
+        display: none;
+    }
+    .app_build-review{
+        justify-content: space-between;
+    }
+    .app_build-Box{
+        height:100%;
+    }
+    .app_build {
+        height: 100%;
+        justify-content: start;
+    }
+
+    .app_build-link_box{
+        height: 15%;
+    }
+
+}
+@media screen and (max-width:768px){
     
+    .app_build-Descricao{
+        white-space: nowrap;
+    }
+}
+@media screen and (max-width:480px) {
+    .app_build{
+        width: 70%;
+        height: 50vh;
+    }
+    .app_build-Box_Titulo{
+        font-size: 2em;
+    }
+    .app_build-Carrosel{
+        height: 100%;
+    }
+    .app_build-Descricao{
+        display: none;
+    }
+
+
 }
