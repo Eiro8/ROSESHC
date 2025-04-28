@@ -1,0 +1,77 @@
+.app_build-Box {
+    position: relative;
+    width: 100%;
+    height: 30vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-preto);
+}
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    cursor: pointer;
+}
+
+.arrow:hover {
+    background-color: rgba(100, 100, 100, 70%);
+    border-radius: 100px;
+    transition: .5s ease;
+}
+
+.arrow.left {
+    left: 10px;
+}
+
+.arrow.right {
+    right: 10px;
+}
+
+.app_build-Carrosel {
+    display: flex;
+    overflow-x: auto;
+    /* ou controlar via JS/transform */
+    scroll-behavior: smooth;
+    /* suave */
+    gap: 20px;
+    height: 100%;
+    padding: 20px;
+}
+
+.app_build {
+    min-width: 400px;
+    max-width: 500px;
+    display: grid;
+    grid-row: 10% 10% 10% 70% ;
+    flex-shrink: 0;
+    background: var(--color-branco);
+    padding: 10px;
+    border-radius: 8px;
+    justify-content: space-between;
+    font-size: 10px;
+    overflow-y: hidden;
+}
+.app_build-User{
+    display: flex;
+    gap: 15px;
+    border-bottom: 1px solid black;
+}
+
+.app_build-Descricao{
+    overflow-x: hidden;
+    text-overflow: ellipsis;
+    white-space: wrap;
+    font-size: 15px;
+    font-weight: bold;
+}
+@media screen and (max-width:1000px){
+    .app_build{
+        max-width: 100px;
+    }
+
+    
+}
