@@ -1,8 +1,10 @@
 /* a fonte da pag*/
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Cal+Sans&family=New+Amsterdam&family=Offside&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
 
+
+/* cores da pag*/
 :root {
-  --font-base: 'Cormorant Upright', serif;
+  --font-base: 'New Amsterdam', sans-serif;
   --font-alt: 'Open Sans', sans-serif;
   
   --color-gold: #D4AF37;
@@ -56,4 +58,37 @@ a {
     -webkit-transform: translateY(0);
             transform: translateY(0);
   }
+}
+.button{
+  background-color: #ffffff; /* fundo branco */
+  color: #000000;            /* texto preto */
+  border: none;              
+  padding: 10px 20px;        /* espaço interno (padding) */
+  border-radius: 8px;        /* bordas arredondadas suaves */
+  font-size: 16px;           /* tamanho da fonte */
+  cursor: pointer;           /* cursor de mãozinha */
+  transition: all 0.5s ease; /* animação suave */
+  font-weight: 500;          /* fonte levemente mais forte */
+}
+
+.button:hover{
+  background-color: var(--color-roses); /* muda um pouco o fundo no hover */
+  transform: scale(1.05);    /* dá uma leve aumentada */
+
+}
+.texto{
+  font-size: 2em;
+  font-family: var(--font-base);
+  white-space: nowrap;
+  line-height: 1.6;
+  font-weight: 400;      /* peso de fonte normal */
+  letter-spacing: 0.5px
+}
+.texto-title{
+  font-size: 1.5em;
+  justify-content: start;
+  text-align: center;
+  color: var(--color-roses);
+  border-bottom: solid 1px white;
+  white-space: nowrap;
 }

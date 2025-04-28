@@ -41,12 +41,12 @@ const NavBar = () => {
       </div>
       {/* Links da Navbar, vao levar o usuario pra cada parte da pag */}
       <ul className='app_navbar-links'>
-        <li className='pi_opensans'><a href='#Builds'>Builds</a></li>
-        <li className='pi_opensans'><a href='#Assistente'>Assistente</a></li>
-        <li className='pi_opensans'><a href='#Noticias'>Noticias</a></li>
-        <li className='pi_opensans'><a href='#Comunidade'>Comunidade</a></li>
+        <li className='texto'><a href='#Builds'>Builds</a></li>
+        <li className='texto'><a href='#Assistente'>Assistente</a></li>
+        <li className='texto'><a href='#Noticias'>Noticias</a></li>
+        <li className='texto'><a href='#Comunidade'>Comunidade</a></li>
         {/*<
-          li className='pi_opensans'><a href='#Ofertas'>Ofertas</a></li>
+          li className='texto'><a href='#Ofertas'>Ofertas</a></li>
           */}
       </ul>
       {/* div da navbar pra quando se esta em um dispositivo de tela menor, configurado no css pra apresentar o GiHamburger ao inves dos links conforme o tamanho da tela */}
@@ -58,15 +58,15 @@ const NavBar = () => {
             <IoMdClose className='overlay_close' color='#fff' fontSize={27} onClick={() => setToggleMenu(false)} />
             <ul className='app_navbar-smallscreen-links'>
               <a href='#Home'><img src={RosesICON} alt='RosesHClub' className='logo'/></a>
-              <li className='pi_opensans-title'>Categorias</li>
-              <li className='pi_opensans'><a href='#Builds'>Builds</a></li>
-              <li className='pi_opensans'><a href='#Assistente'>Assistente</a></li>
-              <li className='pi_opensans'><a href='#Noticias'>Noticias</a></li>
-              <li className='pi_opensans'><a href='#Comunidade'>Comunidade</a></li>
-              {/*<li className='pi_opensans'><a href='#Ofertas'>Ofertas</a></li>*/}
-              <li className='pi_opensans-title'>Ajuda e Informações</li>
-              <li className='pi_opensans'><a href="#Conta">Minha Conta</a></li>
-              <li className='pi_opensans'><a href='#SobreNos'>Sobre Nós</a></li>
+              <li className='texto texto-title'>Categorias</li>
+              <li className='texto'><a href='#Builds'>Builds</a></li>
+              <li className='texto'><a href='#Assistente'>Assistente</a></li>
+              <li className='texto'><a href='#Noticias'>Noticias</a></li>
+              <li className='texto'><a href='#Comunidade'>Comunidade</a></li>
+              {/*<li className='texto'><a href='#Ofertas'>Ofertas</a></li>*/}
+              <li className='texto-title texto'>Ajuda e Informações</li>
+              <li className='texto'><a href="#Conta">Minha Conta</a></li>
+              <li className='texto'><a href='#SobreNos'>Sobre Nós</a></li>
 
             </ul>
           </div>
@@ -83,7 +83,7 @@ const NavBar = () => {
             <IoMdClose color='#fff' fontSize={27} onClick={FechaPesquisa} /> {/* pra fechar a pesquisa */}
             <input
               type='text'
-              placeholder='Pesquisar...'
+              placeholder='  Pesquisar...'
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)} // para atualizar input conforme o user digita
             />
@@ -105,7 +105,7 @@ const NavBar = () => {
               </a>
             ) : (
               // Se não está logado, mostra Logar | Registrar
-              <div className="app_navbar-login">
+              <div className='app_navbar-login texto'>
                 <a href="#login" style={{ marginRight: '10px', color: '#fff' }}>Logar | Registrar</a> 
               </div>
             )}

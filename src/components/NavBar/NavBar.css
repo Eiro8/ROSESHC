@@ -13,9 +13,6 @@
 svg {
     cursor: pointer;
 }
-.pi_opensans-title{
-    white-space: nowrap;
-}
 /* div da logo */
 .app_navbar-logo {
     width: fit-content;
@@ -56,6 +53,10 @@ svg {
         gap: 10px;
         width: 100%;
         padding: 15px;
+}
+.app_navbar-search{
+    display: flex;
+    align-items: center;
 }
 .app_navbar-search-box{
     display: flex;
@@ -106,9 +107,16 @@ svg {
     overflow-x: hidden;
     padding: 15px;    
 }
+.app_navbar-smallscreen_overlay ul li{
+    font-size: large;
+    width: 100%;
+    
+
+
+}
 /* o hamburger do overlay.*/
 .app_navbar-smallscreen_overlay .overlay_close {
-    font-size: 30px;
+    font-size: 2em;
     cursor: pointer;
     color: var(--color-branco);
     position: absolute;
@@ -123,23 +131,8 @@ svg {
     flex-direction: column;
     gap: 40px;
 }
-/* estilizacao dos intens do smallscreen ( obviamente os li's*/
-.app_navbar-smallscreen-links .pi_opensans-title{
-    font-size: 1.5em;
-    justify-content: start;
-    text-align: center;
-    color: var(--color-roses);
-    border-bottom: solid 1px white;
-}
-.app_navbar-smallscreen-links .pi_opensans{
-    
-    color: var(--color-branco);
-    font-size: 1.5em;
-    font-family: var(--font-base);
-    white-space: nowrap;
-}
 /* animacao hover dos intens do smallscreen ( obviamente os li's*/
-.app_navbar-smallscreen-links .pi_opensans :hover{
+.app_navbar-smallscreen-links .texto :hover{
     border-bottom: 1px solid var(--color-roses);
     color: var(--color-cinzac);
     transition: .5s ease;
@@ -167,9 +160,6 @@ svg {
         width: 30%;
 
     }
-    .app_navbar-smallscreen_overlay ul li{
-        font-size: small;
-    }
     .app_navbar-smallscreen-links img{
         width: 70px;
     }
@@ -178,6 +168,7 @@ svg {
     }
 
 }
+
 @media screen and (max-width: 650px) {
     .app_navbar {
         padding: 1rem;
@@ -191,9 +182,6 @@ svg {
     .app_navbar-smallscreen_overlay{
         width: 40%;
 
-    }
-    .app_navbar-smallscreen_overlay ul li{
-        font-size:medium;
     }
     .app_navbar-smallscreen-links img{
         width: 70px;
