@@ -1,5 +1,6 @@
+/* div geral das builds*/
 .app_build-Box {
-    height: 50vh;
+    height: fit-content;
     display: flex;
     flex-direction: column;
     padding: 10px;
@@ -9,32 +10,114 @@
     align-items: center;
 }
 
-.app_build {
-    height: 100%;
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    padding: 10px;
-    justify-content: center;
-    background-color: var(--color-preto);
-}
+/*titulo da div*/
 .app_build-Box_Titulo{
     font-size: 4em;
     color: var(--color-roses);
 }
-.app_build-titulo {
-    width: 100%;
-}
-
+/*wrapper da div app_build-Carrossel*/
 .app_build-Carrosel_Box {
     position: relative;
     width: 100%;
+    height: fit-content;
     overflow-y: hidden;
+    justify-content: space-evenly;
     background-color: var(--color-preto);
     display: flex;
     gap: 30px;
 }
+/*secao ver mais das builds*/
+.app_build-link_box {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    background-color: var(--color-preto);
+}
+/*estilizacao botao da secao ver mais*/
+.app_build-link_box button {
+    
+    font-size: 1.5em;
+    justify-content: center;
 
+}
+/*carrossel de builds*/
+.app_build-Carrosel {
+    display: flex;
+    scroll-behavior: smooth;
+    gap: 20px;
+    height: 40vh;
+    min-height: fit-content;
+    width: 100%;
+    padding: 40px;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    overflow-x: auto;
+    white-space: nowrap;
+    overflow-y: hidden;
+}
+/* remocao do scrollbar do carrossel*/
+.app_build-Carrosel ::-webkit-scrollbar {
+    display: none;
+}
+
+/*div que representa a build, o wrapper da build*/
+.app_build {
+    height: fit-content;
+    width: 40%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    padding: 20px;
+    gap: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    background-color: var(--color-branco);
+    
+}
+/*div que representa a parte User ( fotoUser e nomeUser ) */
+.app_build .app_build-User {
+    display: flex;
+    gap: 15px;
+    border-bottom: 1px solid var(--color-preto);
+    align-items: center;
+}
+/*div que representa a parte review, titulo,descricao,preco imagem*/
+.app_build .app_build-review{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    gap: 20px;
+    height: 100%;
+}
+/* representa a imagem da build*/
+.app_build-review .app_build-img img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+/*representa o wrapper das informacoes da build, titulo, desricao,preco*/
+.app_build-review .app_build-info_wrapper{
+    justify-content: space-between;
+}
+/*o titulo da build alterar aqui caso ache que ta mto grande*/
+.app_build-titulo {
+    width: 100%;
+}
+/*descricao, comentario da build, logo abaixo do titulo*/
+.app_build-Descricao {
+    max-width: 100%;
+    overflow: hidden; 
+    white-space: normal;   
+    text-overflow: ellipsis;  
+    font-size: 15px;
+    font-weight: bold;
+}
+/* wrapper dos anuncios :3 ( tenho que pagar contas ) */
+.app_build .anuncio img{
+    height: 100%;
+}
+/*classe que representa as setas de ir e voltar*/
 .arrow {
     position: absolute;
     top: 50%;
@@ -43,136 +126,76 @@
     cursor: pointer;
     background: var(--color-preto);
     border-radius: 100px;
-
-}
-
-.arrow:hover {
-    background-color: var(--color-roses);
     transition: .5s ease;
 }
+/*estilizacao das arrows*/
+.arrow:hover {
+    background-color: var(--color-roses);
 
+}
+/* movi ambas left e right para nao grudarem na borda da pag, ja que sao absolute*/
 .arrow.left {
     left: 10px;
 }
-
 .arrow.right {
     right: 10px;
 }
+/*--------------------------------------*/
+/*MEDIAS*/
 
-.app_build-Carrosel {
-    display: flex;
-    scroll-behavior: smooth;
-    gap: 20px;
-    height: 30vh;
-    padding: 40px;
 
-    -ms-overflow-style: none;
-    scrollbar-width: none;
-    overflow-x: auto;
-    white-space: nowrap;
-    overflow-y: hidden;
-}
-
-.app_build-Carrosel ::-webkit-scrollbar {
-    display: none;
-}
-
-.app_build {
-    max-height: 25vh;
-    width: 25%;
-    display: flex;
-    flex-direction: column;
-    flex-shrink: 0;
-    background: var(--color-branco);
-    padding: 10px;
-    border-radius: 8px;
-    font-size: 10px;
-    gap: 20px;
-    overflow: hidden;
-    position: relative;
-}
-
-.app_build-User {
-    display: flex;
-    gap: 15px;
-    border-bottom: 1px solid var(--color-preto);
-}
-
-.app_build-Descricao {
-    max-width: 100%;
-    overflow: hidden;         /* Esconde o que passa */
-    text-overflow: ellipsis;  /* Adiciona "..." */
-    /*white-space: nowrap;       Fica tudo em uma linha só */
-    font-size: 15px;
-    font-weight: bold;
-}
-
-.app_build-link_box {
-    position: relative;
-    display: flex;
-    justify-content: center;
-    background-color: var(--color-preto);
-}
-
-.app_build-link_box button {
-    
-    font-size: 1.5em;
-    justify-content: center;
-
-}
 @media screen and ( max-width:1280px){
     .app_build{
-        width: 40%;
+        width: fit-content;
+        height: fit-content;
+
+    }
+    .app_build .app_build-titulo{
+        overflow-x: hidden;
+        text-overflow: ellipsis;
+    }
+    .app_build-Carrosel{
+        height: fit-content;
     }
 }
 @media screen and (max-width:1024px){
     .app_build-Box_Titulo{
         font-size: 2em;
     }
-
-    .app_build-Carrosel{
-        height: 100%;
-        width: 100%;
-    }
-    .app_build-Descricao{
-        display: none;
+    .app_build {
+        justify-content: start;
     }
     .app_build-review{
         justify-content: space-between;
     }
-    .app_build-Box{
-        height:100%;
-    }
     .app_build {
-        height: 100%;
         justify-content: start;
     }
-
-    .app_build-link_box{
-        height: 15%;
+    .app_build-Descricao{
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
     }
 
 }
 @media screen and (max-width:768px){
-    
+    .app_build{
+        width: 35vh;
+    }
     .app_build-Descricao{
         white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
     }
 }
 @media screen and (max-width:480px) {
     .app_build{
         width: 70%;
-        height: 50vh;
     }
     .app_build-Box_Titulo{
         font-size: 2em;
     }
-    .app_build-Carrosel{
-        height: 100%;
-    }
     .app_build-Descricao{
         display: none;
     }
-
-
 }
