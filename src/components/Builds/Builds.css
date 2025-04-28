@@ -4,9 +4,8 @@
     height: 30vh;
     overflow: hidden;
     display: flex;
-    align-items: center;
-    justify-content: center;
     background-color: var(--color-preto);
+    gap: 30px;
 }
 
 .arrow {
@@ -15,11 +14,13 @@
     transform: translateY(-50%);
     z-index: 2;
     cursor: pointer;
+    background: black;
+    border-radius: 100px;
+    
 }
 
 .arrow:hover {
-    background-color: rgba(100, 100, 100, 70%);
-    border-radius: 100px;
+    background-color: var(--color-roses);
     transition: .5s ease;
 }
 
@@ -33,41 +34,73 @@
 
 .app_build-Carrosel {
     display: flex;
-    overflow-x: auto;
-    /* ou controlar via JS/transform */
     scroll-behavior: smooth;
-    /* suave */
     gap: 20px;
     height: 100%;
     padding: 20px;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    overflow-x: auto;
+    white-space:nowrap;
+}
+.app_build-Carrosel ::-webkit-scrollbar{
+    display: none;
 }
 
 .app_build {
-    min-width: 400px;
+    min-width: 300px;
     max-width: 500px;
-    display: grid;
-    grid-row: 10% 10% 10% 70% ;
+    display: flex;
+    flex-direction: column;
     flex-shrink: 0;
     background: var(--color-branco);
     padding: 10px;
     border-radius: 8px;
-    justify-content: space-between;
     font-size: 10px;
-    overflow-y: hidden;
+    gap: 20px;
+    overflow: hidden;
+    position: relative;
 }
 .app_build-User{
     display: flex;
     gap: 15px;
     border-bottom: 1px solid black;
 }
-
 .app_build-Descricao{
-    overflow-x: hidden;
+    max-width: 100%;
+    overflow-y: hidden;
     text-overflow: ellipsis;
     white-space: wrap;
     font-size: 15px;
     font-weight: bold;
 }
+.app_build-AD{
+    min-width: 300px;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    font-size: 1em;
+    flex-shrink: 0;
+    background: var(--color-branco);
+    padding: 10px;
+    border-radius: 8px;
+    position: relative;
+    font-weight: bold;
+    white-space: wrap;
+    overflow-x: hidden;
+    justify-content: space-between;
+    align-items: center;
+}
+.app_build-AD button{
+    height: 40px;
+    font-size: 1em;
+}
+.app_build-ad-data{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 @media screen and (max-width:1000px){
     .app_build{
         max-width: 100px;

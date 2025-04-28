@@ -92,3 +92,11 @@ a {
   border-bottom: solid 1px white;
   white-space: nowrap;
 }
+.preco{
+  font-size: 1.5em;
+  font-family: var(--font-base);
+  white-space: nowrap;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+  color: green;
+}
