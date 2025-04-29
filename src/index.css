@@ -2,12 +2,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Cal+Sans&family=New+Amsterdam&family=Offside&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
 
 
-/* cores da pag*/
+/* configuracoes basicas da pag */
 :root {
+
+  /* fontes*/
   --font-base: 'New Amsterdam', sans-serif;
   --font-alt: 'Open Sans', sans-serif;
-  
-  --color-gold: #D4AF37;
+
+/*cores*/
   --color-preto: #000000;
   --color-cinza: #545454;
   --color-cinzametal: #2B2B2B;
@@ -15,8 +17,26 @@
   --color-branco: #FFFFFF;
   --color-roses: #8b0000;
   --color-cinzaclaro: #e0e0e0;
-
-
+  --color-dark-0: #c9c9c9;
+  --color-dark-1: #b8b8b8;
+  --color-dark-2: #828282;
+  --color-dark-3: #696969;
+  --color-dark-4: #424242;
+  --color-dark-5: #3b3b3b;
+  --color-dark-6: #2e2e2e;
+  --color-background-1: #242424;
+  --color-background-2: #1f1f1f;
+  --color-background-3: #141414;
+  --color-cinza-0: #f8f9fa;
+  --color-cinza-1: #f1f3f5;
+  --color-cinza-2: #e9ecef;
+  --color-cinza-3: #dee2e6;
+  --color-cinza-4: #ced4da;
+  --color-cinza-5: #adb5bd;
+  --color-cinza-6: #868e96;
+  --color-cinza-7: #495057;
+  --color-cinza-8: #343a40;
+  --color-cinza-9: #212529;
 }
 
 /* isso daqui altera tudo pra ficar bem colado na tela toda sem borda */
@@ -35,65 +55,80 @@ a {
 
 .slide-bottom {
   -webkit-animation: slide-bottom 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
-	animation: slide-bottom 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+  animation: slide-bottom 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
 }
 
 @-webkit-keyframes slide-bottom {
   0% {
     -webkit-transform: translateY(-25%);
-            transform: translateY(-25%);
+    transform: translateY(-25%);
   }
+
   100% {
     -webkit-transform: translateY(0);
-            transform: translateY(0);
+    transform: translateY(0);
   }
 }
 
 @keyframes slide-bottom {
   0% {
     -webkit-transform: translateY(-25%);
-            transform: translateY(-25%);
+    transform: translateY(-25%);
   }
+
   100% {
     -webkit-transform: translateY(0);
-            transform: translateY(0);
+    transform: translateY(0);
   }
 }
-.button{
-  background-color: #ffffff; /* fundo branco */
-  color: #000000;            /* texto preto */
-  border: none;              
-  padding: 10px 20px;        /* espaço interno (padding) */
-  border-radius: 8px;        /* bordas arredondadas suaves */
-  font-size: 16px;           /* tamanho da fonte */
-  cursor: pointer;           /* cursor de mãozinha */
-  transition: all 0.5s ease; /* animação suave */
-  font-weight: 500;          /* fonte levemente mais forte */
+
+.button {
+  background-color: #ffffff;
+  /* fundo branco */
+  color: #000000;
+  /* texto preto */
+  border: none;
+  padding: 10px 20px;
+  /* espaço interno (padding) */
+  border-radius: 8px;
+  /* bordas arredondadas suaves */
+  font-size: 16px;
+  /* tamanho da fonte */
+  cursor: pointer;
+  /* cursor de mãozinha */
+  transition: all 0.5s ease;
+  /* animação suave */
+  font-weight: 500;
+  /* fonte levemente mais forte */
 }
 
-.button:hover{
-  background-color: var(--color-roses); /* muda um pouco o fundo no hover */
-  transform: scale(1.05);    /* dá uma leve aumentada */
+.button:hover {
+  background-color: var(--color-roses);
+  /* muda um pouco o fundo no hover */
+  transform: scale(1.05);
+  /* dá uma leve aumentada */
 
 }
-.texto{
+
+.texto {
   font-size: 2em;
   font-family: var(--font-base);
   white-space: nowrap;
   line-height: 1.6;
-  font-weight: 400;      /* peso de fonte normal */
+  font-weight: 400;
+  /* peso de fonte normal */
   letter-spacing: 0.5px
 }
-.texto-title{
+
+.texto-title {
   font-family: var(--font-base);
   font-size: 3em;
-  justify-content: start;
-  text-align: center;
   color: var(--color-roses);
   border-bottom: solid 1px white;
   white-space: nowrap;
 }
-.preco{
+
+.preco {
   font-size: 1.5em;
   font-family: var(--font-base);
   white-space: nowrap;
