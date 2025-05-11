@@ -46,7 +46,7 @@ function Builds() {
               <div className='app_build-titulo texto'>Build pra fortnite</div>
               <div className='app_build-data texto'>Criado em: 01/05/2025</div>
             </div>
-            <div className='app_build-Descricao texto'>
+            <div className='app_build-Descricao texto-desc'>
               Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
             </div>
             <div className='app_build-Preco texto'>1.590,99 R$</div>
@@ -69,7 +69,7 @@ function Builds() {
               <div className='app_build-titulo texto'>Build pra fortnite</div>
               <div className='app_build-data texto'>Criado em: 01/05/2025</div>
             </div>
-            <div className='app_build-Descricao texto'>
+            <div className='app_build-Descricao texto-desc'>
               Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
             </div>
             <div className='app_build-Preco texto'>1.590,99 R$</div>
@@ -98,7 +98,7 @@ function Builds() {
               <div className='app_build-titulo texto'>Build pra fortnite</div>
               <div className='app_build-data texto'>Criado em: 01/05/2025</div>
             </div>
-            <div className='app_build-Descricao texto'>
+            <div className='app_build-Descricao texto-desc'>
               Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
             </div>
             <div className='app_build-Preco texto'>1.590,99 R$</div>
@@ -120,7 +120,7 @@ function Builds() {
               <div className='app_build-titulo texto'>Build pra fortnite</div>
               <div className='app_build-data texto'>Criado em: 01/05/2025</div>
             </div>
-            <div className='app_build-Descricao texto'>
+            <div className='app_build-Descricao texto-desc'>
               Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
             </div>
             <div className='app_build-Preco texto'>1.590,99 R$</div>
@@ -142,7 +142,7 @@ function Builds() {
               <div className='app_build-titulo texto'>Build pra fortnite</div>
               <div className='app_build-data texto'>Criado em: 01/05/2025</div>
             </div>
-            <div className='app_build-Descricao texto'>
+            <div className='app_build-Descricao texto-desc'>
               Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
             </div>
             <div className='app_build-Preco texto'>1.590,99 R$</div>
@@ -164,7 +164,7 @@ function Builds() {
               <div className='app_build-titulo texto'>Build pra fortnite</div>
               <div className='app_build-data texto'>Criado em: 01/05/2025</div>
             </div>
-            <div className='app_build-Descricao texto'>
+            <div className='app_build-Descricao texto-desc'>
               Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
             </div>
             <div className='app_build-Preco texto'>1.590,99 R$</div>
