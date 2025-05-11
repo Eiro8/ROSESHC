@@ -136,3 +136,33 @@ a {
   letter-spacing: 0.5px;
   color: green;
 }
+.anuncio {
+  justify-content: center;
+    max-width: 30vw;
+    background-color: var(--color-branco);
+    border-radius: 8px;
+    border: 2px solid var(--color-cinza-6);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.texto {
+  font-size: 2rem;
+  font-family: var(--font-base);
+  white-space: nowrap;
+  line-height: 1.6;
+  font-weight: 400;
+  /* peso de fonte normal */
+  letter-spacing: 0.5px
+}
+
+.texto-title {
+  font-family: var(--font-base);
+  font-size: 4rem;
+  border-bottom: solid 1px white;
+  white-space: nowrap;
+}
+
+/* >> MEDIAS QUERY << */
