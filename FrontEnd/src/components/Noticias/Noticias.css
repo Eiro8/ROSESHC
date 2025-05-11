@@ -1,6 +1,6 @@
 .app_noticias_wrapper {
     width: 100%;
-    height: 70vh; /* alterar esse no mediaquery */
+    height: 80vh; /* alterar esse no mediaquery */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -9,20 +9,25 @@
 }
 .app_noticias_wrapper .texto-title{
     color: var(--color-roses);
+
+}
+.app_noticias-dropdown_wrapper{
+    background-color: var(--color-background-1);
+    border: 2px solid var(--color-background-2);
+    height: 100%;
+    width: 80%;
+    overflow: hidden;
+    border-radius: 10px;
 }
 
 .app_noticias-dropdown {
     height: 100%;
-    background-color: var(--color-background-1);
-    border: 2px solid var(--color-background-2);
-    border-radius: 10px;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
-    overflow: hidden;
+    overflow-y: scroll;
     display: grid;
     padding: 2rem;
-    grid-template-columns: 33% 33% 33%;
+    /*grid-template-columns: 33% 33% 33%;
     grid-template-rows: 33% 33% 33%;
-    gap: 10px;
+    gap: 10px;*/
 }
 
 .app_noticias {
@@ -32,7 +37,7 @@
     border-radius: 8px;
     gap: 2%;
     width: 100%;
-    height: 100%;
+    height: 90%;
     padding: 1rem;
     background-color: var(--color-preto);
     border: 02px solid var(--color-dark-6);
@@ -67,7 +72,6 @@
 }
 
 .app_noticias-type {
-    font-weight: bold;
     color: var(--color-cinza-2)
 }
 .app_noticias-data {
@@ -81,15 +85,10 @@
 }
 .app_noticias-content-title {
     font-size: 120%;
-    font-weight: 600;
     color: var(--color-branco);
 }
 
 .app_noticias-content-subtitle {
-    font-size: 100%;
     display: -webkit-box;
     -webkit-box-orient: vertical;
-    white-space: normal;
-    overflow: hidden;
-    text-overflow: ellipsis;
 }

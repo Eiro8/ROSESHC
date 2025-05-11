@@ -8,6 +8,7 @@ function Noticias() {
       <div className='app_noticias_wrapper-title'>
         <p className='texto-title'>NOTICIAS</p>
       </div>
+      <div className='app_noticias-dropdown_wrapper'>
       <div className='app_noticias-dropdown'>
         <div className='app_noticias'>
           <div className='app_noticias-img'>
@@ -144,6 +145,7 @@ function Noticias() {
             </div>
           </div>
         </div>
+      </div>
       </div>
     </div>
   )
