@@ -120,14 +120,6 @@ a {
   letter-spacing: 0.5px
 }
 
-.texto-title {
-  font-family: var(--font-base);
-  font-size: 3em;
-  color: var(--color-roses);
-  border-bottom: solid 1px white;
-  white-space: nowrap;
-}
-
 .preco {
   font-size: 1.5em;
   font-family: var(--font-base);
@@ -161,8 +153,22 @@ a {
 .texto-title {
   font-family: var(--font-base);
   font-size: 4rem;
-  border-bottom: solid 1px white;
   white-space: nowrap;
 }
+.texto_small{
+  font-size: 2rem;
+  font-family: var(--font-base);
+  white-space: nowrap;
+  line-height: 1.6;
+  font-weight: 400;
+  /* peso de fonte normal */
+  letter-spacing: 0.5px
+}
+.texto-title_small {
+  font-family: var(--font-base);
+  font-size: 2.2rem;
+  white-space: nowrap;
+}
+
 
 /* >> MEDIAS QUERY << */

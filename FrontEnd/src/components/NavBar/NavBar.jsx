@@ -58,16 +58,15 @@ const NavBar = () => {
             <IoMdClose className='overlay_close' color='#fff' fontSize={27} onClick={() => setToggleMenu(false)} />
             <ul className='app_navbar-smallscreen-links'>
               <a href='#Home'><img src={RosesICON} alt='RosesHClub' className='logo'/></a>
-              <li className='texto texto-title'>Categorias</li>
-              <li className='texto'><a href='#Builds'>Builds</a></li>
-              <li className='texto'><a href='#Assistente'>Assistente</a></li>
-              <li className='texto'><a href='#Noticias'>Noticias</a></li>
-              <li className='texto'><a href='#Comunidade'>Comunidade</a></li>
+              <li className='texto-title_small'>Categorias</li>
+              <li className='texto_small'><a href='#Builds'>Builds</a></li>
+              <li className='texto_small'><a href='#Assistente'>Assistente</a></li>
+              <li className='texto_small'><a href='#Noticias'>Noticias</a></li>
+              <li className='texto_small'><a href='#Comunidade'>Comunidade</a></li>
               {/*<li className='texto'><a href='#Ofertas'>Ofertas</a></li>*/}
-              <li className='texto-title texto'>Ajuda e Informações</li>
-              <li className='texto'><a href="#Conta">Minha Conta</a></li>
-              <li className='texto'><a href='#SobreNos'>Sobre Nós</a></li>
-
+              <li className='texto-title_small'>Ajuda e Informações</li>
+              <li className='texto_small'><a href="#Conta">Minha Conta</a></li>
+              <li className='texto_small'><a href='#SobreNos'>Sobre Nós</a></li>
             </ul>
           </div>
         )}

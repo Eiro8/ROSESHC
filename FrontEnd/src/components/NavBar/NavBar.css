@@ -109,12 +109,9 @@ svg {
     overflow-x: hidden;
     padding: 15px;    
 }
-.app_navbar-smallscreen_overlay ul li{
-    font-size: large;
-    width: 100%;
-    
-
-
+.app_navbar-smallscreen_overlay .texto-title_small{
+    border-bottom: solid 1px var(--color-roses);
+    color: var(--color-roses);
 }
 /* o hamburger do overlay.*/
 .app_navbar-smallscreen_overlay .overlay_close {
@@ -134,7 +131,7 @@ svg {
     gap: 40px;
 }
 /* animacao hover dos intens do smallscreen ( obviamente os li's*/
-.app_navbar-smallscreen-links .texto :hover{
+.app_navbar-smallscreen-links .texto_small :hover{
     border-bottom: 1px solid var(--color-roses);
     color: var(--color-branco);
     transition: .5s ease;
@@ -160,7 +157,7 @@ svg {
     }
     
     .app_navbar-smallscreen_overlay{
-        width: 30%;
+        width: 40%;
 
     }
     .app_navbar-smallscreen-links img{
@@ -183,16 +180,11 @@ svg {
         display: none;
     }
     .app_navbar-smallscreen_overlay{
-        width: 40%;
+        width: 60%;
 
     }
     .app_navbar-smallscreen-links img{
         width: 70px;
-    }
-}
-@media screen and (max-width: 500px) {
-    .app_navbar-smallscreen_overlay{
-        width: 60%;
     }
 }
 @media screen and (max-width: 400px) {
@@ -202,6 +194,6 @@ svg {
 }
 @media screen and (max-width: 300px) {
     .app_navbar-smallscreen_overlay{
-        width: 90%;
+        width: 100%;
     }
 }

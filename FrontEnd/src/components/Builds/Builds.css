@@ -160,9 +160,6 @@
     }
 }
 @media screen and (max-width:1024px){
-    .app_build-Box_Titulo{
-        font-size: 2em;
-    }
     .app_build {
         justify-content: start;
     }
@@ -193,10 +190,17 @@
     .app_build{
         width: 70%;
     }
+
+    .app_build{
+
+    }
+
+    .app_build .app_build-Descricao{
+        display: none;
+    }
     .app_build-Box_Titulo{
         font-size: 2em;
     }
-    .app_build-Descricao{
-        display: none;
-    }
+
+
 }
