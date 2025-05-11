@@ -155,6 +155,15 @@ a {
   font-size: 4rem;
   white-space: nowrap;
 }
+.texto-desc{
+  font-family: var(--font-base);
+  font-size: 1rem;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden; 
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
 .texto_small{
   font-size: 2rem;
   font-family: var(--font-base);
@@ -169,6 +178,7 @@ a {
   font-size: 2.2rem;
   white-space: nowrap;
 }
+
 
 
 /* >> MEDIAS QUERY << */
