@@ -128,6 +128,9 @@ function Builds() {
               <button className='app_build-Button button texto'>VER BUILD</button>
             </div>
           </div>
+          <div className='anuncio'>
+            <img src={imagemTeste} alt="Anuncio" className='anuncio_img' />
+          </div>
           <div className="app_build" id='teste2'>
             <div className='app_build-img'>
               <img src={userBuild} alt='Não Conseguimos Carregar a Imagem :(' />
@@ -171,6 +174,9 @@ function Builds() {
             <div className='app_build-interact'>
               <button className='app_build-Button button texto'>VER BUILD</button>
             </div>
+          </div>
+          <div className='anuncio'>
+            <img src={imagemTeste} alt="Anuncio" className='anuncio_img' />
           </div>
         </div>
         <div className="arrow right">

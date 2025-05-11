@@ -182,3 +182,8 @@ a {
 
 
 /* >> MEDIAS QUERY << */
+@media screen and (max-width:480px){
+    .texto-title{
+      font-size: 2rem;
+    }
+}

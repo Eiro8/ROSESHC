@@ -7,6 +7,9 @@
     padding: 2rem;
     background-color: var(--color-background-3);
 }
+.app_noticias_wrapper .texto-title{
+    color: var(--color-roses);
+}
 
 .app_noticias-dropdown {
     height: 100%;
