@@ -1,6 +1,6 @@
 import React from 'react'
 import './Noticias.css'
-import imagemTeste from '../../assets/RosesArtNoBG.png'
+import imagemTeste from '../../assets/nvidia.jpg'
 
 function Noticias() {
   return (
@@ -8,144 +8,58 @@ function Noticias() {
       <div className='app_noticias_wrapper-title'>
         <p className='texto-title'>NOTICIAS</p>
       </div>
-      <div className='app_noticias-dropdown_wrapper'>
-      <div className='app_noticias-dropdown'>
+      <div className='app_noticias-grid'>
         <div className='app_noticias'>
           <div className='app_noticias-img'>
-            <img src={imagemTeste} alt='Imagem Noticia'></img>
+            <img src={imagemTeste} alt='Imagem Noticia' className='imagemNoticia'></img>
           </div>
           <div className='app_noticias-content'>
-            <div className='app_noticias-info'>
-              <div className='app_noticias-type texto'>Informacao</div>
-              <div className='app_noticias-data texto'>28/4/2025</div>
+            <div className='app_noticias-info texto_small'>
+              <div className='app_noticias-type'>
+                <p className='tagNoticia'>Mercado</p></div>
+              <div className='app_noticias-hat'>
+                <p className='hatNoticia'>NVidia em ultimo lugar!</p>
+              </div>
             </div>
-            <div className='app_noticia-content-text'>
-              <div className='app_noticias-content-title texto'>Materia Titulo</div>
-              <div className='app_noticias-content-subtitle texto'>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cupiditate, excepturi quos amet in facilis consequatur soluta fugiat voluptatem accusantium qui porro perferendis accusamus eligendi aut mollitia voluptates minus, ipsum asperiores.</div>
+            <div className='app_noticia-content-title texto-title_small'>
+              <p className='titulo'>Quais são as melhores placas de vídeo em questão de performance X preço?</p>
             </div>
           </div>
         </div>
         <div className='app_noticias'>
           <div className='app_noticias-img'>
-            <img src={imagemTeste} alt='Imagem Noticia'></img>
+            <img src={imagemTeste} alt='Imagem Noticia' className='imagemNoticia'></img>
           </div>
           <div className='app_noticias-content'>
-            <div className='app_noticias-info'>
-              <div className='app_noticias-type texto'>Informacao</div>
-              <div className='app_noticias-data texto'>28/4/2025</div>
+            <div className='app_noticias-info texto_small'>
+              <div className='app_noticias-type'>
+                <p className='tagNoticia'>Mercado</p></div>
+              <div className='app_noticias-hat'>
+                <p className='hatNoticia'>NVidia em ultimo lugar!</p>
+              </div>
             </div>
-            <div className='app_noticia-content-text'>
-              <div className='app_noticias-content-title texto'>Materia Titulo</div>
-              <div className='app_noticias-content-subtitle texto'>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cupiditate, excepturi quos amet in facilis consequatur soluta fugiat voluptatem accusantium qui porro perferendis accusamus eligendi aut mollitia voluptates minus, ipsum asperiores.</div>
+            <div className='app_noticia-content-title texto-title_small'>
+              <p className='titulo'>Quais são as melhores placas de vídeo em questão de performance X preço?</p>
             </div>
           </div>
         </div>
         <div className='app_noticias'>
           <div className='app_noticias-img'>
-            <img src={imagemTeste} alt='Imagem Noticia'></img>
+            <img src={imagemTeste} alt='Imagem Noticia' className='imagemNoticia'></img>
           </div>
           <div className='app_noticias-content'>
-            <div className='app_noticias-info'>
-              <div className='app_noticias-type texto'>Informacao</div>
-              <div className='app_noticias-data texto'>28/4/2025</div>
+            <div className='app_noticias-info texto_small'>
+              <div className='app_noticias-type'>
+                <p className='tagNoticia'>Mercado</p></div>
+              <div className='app_noticias-hat'>
+                <p className='hatNoticia'>NVidia em ultimo lugar!</p>
+              </div>
             </div>
-            <div className='app_noticia-content-text'>
-              <div className='app_noticias-content-title texto'>Materia Titulo</div>
-              <div className='app_noticias-content-subtitle texto'>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cupiditate, excepturi quos amet in facilis consequatur soluta fugiat voluptatem accusantium qui porro perferendis accusamus eligendi aut mollitia voluptates minus, ipsum asperiores.</div>
+            <div className='app_noticia-content-title texto-title_small'>
+              <p className='titulo'>Quais são as melhores placas de vídeo em questão de performance X preço?</p>
             </div>
           </div>
         </div>
-        <div className='app_noticias'>
-          <div className='app_noticias-img'>
-            <img src={imagemTeste} alt='Imagem Noticia'></img>
-          </div>
-          <div className='app_noticias-content'>
-            <div className='app_noticias-info'>
-              <div className='app_noticias-type texto'>Informacao</div>
-              <div className='app_noticias-data texto'>28/4/2025</div>
-            </div>
-            <div className='app_noticia-content-text'>
-              <div className='app_noticias-content-title texto'>Materia Titulo</div>
-              <div className='app_noticias-content-subtitle texto'>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cupiditate, excepturi quos amet in facilis consequatur soluta fugiat voluptatem accusantium qui porro perferendis accusamus eligendi aut mollitia voluptates minus, ipsum asperiores.</div>
-            </div>
-          </div>
-        </div>
-        <div className='app_noticias'>
-          <div className='app_noticias-img'>
-            <img src={imagemTeste} alt='Imagem Noticia'></img>
-          </div>
-          <div className='app_noticias-content'>
-            <div className='app_noticias-info'>
-              <div className='app_noticias-type texto'>Informacao</div>
-              <div className='app_noticias-data texto'>28/4/2025</div>
-            </div>
-            <div className='app_noticia-content-text'>
-              <div className='app_noticias-content-title texto'>Materia Titulo</div>
-              <div className='app_noticias-content-subtitle texto'>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cupiditate, excepturi quos amet in facilis consequatur soluta fugiat voluptatem accusantium qui porro perferendis accusamus eligendi aut mollitia voluptates minus, ipsum asperiores.</div>
-            </div>
-          </div>
-        </div>
-        <div className='app_noticias'>
-          <div className='app_noticias-img'>
-            <img src={imagemTeste} alt='Imagem Noticia'></img>
-          </div>
-          <div className='app_noticias-content'>
-            <div className='app_noticias-info'>
-              <div className='app_noticias-type texto'>Informacao</div>
-              <div className='app_noticias-data texto'>28/4/2025</div>
-            </div>
-            <div className='app_noticia-content-text'>
-              <div className='app_noticias-content-title texto'>Materia Titulo</div>
-              <div className='app_noticias-content-subtitle texto'>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cupiditate, excepturi quos amet in facilis consequatur soluta fugiat voluptatem accusantium qui porro perferendis accusamus eligendi aut mollitia voluptates minus, ipsum asperiores.</div>
-            </div>
-          </div>
-        </div>
-        <div className='app_noticias'>
-          <div className='app_noticias-img'>
-            <img src={imagemTeste} alt='Imagem Noticia'></img>
-          </div>
-          <div className='app_noticias-content'>
-            <div className='app_noticias-info'>
-              <div className='app_noticias-type texto'>Informacao</div>
-              <div className='app_noticias-data texto'>28/4/2025</div>
-            </div>
-            <div className='app_noticia-content-text'>
-              <div className='app_noticias-content-title texto'>Materia Titulo</div>
-              <div className='app_noticias-content-subtitle texto'>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cupiditate, excepturi quos amet in facilis consequatur soluta fugiat voluptatem accusantium qui porro perferendis accusamus eligendi aut mollitia voluptates minus, ipsum asperiores.</div>
-            </div>
-          </div>
-        </div>
-        <div className='app_noticias'>
-          <div className='app_noticias-img'>
-            <img src={imagemTeste} alt='Imagem Noticia'></img>
-          </div>
-          <div className='app_noticias-content'>
-            <div className='app_noticias-info'>
-              <div className='app_noticias-type texto'>Informacao</div>
-              <div className='app_noticias-data texto'>28/4/2025</div>
-            </div>
-            <div className='app_noticia-content-text'>
-              <div className='app_noticias-content-title texto'>Materia Titulo</div>
-              <div className='app_noticias-content-subtitle texto'>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cupiditate, excepturi quos amet in facilis consequatur soluta fugiat voluptatem accusantium qui porro perferendis accusamus eligendi aut mollitia voluptates minus, ipsum asperiores.</div>
-            </div>
-          </div>
-        </div>
-        <div className='app_noticias'>
-          <div className='app_noticias-img'>
-            <img src={imagemTeste} alt='Imagem Noticia'></img>
-          </div>
-          <div className='app_noticias-content'>
-            <div className='app_noticias-info'>
-              <div className='app_noticias-type texto'>Informacao</div>
-              <div className='app_noticias-data texto'>28/4/2025</div>
-            </div>
-            <div className='app_noticia-content-text'>
-              <div className='app_noticias-content-title texto'>Materia Titulo</div>
-              <div className='app_noticias-content-subtitle texto'>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cupiditate, excepturi quos amet in facilis consequatur soluta fugiat voluptatem accusantium qui porro perferendis accusamus eligendi aut mollitia voluptates minus, ipsum asperiores.</div>
-            </div>
-          </div>
-        </div>
-      </div>
       </div>
     </div>
   )
