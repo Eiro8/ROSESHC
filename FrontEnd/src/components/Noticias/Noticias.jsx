@@ -3,6 +3,7 @@ import './Noticias.css'
 import imagemTeste from '../../assets/nvidia.jpg'
 import imagemTeste2 from '../../assets/intel.png'
 import imagemTeste3 from '../../assets/amd.jpg'
+import fakeAnuncio from '../../assets/anuncio_teste.jpeg'
 function Noticias() {
   return (
     <div className='app_noticias_wrapper'>
@@ -60,6 +61,9 @@ function Noticias() {
               <p className='titulo'>PLACAS POR MENOS DE 4 REAIS NESSA PROMOCAO DA AMD DEPOIS DA TROCA DE CEO</p>
             </div>
           </div>
+        </div>
+        <div className='anuncio'>
+          <img src={fakeAnuncio} alt='anuncio'></img>
         </div>
       </div>
     </div>
