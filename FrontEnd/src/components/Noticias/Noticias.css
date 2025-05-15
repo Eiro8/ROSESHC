@@ -1,15 +1,18 @@
 .app_noticias_wrapper {
     width: 100%;
-    height: fit-content; /* alterar esse no mediaquery */
+    height: fit-content;
+    /* alterar esse no mediaquery */
     display: flex;
     flex-direction: column;
     align-items: center;
     background-color: var(--color-preto);
-        padding: 10px;
+    padding: 10px;
 }
-.app_noticias_wrapper .section-title{
+
+.app_noticias_wrapper .section-title {
     color: var(--color-roses);
 }
+
 .app_noticias-grid {
     height: 100%;
     width: 100%;
@@ -17,7 +20,7 @@
     border: 2px solid var(--color-background-2);
     display: grid;
     grid-gap: 20px;
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(4, 1fr);
     align-items: center;
     justify-content: space-evenly;
     padding: 2%;
@@ -25,6 +28,7 @@
     overflow-y: scroll;
     overflow: hidden;
 }
+
 .app_noticias {
     width: 100%;
     height: 40vh;
@@ -36,28 +40,31 @@
     background-color: var(--color-background-2);
     box-shadow: var(--color-preto) 1px;
     padding: 2%;
-        border: 3px solid var(--color-background-2);
-        transition: .5s ease;
+    border: 3px solid var(--color-background-2);
+    transition: .5s ease;
 }
-.app_noticias:hover{
+
+.app_noticias:hover {
     border-color: var(--color-dark-5);
 }
+
 .app_noticias-img {
     width: 100%;
     height: 100%;
     display: flex;
     justify-content: center;
 }
+
 .app_noticias-img img {
     min-width: 200px;
-    width:100%;
-    max-width: 180px;
+    width: 100%;
     min-height: 100px;
     max-height: 150px;
     height: 100%;
     border-radius: 8px;
 
 }
+
 .app_noticias-content {
     display: flex;
     flex-direction: column;
@@ -69,20 +76,23 @@
     color: var(--color-branco);
     padding: 2%;
 }
+
 .app_noticias-info {
     display: flex;
     justify-content: start;
     align-items: center;
-    font-size:1rem;
+    font-size: 1rem;
     gap: 1%;
     width: 100%;
 }
+
 .app_noticias-hat {
     width: 100%;
     min-width: 0;
     overflow: hidden;
 }
-.app_noticias-hat .hatNoticia{
+
+.app_noticias-hat .hatNoticia {
     display: block;
     font-style: italic;
     color: var(--color-roses);
@@ -90,6 +100,7 @@
     white-space: nowrap;
     overflow: hidden;
 }
+
 .app_noticias-type {
     width: fit-content;
     height: fit-content;
@@ -99,7 +110,8 @@
     border-radius: 5px;
     padding: 5px;
 }
-.app_noticia-content-title .titulo{
+
+.app_noticia-content-title .titulo {
     padding: 2%;
     height: 100%;
     overflow: hidden;
@@ -113,6 +125,7 @@
     line-clamp: 3;
     -webkit-box-orient: vertical;
 }
+
 .app_noticias-grid .anuncio {
     width: 100%;
     height: 40vh;
@@ -123,16 +136,15 @@
     background-color: var(--color-background-2);
     border: 3px solid var(--color-background-2);
 }
+
 .app_noticias-grid .anuncio img {
     width: 100%;
     height: 100%;
     border-radius: 8px;
-}
-.app_noticias-grid .anuncio img{
     object-fit: contain;
-    height: 100%;
 }
-.app_noticias-link_box{
+
+.app_noticias-link_box {
     width: 100%;
     padding: 2%;
     display: flex;
@@ -142,16 +154,18 @@
 
 /* >> MEDIAS << */
 
-@media screen and (max-width:1024px){
+@media screen and (max-width:1024px) {
     .app_noticias-img {
-    justify-content: start;
-}
-    .app_noticias-grid{
-        display:grid;
-        grid-template-columns: repeat(1,1fr);
+        justify-content: start;
+    }
+
+    .app_noticias-grid {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
         overflow: hidden;
     }
-    .app_noticias{
+
+    .app_noticias {
         display: grid;
         grid-template-columns: 30% 70%;
         grid-template-rows: 100%;
@@ -159,44 +173,61 @@
         height: 25vh;
         width: 100%;
     }
-    .app_noticias .app_noticia-content-title{
+
+    .app_noticias .app_noticia-content-title {
         font-size: 1rem;
     }
-    .app_noticias-info .app_noticias-type{
+
+    .app_noticias-info .app_noticias-type {
         display: none;
     }
-    .app_noticia-content-title .titulo{
-    /* >> Abaixo, o metodo para dar dar ellipsis em texto no chrome << */
-    -webkit-line-clamp: 4;
-    line-clamp: 4;
+
+    .app_noticia-content-title .titulo {
+        /* >> Abaixo, o metodo para dar dar ellipsis em texto no chrome << */
+        -webkit-line-clamp: 4;
+        line-clamp: 4;
     }
-    .app_noticias-grid .anuncio{
+
+    .app_noticias-grid .anuncio {
         height: 25vh;
         width: 100%;
-        object-fit:contain;
     }
 }
-@media screen and (max-width:768px){
+
+@media screen and (max-width: 768px) {
     .app_noticias {
-        width: 100%;
-        height: 25vh;
-        grid-template-columns: 40% 60%;
-    }
-    
-}
-@media screen and (max-width:480px){
-    .app_noticias{
-        grid-template-columns: 45% 65%;
+        grid-template-columns: 60% 40%;
     }
     .app_noticias-img img{
+        min-width: 0;
+        min-height: 0;
+        max-height: 0;
+    }
+
+    .app_noticias-grid .anuncio {
+        height: 25vh;
         width: 100%;
-        max-width: 100%;
-        min-width:80px ;
+        display: flex;
+        justify-content: center;
+        align-items: center;
     }
-        .app_noticia-content-title .titulo{
-    /* >> Abaixo, o metodo para dar dar ellipsis em texto no chrome << */
-    -webkit-line-clamp: 3;
-    line-clamp: 3;
+
+    .app_noticias-grid .anuncio img {
+        object-fit: contain;
+        border-radius: 8px;
+        min-height: 100px;
+        min-width: 100px;
     }
-    
+}
+
+@media screen and (max-width: 480px) {
+    .app_noticias-grid .anuncio {
+        height: 25vh;
+    }
+        .app_noticia-content-title .titulo {
+        /* >> Abaixo, o metodo para dar dar ellipsis em texto no chrome << */
+        -webkit-line-clamp: 5;
+        line-clamp: 5;
+    }
+
 }
