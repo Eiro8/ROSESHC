@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import './NavBar.css'
-import RosesICON from '../../assets/RosesICON.png' // minha logo
+import RosesICON from '../../assets/rhc_fullLogo_white.png' // minha logo
 import { GiHamburgerMenu } from 'react-icons/gi'
 import { IoMdClose } from "react-icons/io";
 import { IoMdSearch } from "react-icons/io";
