@@ -1,6 +1,7 @@
 import React, { useRef, useState } from 'react'
 import './Builds.css'
 import { IoMdArrowDropright, IoMdArrowDropleft, IoMdContact } from "react-icons/io";
+import { IoMdAdd } from "react-icons/io";
 import imagemTeste from '../../assets/anuncio_teste.jpeg'; // quando for adicionar imagens, substituir essa imagem test nas builds
 import userBuild from '../../assets/rhc_fullLogo_black.png'
 
@@ -24,7 +25,7 @@ function Builds() {
 
   return (
     <div className='app_build-Box'>
-      <p className='app_build-Box_Titulo texto-title'>BUILDS DA COMUNIDADE</p>
+      <p className='app_build-Box_Titulo section-title'>BUILDS DA COMUNIDADE</p>
       <div className="app_build-Carrosel_Box">
         <div className="arrow left">
           <IoMdArrowDropleft color="#ffff" size={30} onClick={scrollEsq} />
@@ -185,9 +186,14 @@ function Builds() {
       </div>
 
       {/* Botão "ver mais" no final */}
-      <div className='app_build-link_box'>
-        <button className='button texto'>Ver Mais</button>
-      </div>
+            <div className='app_builds-link_box'>
+              <a href='Builds' target='blank'>
+              <div className='vermais'>
+                <IoMdAdd/>
+              <p>Ver mais</p>
+              </div>
+              </a>
+            </div>
     </div>
   )
 }

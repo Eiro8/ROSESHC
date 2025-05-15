@@ -12,7 +12,6 @@
 
 /*titulo da div*/
 .app_build-Box_Titulo{
-    font-size: 4em;
     color: var(--color-roses);
 }
 /*wrapper da div app_build-Carrossel*/
@@ -22,7 +21,8 @@
         overflow: hidden;
         display: flex;
         align-items: center;
-        background-color: var(--color-preto);
+        background-color: var(--color-background-3);
+        border-radius: 10px;
 }
 /*secao ver mais das builds*/
 .app_build-link_box {
@@ -67,6 +67,7 @@
     display: flex;
     flex-direction: column;
     gap: 20px;
+    transition: .5s ease;
 }
 /*div que representa a parte User ( fotoUser e nomeUser ) */
 .app_build .app_build-User {
@@ -122,12 +123,14 @@
     transform: translateY(-50%);
     z-index: 2;
     cursor: pointer;
+}
+.arrow svg{
     background: var(--color-preto);
     border-radius: 100px;
     transition: .5s ease;
 }
 /*estilizacao das arrows*/
-.arrow:hover {
+.arrow svg:hover {
     background-color: var(--color-roses);
 
 }
@@ -146,7 +149,9 @@
     .app_build{
         width: fit-content;
         height: fit-content;
-
+    }
+    .app_build-Box_Titulo{
+        font-size: 2rem;
     }
     .app_build .app_build-titulo{
         overflow-x: hidden;
