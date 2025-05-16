@@ -42,9 +42,31 @@
     }
     .app_header-button{
         flex-direction: column;
-    }
-    .app_header-button button{
-        width: 200px;
+        gap: 2%;
     }
 
+}
+@media screen and (max-width:768px){
+    .app_header-Title{
+        font-size: 1.5rem;
+    }
+    .app_header-button{
+        gap: 1%;
+    }
+    .app_header-button button{
+        width: 150px;
+    }
+}
+@media screen and (max-width:480px){
+    .app_header-Title{
+        font-size: 1.2rem;
+    }
+    .app_header-button{
+        gap: 1%;
+    }
+    .app_header-button button{
+        width: 120px;
+        max-height: 40px;
+        height:fit-content;
+    }
 }
