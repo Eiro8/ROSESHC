@@ -7,21 +7,21 @@ import imagemTeste3 from '../../assets/amd.jpg'
 import fakeAnuncio from '../../assets/anuncio_teste.jpeg'
 function Noticias() {
   return (
-    <div className='app_noticias_wrapper'>
+    <section className='app_noticias'>
       <div className='app_noticias_wrapper-title'>
         <p className='section-title'>NOTICIAS</p>
       </div>
-      <div className='app_noticias-grid'>
+      <div className='app_noticias_noticia-grid'>
         <a href='noticialink' type='link' target='blank' >
-        <div className='app_noticias'>
-          <div className='app_noticias-img'>
+        <div className='app_noticias_noticia'>
+          <div className='app_noticias_noticia-img'>
             <img src={imagemTeste} alt='Imagem Noticia' className='imagemNoticia'></img>
           </div>
-          <div className='app_noticias-content'>
-            <div className='app_noticias-info texto_small'>
-              <div className='app_noticias-type'>
+          <div className='app_noticias_noticia-content'>
+            <div className='app_noticias_noticia-info texto_small'>
+              <div className='app_noticias_noticia-type'>
                 <p className='tagNoticia'>Mercado</p></div>
-              <div className='app_noticias-hat'>
+              <div className='app_noticias_noticia-hat'>
                 <p className='hatNoticia'>NVidia em ultimo lugar!</p>
               </div>
             </div>
@@ -32,15 +32,15 @@ function Noticias() {
         </div>
         </a>
         <a href='noticialink' type='link' target='blank' >
-        <div className='app_noticias'>
-          <div className='app_noticias-img'>
+        <div className='app_noticias_noticia'>
+          <div className='app_noticias_noticia-img'>
             <img src={imagemTeste2} alt='Imagem Noticia' className='imagemNoticia'></img>
           </div>
-          <div className='app_noticias-content'>
-            <div className='app_noticias-info texto_small'>
-              <div className='app_noticias-type'>
+          <div className='app_noticias_noticia-content'>
+            <div className='app_noticias_noticia-info texto_small'>
+              <div className='app_noticias_noticia-type'>
                 <p className='tagNoticia'>Mercado</p></div>
-              <div className='app_noticias-hat'>
+              <div className='app_noticias_noticia-hat'>
                 <p className='hatNoticia'>INTEL LANCOU A MELHOR DO ANO!</p>
               </div>
             </div>
@@ -51,15 +51,15 @@ function Noticias() {
         </div>
         </a>
         <a href='noticialink' type='link' target='blank' >
-        <div className='app_noticias'>
-          <div className='app_noticias-img'>
+        <div className='app_noticias_noticia'>
+          <div className='app_noticias_noticia-img'>
             <img src={imagemTeste3} alt='Imagem Noticia' className='imagemNoticia'></img>
           </div>
-          <div className='app_noticias-content'>
-            <div className='app_noticias-info texto_small'>
-              <div className='app_noticias-type'>
+          <div className='app_noticias_noticia-content'>
+            <div className='app_noticias_noticia-info texto_small'>
+              <div className='app_noticias_noticia-type'>
                 <p className='tagNoticia'>Mercado</p></div>
-              <div className='app_noticias-hat'>
+              <div className='app_noticias_noticia-hat'>
                 <p className='hatNoticia'>AMD ESTA MALUCA!</p>
               </div>
             </div>
@@ -84,7 +84,7 @@ function Noticias() {
                     </div>
                     </a>
                   </div>
-    </div>
+    </section>
   )
 }
 

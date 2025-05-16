@@ -24,58 +24,58 @@ function Builds() {
   };
 
   return (
-    <div className='app_build-Box'>
-      <p className='app_build-Box_Titulo section-title'>BUILDS DA COMUNIDADE</p>
-      <div className="app_build-Carrosel_Box">
+    <section className='app_build'>
+      <p className='app_build_builds-Box_Titulo section-title'>BUILDS DA COMUNIDADE</p>
+      <div className="app_build_builds-Carrosel_Box">
         <div className="arrow left">
           <IoMdArrowDropleft color="#ffff" size={30} onClick={scrollEsq} />
         </div>
-        <div className="app_build-Carrosel" ref={carroselRef}>
+        <div className="app_build_builds-Carrosel" ref={carroselRef}>
           
           {/* Aqui começam as builds uma por uma */}
-          <div className="app_build" id='teste1'>
-            <div className='app_build-img'>
+          <div className="app_build_builds" id='teste1'>
+            <div className='app_build_builds-img'>
               <img src={userBuild} alt='Não Conseguimos Carregar a Imagem :(' />
             </div>
-            <div className='app_build-User'>
-              <div className='app_build-Foto'>
+            <div className='app_build_builds-User'>
+              <div className='app_build_builds-Foto'>
                 <IoMdContact color='#000000' size={27} onClick={() => { }} />
               </div>
-              <div className='app_build-Nome texto'>Nome</div>
+              <div className='app_build_builds-Nome texto'>Nome</div>
             </div>
-            <div className='app_build-info_wrapper'>
-              <div className='app_build-titulo texto'>Build pra fortnite</div>
-              <div className='app_build-data texto'>Criado em: 01/05/2025</div>
+            <div className='app_build_builds-info_wrapper'>
+              <div className='app_build_builds-titulo texto'>Build pra fortnite</div>
+              <div className='app_build_builds-data texto'>Criado em: 01/05/2025</div>
             </div>
-            <div className='app_build-Descricao texto-desc'>
+            <div className='app_build_builds-Descricao texto-desc'>
               Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
             </div>
-            <div className='app_build-Preco texto'>1.590,99 R$</div>
-            <div className='app_build-interact'>
-              <button className='app_build-Button button texto'>VER BUILD</button>
+            <div className='app_build_builds-Preco texto'>1.590,99 R$</div>
+            <div className='app_build_builds-interact'>
+              <button className='app_build_builds-Button button texto'>VER BUILD</button>
             </div>
           </div>
 
-          <div className="app_build" id='teste2'>
-            <div className='app_build-img'>
+          <div className="app_build_builds" id='teste2'>
+            <div className='app_build_builds-img'>
               <img src={userBuild} alt='Não Conseguimos Carregar a Imagem :(' />
             </div>
-            <div className='app_build-User'>
-              <div className='app_build-Foto'>
+            <div className='app_build_builds-User'>
+              <div className='app_build_builds-Foto'>
                 <IoMdContact color='#000000' size={27} onClick={() => { }} />
               </div>
-              <div className='app_build-Nome texto'>Nome</div>
+              <div className='app_build_builds-Nome texto'>Nome</div>
             </div>
-            <div className='app_build-info_wrapper'>
-              <div className='app_build-titulo texto'>Build pra fortnite</div>
-              <div className='app_build-data texto'>Criado em: 01/05/2025</div>
+            <div className='app_build_builds-info_wrapper'>
+              <div className='app_build_builds-titulo texto'>Build pra fortnite</div>
+              <div className='app_build_builds-data texto'>Criado em: 01/05/2025</div>
             </div>
-            <div className='app_build-Descricao texto-desc'>
+            <div className='app_build_builds-Descricao texto-desc'>
               Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
             </div>
-            <div className='app_build-Preco texto'>1.590,99 R$</div>
-            <div className='app_build-interact'>
-              <button className='app_build-Button button texto'>VER BUILD</button>
+            <div className='app_build_builds-Preco texto'>1.590,99 R$</div>
+            <div className='app_build_builds-interact'>
+              <button className='app_build_builds-Button button texto'>VER BUILD</button>
             </div>
           </div>
 
@@ -85,95 +85,95 @@ function Builds() {
           </div>
 
           {/* repetição do anuncio teste 1 e 2 e o anuncio, apenas para visualização ignorar */}
-          <div className="app_build" id='teste2'>
-            <div className='app_build-img'>
+          <div className="app_build_builds" id='teste2'>
+            <div className='app_build_builds-img'>
               <img src={userBuild} alt='Não Conseguimos Carregar a Imagem :(' />
             </div>
-            <div className='app_build-User'>
-              <div className='app_build-Foto'>
+            <div className='app_build_builds-User'>
+              <div className='app_build_builds-Foto'>
                 <IoMdContact color='#000000' size={27} onClick={() => { }} />
               </div>
-              <div className='app_build-Nome texto'>Nome</div>
+              <div className='app_build_builds-Nome texto'>Nome</div>
             </div>
-            <div className='app_build-info_wrapper'>
-              <div className='app_build-titulo texto'>Build pra fortnite</div>
-              <div className='app_build-data texto'>Criado em: 01/05/2025</div>
+            <div className='app_build_builds-info_wrapper'>
+              <div className='app_build_builds-titulo texto'>Build pra fortnite</div>
+              <div className='app_build_builds-data texto'>Criado em: 01/05/2025</div>
             </div>
-            <div className='app_build-Descricao texto-desc'>
+            <div className='app_build_builds-Descricao texto-desc'>
               Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
             </div>
-            <div className='app_build-Preco texto'>1.590,99 R$</div>
-            <div className='app_build-interact'>
-              <button className='app_build-Button button texto'>VER BUILD</button>
+            <div className='app_build_builds-Preco texto'>1.590,99 R$</div>
+            <div className='app_build_builds-interact'>
+              <button className='app_build_builds-Button button texto'>VER BUILD</button>
             </div>
           </div>
-          <div className="app_build" id='teste2'>
-            <div className='app_build-img'>
+          <div className="app_build_builds" id='teste2'>
+            <div className='app_build_builds-img'>
               <img src={userBuild} alt='Não Conseguimos Carregar a Imagem :(' />
             </div>
-            <div className='app_build-User'>
-              <div className='app_build-Foto'>
+            <div className='app_build_builds-User'>
+              <div className='app_build_builds-Foto'>
                 <IoMdContact color='#000000' size={27} onClick={() => { }} />
               </div>
-              <div className='app_build-Nome texto'>Nome</div>
+              <div className='app_build_builds-Nome texto'>Nome</div>
             </div>
-            <div className='app_build-info_wrapper'>
-              <div className='app_build-titulo texto'>Build pra fortnite</div>
-              <div className='app_build-data texto'>Criado em: 01/05/2025</div>
+            <div className='app_build_builds-info_wrapper'>
+              <div className='app_build_builds-titulo texto'>Build pra fortnite</div>
+              <div className='app_build_builds-data texto'>Criado em: 01/05/2025</div>
             </div>
-            <div className='app_build-Descricao texto-desc'>
+            <div className='app_build_builds-Descricao texto-desc'>
               Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
             </div>
-            <div className='app_build-Preco texto'>1.590,99 R$</div>
-            <div className='app_build-interact'>
-              <button className='app_build-Button button texto'>VER BUILD</button>
+            <div className='app_build_builds-Preco texto'>1.590,99 R$</div>
+            <div className='app_build_builds-interact'>
+              <button className='app_build_builds-Button button texto'>VER BUILD</button>
             </div>
           </div>
           <div className='anuncio'>
             <img src={imagemTeste} alt="Anuncio" className='anuncio_img' />
           </div>
-          <div className="app_build" id='teste2'>
-            <div className='app_build-img'>
+          <div className="app_build_builds" id='teste2'>
+            <div className='app_build_builds-img'>
               <img src={userBuild} alt='Não Conseguimos Carregar a Imagem :(' />
             </div>
-            <div className='app_build-User'>
-              <div className='app_build-Foto'>
+            <div className='app_build_builds-User'>
+              <div className='app_build_builds-Foto'>
                 <IoMdContact color='#000000' size={27} onClick={() => { }} />
               </div>
-              <div className='app_build-Nome texto'>Nome</div>
+              <div className='app_build_builds-Nome texto'>Nome</div>
             </div>
-            <div className='app_build-info_wrapper'>
-              <div className='app_build-titulo texto'>Build pra fortnite</div>
-              <div className='app_build-data texto'>Criado em: 01/05/2025</div>
+            <div className='app_build_builds-info_wrapper'>
+              <div className='app_build_builds-titulo texto'>Build pra fortnite</div>
+              <div className='app_build_builds-data texto'>Criado em: 01/05/2025</div>
             </div>
-            <div className='app_build-Descricao texto-desc'>
+            <div className='app_build_builds-Descricao texto-desc'>
               Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
             </div>
-            <div className='app_build-Preco texto'>1.590,99 R$</div>
-            <div className='app_build-interact'>
-              <button className='app_build-Button button texto'>VER BUILD</button>
+            <div className='app_build_builds-Preco texto'>1.590,99 R$</div>
+            <div className='app_build_builds-interact'>
+              <button className='app_build_builds-Button button texto'>VER BUILD</button>
             </div>
           </div>
-          <div className="app_build" id='teste2'>
-            <div className='app_build-img'>
+          <div className="app_build_builds" id='teste2'>
+            <div className='app_build_builds-img'>
               <img src={userBuild} alt='Não Conseguimos Carregar a Imagem :(' />
             </div>
-            <div className='app_build-User'>
-              <div className='app_build-Foto'>
+            <div className='app_build_builds-User'>
+              <div className='app_build_builds-Foto'>
                 <IoMdContact color='#000000' size={27} onClick={() => { }} />
               </div>
-              <div className='app_build-Nome texto'>Nome</div>
+              <div className='app_build_builds-Nome texto'>Nome</div>
             </div>
-            <div className='app_build-info_wrapper'>
-              <div className='app_build-titulo texto'>Build pra fortnite</div>
-              <div className='app_build-data texto'>Criado em: 01/05/2025</div>
+            <div className='app_build_builds-info_wrapper'>
+              <div className='app_build_builds-titulo texto'>Build pra fortnite</div>
+              <div className='app_build_builds-data texto'>Criado em: 01/05/2025</div>
             </div>
-            <div className='app_build-Descricao texto-desc'>
+            <div className='app_build_builds-Descricao texto-desc'>
               Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
             </div>
-            <div className='app_build-Preco texto'>1.590,99 R$</div>
-            <div className='app_build-interact'>
-              <button className='app_build-Button button texto'>VER BUILD</button>
+            <div className='app_build_builds-Preco texto'>1.590,99 R$</div>
+            <div className='app_build_builds-interact'>
+              <button className='app_build_builds-Button button texto'>VER BUILD</button>
             </div>
           </div>
           <div className='anuncio'>
@@ -194,7 +194,7 @@ function Builds() {
               </div>
               </a>
             </div>
-    </div>
+    </section>
   )
 }
 

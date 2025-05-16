@@ -3,7 +3,9 @@ import './Assistente.css'
 
 function Assistente() {
   return (
-    <div>Assistente</div>
+    <section className='assistente'>
+      
+    </section>
   )
 }
 

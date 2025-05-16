@@ -1,4 +1,4 @@
-.app_noticias_wrapper {
+.app_noticias {
     width: 100%;
     height: fit-content;
     /* alterar esse no mediaquery */
@@ -9,11 +9,11 @@
     padding: 10px;
 }
 
-.app_noticias_wrapper .section-title {
+.app_noticias_noticia .section-title {
     color: var(--color-roses);
 }
 
-.app_noticias-grid {
+.app_noticias_noticia-grid {
     height: 100%;
     width: 100%;
     background-color: var(--color-background-3);
@@ -29,7 +29,7 @@
     overflow: hidden;
 }
 
-.app_noticias {
+.app_noticias_noticia {
     width: 100%;
     height: 40vh;
     display: grid;
@@ -44,25 +44,25 @@
     transition: .5s ease;
 }
 
-.app_noticias:hover {
+.app_noticias_noticia:hover {
     border-color: var(--color-dark-5);
 }
 
-.app_noticias-img {
+.app_noticias_noticia-img {
     width: 100%;
     height: 100%;
     display: flex;
     justify-content: center;
 }
 
-.app_noticias-img img {
+.app_noticias_noticia-img img {
     width: 100%;
     height: 100%;
     border-radius: 8px;
     object-fit: cover;
 }
 
-.app_noticias-content {
+.app_noticias_noticia-content {
     display: flex;
     flex-direction: column;
     justify-content: start;
@@ -74,7 +74,7 @@
     padding: 2%;
 }
 
-.app_noticias-info {
+.app_noticias_noticia-info {
     display: flex;
     justify-content: start;
     align-items: center;
@@ -83,13 +83,13 @@
     width: 100%;
 }
 
-.app_noticias-hat {
+.app_noticias_noticia-hat {
     width: 100%;
     min-width: 0;
     overflow: hidden;
 }
 
-.app_noticias-hat .hatNoticia {
+.app_noticias_noticia-hat .hatNoticia {
     display: block;
     font-style: italic;
     color: var(--color-roses);
@@ -98,7 +98,7 @@
     overflow: hidden;
 }
 
-.app_noticias-type {
+.app_noticias_noticia-type {
     width: fit-content;
     height: fit-content;
     background-color: var(--color-cinza-3);
@@ -122,7 +122,7 @@
     -webkit-box-orient: vertical;
 }
 
-.app_noticias-grid .anuncio {
+.app_noticias_noticia-grid .anuncio {
     width: 100%;
     height: 40vh;
     display: flex;
@@ -133,14 +133,14 @@
     border: 3px solid var(--color-background-2);
 }
 
-.app_noticias-grid .anuncio img {
+.app_noticias_noticia-grid .anuncio img {
     width: 100%;
     height: 100%;
     border-radius: 8px;
     object-fit: contain;
 }
 
-.app_noticias-link_box {
+.app_noticias_noticia-link_box {
     width: 100%;
     padding: 2%;
     display: flex;
@@ -151,20 +151,20 @@
 /* >> MEDIAS << */
 
 @media screen and (max-width:1024px) {
-    .app_noticias-img {
+    .app_noticias_noticia-img {
         justify-content: start;
     }
-        .app_noticias-img img{
+        .app_noticias_noticia-img img{
         object-fit: cover;
     }
 
-    .app_noticias-grid {
+    .app_noticias_noticia-grid {
         display: grid;
         grid-template-columns: repeat(1, 1fr);
         overflow: hidden;
     }
 
-    .app_noticias {
+    .app_noticias_noticia {
         display: grid;
         grid-template-columns: 30% 70%;
         grid-template-rows: 100%;
@@ -173,11 +173,11 @@
         width: 100%;
     }
 
-    .app_noticias .app_noticia-content-title {
+    .app_noticias_noticia .app_noticia-content-title {
         font-size: 1rem;
     }
 
-    .app_noticias-info .app_noticias-type {
+    .app_noticias_noticia-info .app_noticias_noticia-type {
         display: none;
     }
 
@@ -187,17 +187,17 @@
         line-clamp: 4;
     }
 
-    .app_noticias-grid .anuncio {
+    .app_noticias_noticia-grid .anuncio {
         height: 25vh;
         width: 100%;
     }
 }
 
 @media screen and (max-width: 768px) {
-    .app_noticias {
+    .app_noticias_noticia {
         grid-template-columns: 40% 60%;
     }
-    .app_noticias-grid .anuncio {
+    .app_noticias_noticia-grid .anuncio {
         height: 25vh;
         width: 100%;
         display: flex;
@@ -205,7 +205,7 @@
         align-items: center;
     }
 
-    .app_noticias-grid .anuncio img {
+    .app_noticias_noticia-grid .anuncio img {
         object-fit: contain;
         border-radius: 8px;
         height: 80px;
@@ -213,10 +213,10 @@
 }
 
 @media screen and (max-width: 480px) {
-        .app_noticias {
+        .app_noticias_noticia {
         grid-template-columns: 50% 50%;
     }
-    .app_noticias-grid .anuncio {
+    .app_noticias_noticia-grid .anuncio {
         height: 20vh;
     }
         .app_noticia-content-title .titulo {

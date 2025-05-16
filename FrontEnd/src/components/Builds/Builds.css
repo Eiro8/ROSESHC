@@ -1,5 +1,5 @@
 /* Container principal */
-.app_build-Box {
+.app_build{
     width: 100%;
     padding: 24px 20px;
     /* Reduzido de 40px para 24px */
@@ -11,7 +11,7 @@
 }
 
 /* Título */
-.app_build-Box_Titulo {
+.app_build_builds-Box_Titulo {
     color: var(--color-roses);
     font-size: 2.5rem;
     font-weight: 600;
@@ -19,7 +19,7 @@
 }
 
 /* Carrossel wrapper */
-.app_build-Carrosel_Box {
+.app_build_builds-Carrosel_Box {
     position: relative;
     width: 100%;
     overflow: hidden;
@@ -32,7 +32,7 @@
 }
 
 /* Carrossel horizontal */
-.app_build-Carrosel {
+.app_build_builds-Carrosel {
     display: flex;
     overflow-x: auto;
     scroll-behavior: smooth;
@@ -42,13 +42,13 @@
     scrollbar-width: none;
 }
 
-.app_build-Carrosel::-webkit-scrollbar {
+.app_build_builds-Carrosel::-webkit-scrollbar {
     display: none;
 }
 
 /* Cartão da Build */
 /* Estilização refinada da build individual */
-.app_build {
+.app_build_builds {
     flex: 0 0 auto;
     width: 320px;
     max-width: 22vw;
@@ -62,12 +62,12 @@
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.app_build:hover {
+.app_build_builds:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
 }
 
-.app_build .app_build-img img {
+.app_build_builds .app_build_builds-img img {
     width: 100%;
     height: auto;
     aspect-ratio: 4 / 3;
@@ -76,7 +76,7 @@
 }
 
 /* Seção de usuário */
-.app_build .app_build-User {
+.app_build_builds .app_build_builds-User {
     display: flex;
     align-items: center;
     gap: 12px;
@@ -84,39 +84,39 @@
     padding-bottom: 8px;
 }
 
-.app_build .app_build-Nome {
+.app_build_builds .app_build_builds-Nome {
     font-weight: 600;
     color: var(--color-dark-4);
     font-size: 1rem;
 }
 
 /* Informações da build */
-.app_build .app_build-info_wrapper {
+.app_build_builds .app_build_builds-info_wrapper {
     display: flex;
     flex-direction: column;
     gap: 4px;
 }
 
-.app_build .app_build-titulo {
+.app_build_builds .app_build_builds-titulo {
     font-size: 1.1rem;
     font-weight: 700;
     color: var(--color-cinza-9);
 }
 
-.app_build .app_build-data {
+.app_build_builds .app_build_builds-data {
     font-size: 0.85rem;
     color: var(--color-dark-2);
 }
 
 /* Descrição */
-.app_build-Descricao {
+.app_build_builds-Descricao {
     font-size: 0.95rem;
     color: var(--color-dark-4);
     line-height: 1.4;
 }
 
 /* Preço */
-.app_build-Preco {
+.app_build_builds-Preco {
     font-size: 1.2rem;
     font-weight: bold;
     color: green;
@@ -124,13 +124,13 @@
 }
 
 /* Botão interativo */
-.app_build .app_build-interact {
+.app_build_builds .app_build_builds-interact {
     display: flex;
     justify-content: center;
     margin-top: auto;
 }
 
-.app_build .app_build-Button {
+.app_build_builds .app_build_builds-Button {
     padding: 10px 20px;
     border-radius: 8px;
     font-size: 1rem;
@@ -140,12 +140,12 @@
     transition: background-color 0.3s ease;
 }
 
-.app_build .app_build-Button:hover {
+.app_build_builds .app_build_builds-Button:hover {
     background-color: var(--color-cinza-3);
 }
 
 /* Anúncio */
-.app_build-Carrosel .anuncio {
+.app_build_builds-Carrosel .anuncio {
     display: flex;
     width: 40vw;
 }
@@ -155,72 +155,72 @@
 
 /* TELAS MÉDIAS*/
 @media (max-width: 1024px) {
-    .app_build {
+    .app_build_builds {
         width: 280px;
         max-width: 40vw;
         padding: 20px;
     }
 
-    .app_build .app_build-titulo {
+    .app_build_builds .app_build_builds-titulo {
         font-size: 1rem;
     }
 
-    .app_build-Descricao {
+    .app_build_builds-Descricao {
         font-size: 0.9rem;
     }
 
-    .app_build-Preco {
+    .app_build_builds-Preco {
         font-size: 1.1rem;
     }
 
-    .app_build .app_build-Button {
+    .app_build_builds .app_build_builds-Button {
         font-size: 0.95rem;
         padding: 8px 16px;
     }
 
-    .app_build-Carrosel .anuncio {
+    .app_build_builds-Carrosel .anuncio {
         width: 50vw;
     }
 }
 
 /* TELAS PEQUENAS */
 @media (max-width: 600px) {
-    .app_build {
+    .app_build_builds {
         width: 100%;
         max-width: 100%;
         padding: 16px;
         border-radius: 12px;
     }
 
-    .app_build .app_build-img img {
+    .app_build_builds .app_build_builds-img img {
         aspect-ratio: 3 / 2;
     }
 
-    .app_build .app_build-Nome {
+    .app_build_builds .app_build_builds-Nome {
         font-size: 0.95rem;
     }
 
-    .app_build .app_build-titulo {
+    .app_build_builds .app_build_builds-titulo {
         font-size: 1rem;
     }
 
-    .app_build .app_build-data {
+    .app_build_builds .app_build_builds-data {
         font-size: 0.8rem;
     }
 
-    .app_build-Descricao {
+    .app_build_builds-Descricao {
         font-size: 0.9rem;
     }
 
-    .app_build-Preco {
+    .app_build_builds-Preco {
         font-size: 1rem;
     }
 
-    .app_build .app_build-Button {
+    .app_build_builds .app_build_builds-Button {
         font-size: 0.9rem;
         padding: 8px 14px;
     }
-        .app_build-Carrosel .anuncio {
+        .app_build_builds-Carrosel .anuncio {
         width: 60vw;
     }
 }
