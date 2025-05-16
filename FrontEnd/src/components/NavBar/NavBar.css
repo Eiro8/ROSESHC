@@ -83,6 +83,7 @@ svg {
     display: flex;
     justify-content: flex-end;
     align-items: center;
+    margin-bottom: 1px;
 }
 /* animacao tosca  do login, repeti sla pq*/
 .app_navbar-login:hover{
@@ -147,7 +148,7 @@ svg {
     }
     
 }
-@media screen and (max-width:1706px) {
+@media screen and (max-width:1780px) {
     .app_navbar-smallscreen {
         display: flex;
         align-items: start;
