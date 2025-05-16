@@ -1,211 +1,226 @@
-/* div geral das builds*/
+/* Container principal */
 .app_build-Box {
-    height: fit-content;
+    width: 100%;
+    padding: 24px 20px;
+    /* Reduzido de 40px para 24px */
+    background-color: var(--color-preto);
     display: flex;
     flex-direction: column;
-    padding: 10px;
-    justify-content: center;
-    background-color: var(--color-preto);
-    width: 100%;
     align-items: center;
+    gap: 24px;
 }
 
-/*titulo da div*/
-.app_build-Box_Titulo{
+/* Título */
+.app_build-Box_Titulo {
     color: var(--color-roses);
+    font-size: 2.5rem;
+    font-weight: 600;
+    text-align: center;
 }
-/*wrapper da div app_build-Carrossel*/
-.app_build-Carrosel_Box {
-        position: relative;
-        width: 100%;
-        overflow: hidden;
-        display: flex;
-        align-items: center;
-        background-color: var(--color-background-3);
-        border-radius: 10px;
-}
-/*secao ver mais das builds*/
-.app_build-link_box {
-    position: relative;
-    display: flex;
-    justify-content: center;
-    background-color: var(--color-preto);
-    margin-top: 2%;
-}
-/*estilizacao botao da secao ver mais*/
-.app_build-link_box button {
-    
-    font-size: 1.5em;
-    justify-content: center;
 
+/* Carrossel wrapper */
+.app_build-Carrosel_Box {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    background-color: var(--color-background-3);
+    border-radius: 16px;
+    padding: 6px 0;
+    /* Reduzido de 10px para 6px */
 }
-/*carrossel de builds*/
+
+/* Carrossel horizontal */
 .app_build-Carrosel {
     display: flex;
-    flex-direction: row;
     overflow-x: auto;
-    overflow-y: hidden;
     scroll-behavior: smooth;
-    gap: 20px;
-    padding: 20px 40px;
+    gap: 24px;
+    padding: 20px 32px;
     width: 100%;
-    -ms-overflow-style: none;  /* IE/Edge */
-    scrollbar-width: none;     /* Firefox */
+    scrollbar-width: none;
 }
 
 .app_build-Carrosel::-webkit-scrollbar {
-    display: none;             /* Chrome/Safari */
+    display: none;
 }
-/*div que representa a build, o wrapper da build*/
+
+/* Cartão da Build */
+/* Estilização refinada da build individual */
 .app_build {
-    flex: 0 0 auto;  /* Isso garante que as builds fiquem lado a lado sem quebrar linha */
-    width: 350px;
-    max-width: 25vw;
-    background-color: var(--color-branco);
-    border-radius: 8px;
-    padding: 20px;
+    flex: 0 0 auto;
+    width: 320px;
+    max-width: 22vw;
+    background-color: var(--color-cinza-0);
+    border-radius: 16px;
+    padding: 24px;
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    transition: .5s ease;
+    gap: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-/*div que representa a parte User ( fotoUser e nomeUser ) */
+
+.app_build:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.app_build .app_build-img img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* Seção de usuário */
 .app_build .app_build-User {
     display: flex;
-    gap: 15px;
-    border-bottom: 1px solid var(--color-preto);
     align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid var(--color-cinzaclaro);
+    padding-bottom: 8px;
 }
-/*div que representa a parte review, titulo,descricao,preco imagem*/
-.app_build .app_build-review{
-    display: grid;
-    grid-template-columns: 50% 50%;
-    gap: 20px;
-    height: 100%;
-    width: 100%;
+
+.app_build .app_build-Nome {
+    font-weight: 600;
+    color: var(--color-dark-4);
+    font-size: 1rem;
 }
-/* representa a imagem da build*/
-.app_build .app_build-img img{
-    width: 100%;
-    height: 100%;
-    border-radius: 10px;
+
+/* Informações da build */
+.app_build .app_build-info_wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
 }
-/*representa o wrapper das informacoes da build, titulo, desricao,preco*/
-.app_build .app_build-info_wrapper{
-    justify-content: space-between;
+
+.app_build .app_build-titulo {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--color-cinza-9);
 }
-/* representa os botoes de comentar ou ver build*/
-.app_build .app_build-interact{
+
+.app_build .app_build-data {
+    font-size: 0.85rem;
+    color: var(--color-dark-2);
+}
+
+/* Descrição */
+.app_build-Descricao {
+    font-size: 0.95rem;
+    color: var(--color-dark-4);
+    line-height: 1.4;
+}
+
+/* Preço */
+.app_build-Preco {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: green;
+    align-self: flex-start;
+}
+
+/* Botão interativo */
+.app_build .app_build-interact {
     display: flex;
     justify-content: center;
+    margin-top: auto;
 }
-/* botão das builds*/
-.app_build .app_build-Button{
+
+.app_build .app_build-Button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 1rem;
     background-color: var(--color-roses);
-}
-.app_build .app_build-Preco{
-    align-self: center;
-    color: green;
-}
-/*o titulo da build alterar aqui caso ache que ta mto grande*/
-.app_build-titulo {
-    width: 100%;
-}
-/* wrapper dos anuncios :3 ( tenho que pagar contas ) */
-.app_build .anuncio img{
-    height: 100%;
+    color: var(--color-preto);
+    border: 2px solid var(--color-preto);
+    transition: background-color 0.3s ease;
 }
 
-/*classe que representa as setas de ir e voltar*/
-.arrow {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    z-index: 2;
-    cursor: pointer;
+.app_build .app_build-Button:hover {
+    background-color: var(--color-cinza-3);
 }
-.arrow svg{
-    background: var(--color-preto);
-    border-radius: 100px;
-    transition: .5s ease;
-}
-/*estilizacao das arrows*/
-.arrow svg:hover {
-    background-color: var(--color-roses);
 
+/* Anúncio */
+.app_build-Carrosel .anuncio {
+    display: flex;
+    width: 40vw;
 }
-/* movi ambas left e right para nao grudarem na borda da pag, ja que sao absolute*/
-.arrow.left {
-    left: 10px;
-}
-.arrow.right {
-    right: 10px;
-}
-/*--------------------------------------*/
-/*MEDIAS*/
+
+/* >> MEDIA QUERIES << */
 
 
-@media screen and ( max-width:1280px){
-    .app_build{
-        width: fit-content;
-        height: fit-content;
-    }
-    .app_build-Box_Titulo{
-        font-size: 2rem;
-    }
-    .app_build .app_build-titulo{
-        overflow-x: hidden;
-        text-overflow: ellipsis;
-    }
-    .app_build-Carrosel{
-        height: fit-content;
-    }
-}
-@media screen and (max-width:1024px){
-    .app_build-review{
-        justify-content: space-between;
-    }
+/* TELAS MÉDIAS*/
+@media (max-width: 1024px) {
     .app_build {
-        justify-content: start;
-    }
-    .app_build-Descricao{
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
+        width: 280px;
+        max-width: 40vw;
+        padding: 20px;
     }
 
-}
-@media screen and (max-width:768px){
-    .arrow {
-        display: none;
+    .app_build .app_build-titulo {
+        font-size: 1rem;
     }
-    .app_build-data{
-        display: none;
+
+    .app_build-Descricao {
+        font-size: 0.9rem;
     }
-    .app_build-Carrosel{
-        flex-direction: column;
-        height: 100vh;
-        align-items: center;
+
+    .app_build-Preco {
+        font-size: 1.1rem;
     }
-    .anuncio{
-        width: 100%;
-        height: 100%;
-        max-width: 80vw;
-        max-height: 70vh;
+
+    .app_build .app_build-Button {
+        font-size: 0.95rem;
+        padding: 8px 16px;
     }
-    .app_build-Carrosel .button{
-        font-size: 1.2em;
-    }
-    .app_build{
-        width: 100%;
-        max-width: 80vw;
-    }
-    .app_build-Box  .button{
-        border: 4px solid var(--color-preto);
+
+    .app_build-Carrosel .anuncio {
+        width: 50vw;
     }
 }
-@media screen and (max-width:480px) {
-    .app_build-Box_Titulo{
-        font-size: 2em;
+
+/* TELAS PEQUENAS */
+@media (max-width: 600px) {
+    .app_build {
+        width: 100%;
+        max-width: 100%;
+        padding: 16px;
+        border-radius: 12px;
+    }
+
+    .app_build .app_build-img img {
+        aspect-ratio: 3 / 2;
+    }
+
+    .app_build .app_build-Nome {
+        font-size: 0.95rem;
+    }
+
+    .app_build .app_build-titulo {
+        font-size: 1rem;
+    }
+
+    .app_build .app_build-data {
+        font-size: 0.8rem;
+    }
+
+    .app_build-Descricao {
+        font-size: 0.9rem;
+    }
+
+    .app_build-Preco {
+        font-size: 1rem;
+    }
+
+    .app_build .app_build-Button {
+        font-size: 0.9rem;
+        padding: 8px 14px;
+    }
+        .app_build-Carrosel .anuncio {
+        width: 60vw;
     }
 }
