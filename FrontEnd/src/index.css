@@ -130,14 +130,12 @@ a {
 }
 .anuncio {
   justify-content: center;
-    max-width: 30vw;
-    background-color: var(--color-branco);
     border-radius: 8px;
     border: 2px solid var(--color-cinza-6);
     padding: 20px;
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    object-fit: contain;
 }
 
 .texto {
