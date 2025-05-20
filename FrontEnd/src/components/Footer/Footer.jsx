@@ -20,7 +20,7 @@ function Footer() {
           <ul>
             <li><a href='#Builds'>Builds</a></li>
             <li><a href='#Reviews'>Reviews</a></li>
-            <li><a href='#Precos'>Preços</a></li>
+            <li><a href='#Preços'>Preços</a></li>
             <li><a href='#Noticias'>Notícias</a></li>
             <li><a href='#Contato'>Contato</a></li>
           </ul>
