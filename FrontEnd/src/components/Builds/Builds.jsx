@@ -26,7 +26,7 @@ function Builds() {
   return (
     <section className='app_build'>
       <p className='app_build_builds-Box_Titulo section-title'>BUILDS DA COMUNIDADE</p>
-      <div className="app_build_builds-Carrosel_Box">
+      <div className="app_build_builds-Carrosel_Box container">
         <div className="arrow left">
           <IoMdArrowDropleft color="#ffff" size={30} onClick={scrollEsq} />
         </div>

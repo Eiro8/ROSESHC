@@ -12,6 +12,7 @@
     background-size:cover; /* ou 'contain', depende do que você quiser */
     background-repeat: no-repeat;
     text-align: center;
+    margin: 0 auto;
 }
 .app_header-Title{
     color: var(--color-branco);

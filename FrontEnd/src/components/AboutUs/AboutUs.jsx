@@ -6,7 +6,7 @@ import imageRHC from '../../assets/RosesHC_White.png'
 function AboutUs() {
   return (
     <section className='app_aboutUs'>
-      <div className='app_aboutUs-content_wrapper'>
+      <div className='app_aboutUs-content_wrapper container'>
         <div className='app_aboutUs-text_wrapper texto'>
           <h1 className='app_aboutUs-text_title'>
             Potência sob medida.

@@ -136,6 +136,7 @@ a {
     display: flex;
     flex-direction: column;
     object-fit: contain;
+    max-width: 700px;
 }
 
 .texto {
@@ -182,6 +183,13 @@ a {
   font-family: var(--font-base);
   font-size: 2.2rem;
   white-space: nowrap;
+}
+.container {
+  max-width: 2500px;
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 100%;
+  box-sizing: border-box;
 }
 .vermais{
   font-family: var(--font-base);

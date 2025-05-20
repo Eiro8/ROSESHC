@@ -11,7 +11,7 @@ function Noticias() {
       <div className='app_noticias_wrapper-title'>
         <p className='section-title'>NOTICIAS</p>
       </div>
-      <div className='app_noticias_noticia-grid'>
+      <div className='app_noticias_noticia-grid container'>
         <a href='noticialink' type='link' target='blank' >
         <div className='app_noticias_noticia'>
           <div className='app_noticias_noticia-img'>
