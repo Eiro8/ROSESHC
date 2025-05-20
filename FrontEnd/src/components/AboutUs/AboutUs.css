@@ -1,9 +1,102 @@
-.app_aboutUs{
-    width: 100%;
-    height: 30vh;
+.app_aboutUs {
     background-color: var(--color-preto);
+    height: fit-content;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
 }
-.app_aboutUs-titl{
-    font-size: 1rem;
+
+.app_aboutUs .app_aboutUs-content_wrapper {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    padding: 4rem 2rem;
+    justify-content: center;
+}
+
+.app_aboutUs .app_aboutUs-text_wrapper {
+    max-width: 500px;
+    flex: 1;
+    white-space: wrap;
+
+}
+
+.app_aboutUs .app_aboutUs-text_title {
+    color: var(--color-roses);
+    font-size: 3rem;
+    font-weight: 500;
+}
+
+.app_aboutUs .app_aboutUs-text {
+    font-size: 2rem;
+    line-height: 1.3;
     color: var(--color-cinza-2);
+    font-weight: 300;
+}
+
+.app_aboutUs .app_aboutUs-highlight {
+    color: var(--color-roses);
+    font-weight: 600;
+}
+
+.app_aboutUs .app_aboutUs-img {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: fit-content;
+}
+
+.app_aboutUs .app_aboutUs-img img {
+    max-width: 600px;
+    width: fit-content;
+    height: auto;
+}
+.app_aboutUs .app_aboutUs-content_wrapper .vermais{
+    display: none;
+}
+
+@media screen and (max-width:1024px) {
+    .app_aboutUs .app_aboutUs-content_wrapper {
+        gap: 1rem;
+    }
+
+    .app_aboutUs .app_aboutUs-text_title {
+        line-height: 1;
+    }
+
+    .app_aboutUs .app_aboutUs-text {
+        font-size: 1.5rem;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+    .app_aboutUs .app_aboutUs-text {
+        font-size: 0.8rem;
+    }
+    .app_aboutUs .app_aboutUs-img img{
+        max-width: 300px;
+    }
+}
+
+@media screen and (max-width:480px) {
+    .app_aboutUs .app_aboutUs-content_wrapper{
+        flex-direction: column;
+        gap: 0;
+    }
+    .app_aboutUs .app_aboutUs-text_title{
+        font-size: 2rem   
+    }
+        .app_aboutUs .app_aboutUs-text {
+        display: none;
+    }
+    .app_aboutUs .app_aboutUs-text_title{
+
+    }
+    .app_aboutUs .app_aboutUs-content_wrapper .vermais{
+        display: flex;
+    }
 }
