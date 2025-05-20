@@ -13,7 +13,6 @@
 /* Título */
 .app_build_builds-Box_Titulo {
     color: var(--color-roses);
-    font-size: 2.5rem;
     font-weight: 600;
     text-align: center;
 }

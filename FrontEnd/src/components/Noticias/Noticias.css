@@ -8,7 +8,9 @@
     background-color: var(--color-preto);
     padding: 10px;
 }
-
+.app_noticias_wrapper-title .section-title{
+    color: var(--color-roses);
+}
 .app_noticias_noticia .section-title {
     color: var(--color-roses);
 }

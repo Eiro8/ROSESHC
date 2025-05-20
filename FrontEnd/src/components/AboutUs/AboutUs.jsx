@@ -12,7 +12,7 @@ function AboutUs() {
             Potência sob medida.
           </h1>
           <p className='app_aboutUs-text'>
-            Fundada com a ideia de facilitar sua escolha, a <span className='app_aboutUs-highlight'>RHC</span> <span dclassName='app_aboutUs-highlight'>compara</span>, você <span className='app_aboutUs-highlight'>decide</span>. Ajudamos você a montar o <span className='app_aboutUs-highlight'>PC ideal</span> com base em reviews, desempenho e preço.
+            Fundada com a ideia de facilitar sua escolha, a <span className='app_aboutUs-highlight'>RHC</span> compara, você <span className='app_aboutUs-highlight'>decide</span>. Ajudamos você a montar o <span className='app_aboutUs-highlight'>PC ideal</span> com base em reviews, desempenho e preço.
           </p>
 
 
