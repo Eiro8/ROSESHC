@@ -42,12 +42,9 @@ const NavBar = () => {
       {/* Links da Navbar, vao levar o usuario pra cada parte da pag */}
       <ul className='app_navbar-links'>
         <li className='texto'><a href='#Builds'>Builds</a></li>
-        <li className='texto'><a href='#Assistente'>Assistente</a></li>
+        <li className='texto'><a href='#Preços'>Assistente</a></li>
         <li className='texto'><a href='#Noticias'>Noticias</a></li>
-        <li className='texto'><a href='#Comunidade'>Comunidade</a></li>
-        {/*<
-          li className='texto'><a href='#Ofertas'>Ofertas</a></li>
-          */}
+        <li className='texto'><a href='#Reviews'>Revies</a></li>
       </ul>
       {/* div da navbar pra quando se esta em um dispositivo de tela menor, configurado no css pra apresentar o GiHamburger ao inves dos links conforme o tamanho da tela */}
       <div className='app_navbar-smallscreen'>
@@ -60,13 +57,13 @@ const NavBar = () => {
               <a href='#Home'><img src={RosesICON} alt='RosesHClub' className='logo'/></a>
               <li className='texto-title_small'>Categorias</li>
               <li className='texto_small'><a href='#Builds'>Builds</a></li>
-              <li className='texto_small'><a href='#Assistente'>Assistente</a></li>
               <li className='texto_small'><a href='#Noticias'>Noticias</a></li>
-              <li className='texto_small'><a href='#Comunidade'>Comunidade</a></li>
-              {/*<li className='texto'><a href='#Ofertas'>Ofertas</a></li>*/}
+              <li className='texto_small'><a href='#Preços'>Preços</a></li>
+              <li className='texto_small'><a href='#Reviews'></a>Reviews</li>
               <li className='texto-title_small'>Ajuda e Informações</li>
               <li className='texto_small'><a href="#Conta">Minha Conta</a></li>
               <li className='texto_small'><a href='#SobreNos'>Sobre Nós</a></li>
+              <li className='texto_small'><a href='#Contato'>Contato</a></li>
             </ul>
           </div>
         )}
