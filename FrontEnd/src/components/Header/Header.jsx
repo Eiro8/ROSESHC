@@ -38,6 +38,7 @@ function Header() {
             <a href='#Comunidade'><button className='app_header-Button button texto'>Ver Comunidade</button></a>
             <a href='#Builder'><button className='app_header-Button button texto'>Montar PC</button></a>
             <a href='#Noticias'><button className='app_header-Button button texto'>Ver Noticias</button></a>
+            <a href='#Mercado'><button className='app_header-Button button texto'>Mercado</button></a>
           </div>
         </div>
       </div>
