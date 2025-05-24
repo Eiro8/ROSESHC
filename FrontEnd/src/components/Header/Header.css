@@ -10,16 +10,19 @@
     /* ou 'contain', depende do que você quiser */
     background-repeat: no-repeat;
 }
-.app_header .anuncio{
+
+.app_header .anuncio {
     min-width: 100%;
     max-height: 100%;
     border: none;
 }
-.app_header .anuncio img{
+
+.app_header .anuncio img {
     object-fit: contain;
     max-height: 200px;
     max-width: 100%;
 }
+
 .app_header-wrapper {
     height: 100%;
     min-width: 100%;
@@ -59,17 +62,19 @@
 }
 
 .app_header-components .app_header-searchBar input {
-    padding: 10px 25px;  /* padding 10,20 pra 10px em y 20px em x*/
+    padding: 10px 25px;
+    /* padding 10,20 pra 10px em y 20px em x*/
     border-radius: 20px;
     border: none;
     width: 600px;
     max-width: 80%;
-    z-index: 2;     /* outline p tira a borda quando é clicado*/
+    z-index: 2;
+    /* outline p tira a borda quando é clicado*/
     outline: none;
     font-size: 1rem;
 }
 
-.app_header-searchBar .app_header_search-button{
+.app_header-searchBar .app_header_search-button {
     display: flex;
     justify-content: center;
     background: var(--color-branco);
@@ -79,64 +84,62 @@
     padding: 4px;
     transition: .5s ease;
 }
-.app_header-searchBar .app_header_search-button:hover{
+
+.app_header-searchBar .app_header_search-button:hover {
     background-color: var(--color-roses);
 }
+
 .app_header-components .app_header-button {
     display: flex;
     height: 100%;
-    gap: 10px;
+    gap: 2%;
     max-height: fit-content;
     align-items: center;
     justify-content: center;
 }
 
 .app_header-components .app_header-button button {
-    width: 200px;
+    width: 180px;
     height: 30px;
     font-size: 1rem;
-    display: flex;                /* Adiciona Flexbox no botão */
-    align-items: center;          /* Alinha verticalmente */
-    justify-content: center;      /* Alinha horizontamente */
+    display: flex;
+    /* Adiciona Flexbox no botão */
+    align-items: center;
+    /* Alinha verticalmente */
+    justify-content: center;
+    /* Alinha horizontamente */
 }
 
-@media screen and (max-width:1200px) {
+@media screen and (max-width:1100px) {
     .app_header-Title {
         font-size: 2rem;
     }
 
-    .app_header-button {
-        gap: 2%;
+    .app_header .anuncio {
+        display: none;
     }
-
 }
 
 @media screen and (max-width:768px) {
-    .app_header-Title {
+    .app_header .app_header-Title {
         font-size: 1.5rem;
     }
 
-    .app_header-button {
-        gap: 1%;
+    .app_header .app_header-button button {
+        width: 100px;
     }
 
-    .app_header-button button {
-        width: 150px;
-    }
 }
 
 @media screen and (max-width:480px) {
     .app_header-Title {
         font-size: 1.2rem;
     }
-
-    .app_header-button {
-        gap: 1%;
+    .app_header-components .app_header-searchBar{
+        display: none;
     }
-
-    .app_header-button button {
-        width: 120px;
-        max-height: 40px;
-        height: fit-content;
+    .app_header-button{
+        flex-direction: column;
+        gap: none;
     }
 }
