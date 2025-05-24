@@ -65,6 +65,7 @@ svg {
     align-items: center;
     justify-content: start;
     width: 15%;
+    max-width: 350px;
 }
 .app_navbar-search-box input{
     border: none;
