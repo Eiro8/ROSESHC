@@ -43,7 +43,6 @@ const NavBar = () => {
       <ul className='app_navbar-links'>
         <li className='texto'><a href='#Builds'>Builds</a></li>
         <li className='texto'><a href='#Noticias'>Noticias</a></li>
-        <li className='texto'><a href='#Noticias'></a></li>
         <li className='texto'><a href='#Reviews'>Reviews</a></li>
         <li className='texto'><a href='#Mercado'>Mercado</a></li>
       </ul>
