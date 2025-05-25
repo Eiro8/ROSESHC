@@ -1,9 +1,9 @@
-import AboutUs from './components/AboutUs/AboutUs';
-import Builds from './components/Builds/Builds';
-import Header from './components/Header/Header';
-import NavBar from './components/NavBar/NavBar';
-import Noticias from './components/Noticias/Noticias';
-import Footer from './components/Footer/Footer'
+import AboutUs from './components/sections/AboutUs/AboutUs'
+import Builds from './components/sections/Builds/Builds';
+import Header from './components/sections/Header/Header';
+import NavBar from './components/sections/NavBar/NavBar';
+import Noticias from './components/sections/Noticias/Noticias';
+import Footer from './components/sections/Footer/Footer'
 function App() {
   return (
     <div>
