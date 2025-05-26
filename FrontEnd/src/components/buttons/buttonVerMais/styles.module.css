@@ -1,0 +1,24 @@
+.vermais{
+    width: 100%;
+    height: fit-content;
+    margin: 5px;
+}
+.a {
+  font-family: var(--font-base);
+  color: var(--color-cinza-0);
+  background-color: var(--color-background-3);
+  border: 2px solid var(--color-roses);
+  padding: 5px;
+  display: flex;
+  justify-content: center;
+  width: fit-content;
+  border-radius: 2px;
+  transition: .5s ease;
+  cursor: pointer;
+}
+
+.a:hover {
+  background-color: var(--color-background-2);
+  color: var(--color-cinza-0);
+  border-color: var(--color-cinza-0);
+}
