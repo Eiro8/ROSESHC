@@ -1,8 +1,9 @@
 .app_header {
     height: 70vh;
     width: 100%;
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    padding: var(--spacing-sm);
+    grid-template-rows: 50% 50%;
     justify-content: center;
     align-items: center;
     background-image: url('/src/assets/roses_bg_default.png');
@@ -35,6 +36,7 @@
 .app_header-text {
     width: 100%;
     display: flex;
+    /* ADICIONADO para centralizar */
     align-items: center;
     justify-content: center;
 }
@@ -82,64 +84,56 @@
     border: none;
     outline: none;
     padding: 4px;
-    transition: .5s ease;
+    transition: 0.5s ease;
 }
+
 
 .app_header-searchBar .app_header_search-button:hover {
     background-color: var(--color-roses);
 }
 
-.app_header-components .app_header-button {
+/* div dos botoes links de section */
+.app_header-components .app_header-buttons {
     display: flex;
-    height: 100%;
-    gap: 2%;
+    height: fit-content;
+    max-height: 80px;
+    gap: var(--spacing-xs);
     max-height: fit-content;
     align-items: center;
     justify-content: center;
 }
 
-.app_header-components .app_header-button button {
-    width: 180px;
-    height: 30px;
-    font-size: 1rem;
-    display: flex;
-    /* Adiciona Flexbox no botão */
-    align-items: center;
-    /* Alinha verticalmente */
-    justify-content: center;
-    /* Alinha horizontamente */
-}
 
-@media screen and (max-width:1100px) {
+
+@media screen and (max-width: 1280px) {
     .app_header-Title {
-        font-size: 2rem;
+        font-size: var(--font-size-xxl);
     }
 
-    .app_header .anuncio {
+}
+
+@media screen and (max-width: 767px) {
+    .app_header .app_header-Title {
+        font-size: var(--font-size-xxl);
+    }
+
+        .app_header-searchBar{
         display: none;
     }
-}
-
-@media screen and (max-width:768px) {
-    .app_header .app_header-Title {
-        font-size: 1.5rem;
-    }
-
-    .app_header .app_header-button button {
+    .app_header-searchBar input{
         width: 100px;
     }
 
 }
 
-@media screen and (max-width:480px) {
-    .app_header-Title {
-        font-size: 1.2rem;
+@media  screen and (max-width:480px) {
+
+    .app_header-buttons{
+        overflow: hidden;
+        display: flex;
+        overflow-x: scroll;
     }
-    .app_header-components .app_header-searchBar{
+            .app_header-searchBar{
         display: none;
-    }
-    .app_header-button{
-        flex-direction: column;
-        gap: none;
     }
 }

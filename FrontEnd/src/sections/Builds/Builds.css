@@ -3,7 +3,7 @@
     width: 100%;
     padding: 24px 20px;
     /* Reduzido de 40px para 24px */
-    background-color: var(--color-preto);
+    background-color: var(--color-black);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -12,7 +12,7 @@
 
 /* Título */
 .app_build_builds-Box_Titulo {
-    color: var(--color-roses);
+    color: var(--color-accent);
     font-weight: 600;
     text-align: center;
 }
@@ -24,7 +24,7 @@
     overflow: hidden;
     display: flex;
     align-items: center;
-    background-color: var(--color-background-3);
+    background-color: var(--color-bg-tertiary);
     border-radius: 16px;
     padding: 6px 0;
     /* Reduzido de 10px para 6px */
@@ -51,7 +51,7 @@
     flex: 0 0 auto;
     width: 320px;
     max-width: 22vw;
-    background-color: var(--color-cinza-0);
+    background-color: var(--color-gray-100);
     border-radius: 16px;
     padding: 24px;
     display: flex;
@@ -80,13 +80,13 @@
     display: flex;
     align-items: center;
     gap: 12px;
-    border-bottom: 1px solid var(--color-cinzaclaro);
+    border-bottom: 1px solid var(--color-light-gray-variant);
     padding-bottom: 8px;
 }
 
 .app_build_builds .app_build_builds-Nome {
     font-weight: 600;
-    color: var(--color-dark-4);
+    color: var(--color-dark-500);
     font-size: 1rem;
 }
 
@@ -100,18 +100,18 @@
 .app_build_builds .app_build_builds-titulo {
     font-size: 1.1rem;
     font-weight: 700;
-    color: var(--color-cinza-9);
+    color: var(--color-gray-900);
 }
 
 .app_build_builds .app_build_builds-data {
     font-size: 0.85rem;
-    color: var(--color-dark-2);
+    color: var(--color-dark-300);
 }
 
 /* Descrição */
 .app_build_builds-Descricao {
     font-size: 0.95rem;
-    color: var(--color-dark-4);
+    color: var(--color-dark-500);
     line-height: 1.4;
 }
 
@@ -134,14 +134,14 @@
     padding: 10px 20px;
     border-radius: 8px;
     font-size: 1rem;
-    background-color: var(--color-roses);
-    color: var(--color-preto);
-    border: 2px solid var(--color-preto);
+    background-color: var(--color-accent);
+    color: var(--color-black);
+    border: 2px solid var(--color-black);
     transition: background-color 0.3s ease;
 }
 
 .app_build_builds .app_build_builds-Button:hover {
-    background-color: var(--color-cinza-3);
+    background-color: var(--color-gray-400);
 }
 
 /* Anúncio */
@@ -152,8 +152,7 @@
 
 /* >> MEDIA QUERIES << */
 
-
-/* TELAS MÉDIAS*/
+/* TELAS MÉDIAS */
 @media (max-width: 1024px) {
     .app_build_builds {
         width: 280px;
@@ -220,7 +219,7 @@
         font-size: 0.9rem;
         padding: 8px 14px;
     }
-        .app_build_builds-Carrosel .anuncio {
+    .app_build_builds-Carrosel .anuncio {
         width: 60vw;
     }
 }

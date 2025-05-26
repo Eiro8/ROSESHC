@@ -5,6 +5,9 @@ import imagemTeste from '../../assets/nvidia.jpg'
 import imagemTeste2 from '../../assets/intel.png'
 import imagemTeste3 from '../../assets/amd.jpg'
 import fakeAnuncio from '../../assets/anuncio_teste.jpeg'
+import BtnTertiary from '../../components/buttons/ButtonTertiary';
+
+
 function Noticias() 
 
 {
@@ -78,14 +81,8 @@ function Noticias()
         </a>
       </div>
       {/* Botão "ver mais" no final */}
-                  <div className='app_boticias-link_box'>
-                    <a href='Noticias' target='blank'>
-                    <div className='vermais'>
-                      <IoMdAdd/>
-                    <p>Ver mais</p>
-                    </div>
-                    </a>
-                  </div>
+                          {/* Botão "ver mais" no final */}
+                <BtnTertiary link='#Builds' text= {<> <IoMdAdd/> Ver Mais </> } />
     </section>
   )
 }

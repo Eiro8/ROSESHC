@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import './Header.css'
 import { IoMdSearch } from "react-icons/io";
 import anuncioImg from '../../assets/intel.png'
+import BtnPrimary from '../../components/buttons/ButtonPrimary/index'
+import SearchBarFull from '../../components/searchbar';
 
 
 function Header() {
@@ -20,25 +22,23 @@ function Header() {
       </div>
       <div className='app_header-wrapper'>
         <div className='app_header-text'>
-          <p className='app_header-Title h1'>E aí? Oque deseja fazer?</p>
+          <h1 className='app_header-Title '>E aí? Oque deseja fazer?</h1>
         </div>
         <div className='app_header-components'>
           <div className='app_header-searchBar'>
-            <input className='p'
-              placeholder='Pesquisar uma peça...'
-              type='text'
-              value={pesquisa}
-              onChange={(e) => setPesquisa(e.target.value)}
-            />
-            <button className='app_header_search-button' onClick={handlePesquisar}>
-              <IoMdSearch size={20} />
-            </button>
+          <SearchBarFull/>
           </div>
-          <div className='app_header-button'>
-            <a href='#Comunidade'><button className='app_header-Button button p'>Ver Comunidade</button></a>
+          <div className='app_header-buttons'>
+            <BtnPrimary link='#Comunidade' text={'Ver Comunidade'} className='app_header-Button button' />
+            <BtnPrimary link='#Builder' text='Montar PC' />
+            <BtnPrimary link='#Noticias' text='Ver Noticias' />
+            <BtnPrimary link='#Mercado' text='Mercado' />
+
+           {/* <a href='#Comunidade'><button className='app_header-Button button p'>Ver Comunidade</button></a>
             <a href='#Builder'><button className='app_header-Button button p'>Montar PC</button></a>
             <a href='#Noticias'><button className='app_header-Button button p'>Ver Noticias</button></a>
             <a href='#Mercado'><button className='app_header-Button button p'>Mercado</button></a>
+            */}
           </div>
         </div>
       </div>

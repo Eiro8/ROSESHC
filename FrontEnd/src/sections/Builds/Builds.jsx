@@ -1,9 +1,11 @@
 import React, { useRef, useState } from 'react'
 import './Builds.css'
-import VerMais from '../../components/buttons/buttonVerMais/index'
 import { IoMdArrowDropright, IoMdArrowDropleft, IoMdContact } from "react-icons/io";
+import { IoMdAdd } from "react-icons/io";
 import imagemTeste from '../../assets/anuncio_teste.jpeg'; // quando for adicionar imagens, substituir essa imagem test nas builds
 import userBuild from '../../assets/rhc_fullLogo_black.png'
+import BtnTertiary from '../../components/buttons/ButtonTertiary';
+
 
 function Builds() {
 
@@ -187,7 +189,7 @@ function Builds() {
       </div>
 
       {/* Botão "ver mais" no final */}
-                <VerMais link='#Builds' />
+                <BtnTertiary link='#Builds' text= {<> <IoMdAdd/> Ver Mais </> } />
     </section>
   )
 }

@@ -1,6 +1,7 @@
 import React from 'react'
 import './AboutUs.css'
 import imageRHC from '../../assets/RosesHC_White.png'
+import BtnTertiary from '../../components/buttons/ButtonTertiary'
 
 
 function AboutUs() {
@@ -23,11 +24,9 @@ function AboutUs() {
           <a href='#AboutUs'><img src={imageRHC} alt='logo da Roses Hardware Club' /></a>
         </div>
       </div>
-      <div className='app_aboutUs-button'>
-        <a href='#AboutUs'>
-          <button className='vermais'>Saiba mais sobre nós</button>
-        </a>
-      </div>
+
+      <BtnTertiary link='#AboutUs' text='Saiba Mais Sobre Nós!' />
+      
 
     </section>
   )

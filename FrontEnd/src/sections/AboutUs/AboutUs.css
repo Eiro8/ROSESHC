@@ -19,8 +19,7 @@
 .app_aboutUs .app_aboutUs-text_wrapper {
     max-width: 500px;
     flex: 1;
-    white-space: wrap;
-
+    white-space: normal; /* corrigido (wrap não existe) */
 }
 
 .app_aboutUs .app_aboutUs-text_title {
@@ -54,11 +53,12 @@
     width: fit-content;
     height: auto;
 }
-.app_aboutUs .app_aboutUs-content_wrapper .vermais{
+
+.app_aboutUs .app_aboutUs-content_wrapper .vermais {
     display: none;
 }
 
-@media screen and (max-width:1024px) {
+@media screen and (max-width: 1024px) {
     .app_aboutUs .app_aboutUs-content_wrapper {
         gap: 1rem;
     }
@@ -70,30 +70,33 @@
     .app_aboutUs .app_aboutUs-text {
         font-size: 1.5rem;
     }
-
 }
 
 @media screen and (max-width: 768px) {
     .app_aboutUs .app_aboutUs-text {
         font-size: 0.8rem;
     }
-    .app_aboutUs .app_aboutUs-img img{
+
+    .app_aboutUs .app_aboutUs-img img {
         max-width: 300px;
     }
 }
 
-@media screen and (max-width:480px) {
-    .app_aboutUs .app_aboutUs-content_wrapper{
+@media screen and (max-width: 480px) {
+    .app_aboutUs .app_aboutUs-content_wrapper {
         flex-direction: column;
         gap: 0;
     }
-    .app_aboutUs .app_aboutUs-text_title{
-        font-size: 2rem   
+
+    .app_aboutUs .app_aboutUs-text_title {
+        font-size: 2rem;
     }
-        .app_aboutUs .app_aboutUs-text {
+
+    .app_aboutUs .app_aboutUs-text {
         display: none;
     }
-    .app_aboutUs .app_aboutUs-content_wrapper .vermais{
+
+    .app_aboutUs .app_aboutUs-content_wrapper .vermais {
         display: flex;
     }
 }
