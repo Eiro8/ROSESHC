@@ -1,0 +1,26 @@
+
+.button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: var(--color-accent);
+    color: var(--color-black);
+    border: 2px solid var(--color-black);
+    transition: background-color 0.3s ease;
+}
+.button:hover {
+    background-color: var(--color-gray-200);
+}
+
+.text {
+  display: flex;
+  align-items: center;
+  font-size: var(--font-size-md);
+}
+
+@media screen and (max-width: 480px) {
+  .text{
+    font-size: var(--font-size-xs);
+  }
+
+}

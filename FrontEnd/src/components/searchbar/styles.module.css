@@ -1,0 +1,16 @@
+.SearchBarFull {
+    background-color: var(--color-white);
+    color: var(--color-black);
+    width: 400px;
+    height: 50px;
+    border: none;
+    padding: var(--spacing-sm);
+}
+
+.input {
+    color: var(--color-black);
+    font-size: var(--font-size-sm);
+    font: var(--font-base);
+
+
+}

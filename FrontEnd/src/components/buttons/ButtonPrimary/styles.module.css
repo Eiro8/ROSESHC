@@ -1,0 +1,31 @@
+.button {
+    background-color: var(--color-white);
+    border-radius: var(--radius-full);
+    padding: var(--radius-sm);
+    margin: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    width: 150px;
+    height: 30px;
+    transition: .5s ease;
+}
+
+.text {
+    font-size: var(--font-size-md);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-md);
+    color: var(--color-black);
+}
+
+.button:hover {
+    background-color: var(--color-accent);
+}
+
+@media screen and (max-width:768px) {
+    .button {
+        height: 40px;
+        width: 100px;
+    }
+}

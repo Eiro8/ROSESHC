@@ -1,0 +1,28 @@
+.button {
+  color: var(--color-gray-300);
+  background-color: var(--color-bg-primary);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+  margin: var(--radius-sm);
+  padding: var(--radius-sm);
+  width: fit-content;
+  transition: .5s ease;
+  cursor: pointer;
+}
+
+.button:hover {
+  border-color: var(--color-gray-500);
+}
+
+.text {
+  display: flex;
+  align-items: center;
+  font-size: var(--font-size-md);
+}
+
+@media screen and (max-width: 480px) {
+  .text{
+    font-size: var(--font-size-xs);
+  }
+
+}
