@@ -1,14 +1,26 @@
 .SearchBarFull {
     background-color: var(--color-white);
     color: var(--color-black);
-    width: 400px;
-    height: 50px;
+    border-radius: var(--radius-full);
+    padding: var(--space-xs);
+    display: flex;
+    align-items: center;
+    height: fit-content;
     border: none;
-    padding: var(--spacing-sm);
 }
 
 .input {
     color: var(--color-black);
-    font-size: var(--font-size-sm);
-    font: var(--font-base);
+    font-size: var(--font-size-md);
+    font-family: var(--font-base);
+    background-color: var(--color-white);
+    padding: var(--space-xs);
+    border-radius: var(--radius-full);
+    border: none;
+    /* outline p tira a borda quando é clicado*/
+    outline: none;
+    height: 10px;
+    max-width: 400px;
+    width: 100%;
+    min-width: 100px;
 }
