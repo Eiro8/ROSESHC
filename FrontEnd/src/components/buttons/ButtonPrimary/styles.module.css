@@ -1,15 +1,19 @@
 .button {
     background-color: var(--color-white);
     border-radius: var(--radius-full);
-    padding: var(--radius-sm);
-    margin: var(--radius-sm);
+    padding: var(--space-xs) var(--space-md);
     display: flex;
     align-items: center;
     justify-content: center;
+    overflow: hidden;
     border: none;
-    width: 150px;
-    height: 30px;
-    transition: .5s ease;
+    width: 100%;
+    min-width: fit-content;
+    /* caso venha usar eles em um display flex, colocar flex: 0 0 auto; para eles nao reduzirem tamanho */
+    height: fit-content;
+    transition: .3s ease;
+    text-decoration: none;
+    cursor: pointer;
 }
 
 .text {
@@ -17,15 +21,14 @@
     font-weight: var(--font-weight-regular);
     line-height: var(--line-height-md);
     color: var(--color-black);
+    white-space: nowrap;
+    /* impede quebra de linha tipo aaaaa
+                                    aaaa 
+                                    
+                                    tlg?*/
+    text-overflow: ellipsis;
 }
 
 .button:hover {
     background-color: var(--color-accent);
-}
-
-@media screen and (max-width:768px) {
-    .button {
-        height: 40px;
-        width: 100px;
-    }
 }
