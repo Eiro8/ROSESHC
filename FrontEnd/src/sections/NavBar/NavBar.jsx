@@ -2,11 +2,14 @@ import React, { useState } from 'react'
 import './NavBar.css'
 import RosesICON from '../../assets/rhc_fullLogo_white.png' // minha logo
 import { GiHamburgerMenu } from 'react-icons/gi'
-import { IoMdClose } from "react-icons/io";
-import { IoMdSearch } from "react-icons/io";
-import { IoMdHeart } from "react-icons/io";
-import { IoMdContact } from "react-icons/io";
-import { IoMdConstruct } from "react-icons/io";
+import { IoMdClose, IoMdSearch, IoMdHeart, IoMdContact, IoMdConstruct } from "react-icons/io";
+import LinkPrimary from '../../components/links/LinkPrimary';
+import LinkSecondary from '../../components/links/LinkSecondary';
+import UserBanner from '../../components/banner/UserBanner';
+import SearchBarFull from '../../components/inputs/InputSearchBar';
+import LinkSVG from '../../components/links/LinkSVG';
+import ButtonSVG from '../../components/buttons/ButtonSVG';
+import ImageLink from '../../components/imageLink/index'
 
 const NavBar = () => {
   // boolean para usar o GiHamburger, nosso hamburgi
@@ -35,80 +38,63 @@ const NavBar = () => {
 
   return (
     <nav className='app_navbar'>
-      {/* a logo da minha pag, dentro da div por motivos de estilizacao */}
       <div className='app_navbar-logo'>
-        <a href='#Home'><img src={RosesICON} alt="RosesHClub" className='logo' /></a>
+        <ImageLink link={'#Home'} src={RosesICON} alt={'RosesHClub'} />
       </div>
-      {/* Links da Navbar, vao levar o usuario pra cada parte da pag */}
       <ul className='app_navbar-links'>
-        <li className='p'><a href='#Builds'>Builds</a></li>
-        <li className='p'><a href='#Noticias'>Noticias</a></li>
-        <li className='p'><a href='#Reviews'>Reviews</a></li>
-        <li className='p'><a href='#Mercado'>Mercado</a></li>
+        <li><LinkPrimary link={'#Builds'} text='Builds' /></li>
+        <li><LinkPrimary link={'#Noticias'} text='Noticias' /></li>
+        <li><LinkPrimary link={'#Reviews'} text='Reviews' /></li>
+        <li><LinkPrimary link={'#Mercado'} text='Mercado' /></li>
+        <li><LinkPrimary link={'#Peças'} text='Peças' /> </li>
       </ul>
-      {/* div da navbar pra quando se esta em um dispositivo de tela menor, configurado no css pra apresentar o GiHamburger ao inves dos links conforme o tamanho da tela */}
       <div className='app_navbar-smallscreen'>
-        <GiHamburgerMenu color='#fff' fontSize={27} onClick={() => setToggleMenu(true)} />
+        <ButtonSVG title={'Abrir Menu'} onClick={() => setToggleMenu(true)}
+          svg={
+            <GiHamburgerMenu
+              color='#fff'
+              fontSize={27}
+            />}
+        />
+
         {/* caso o toggleMenu esteja ativado, ira ativar o navbarsmallscreen overlay, precisando ser clicado no GiHamburger denovo para sair do overlay */}
         {toggleMenu && (
           <div className='app_navbar-smallscreen_overlay'>
-            <IoMdClose className='overlay_close' color='#fff' fontSize={27} onClick={() => setToggleMenu(false)} />
+            <div className='app_navbar-smallscreen_overlay_header'>
+              <ImageLink src={RosesICON} alt={'RosesHClub'} link={'#Home'} />
+              <ButtonSVG title={'Fechar Menu'} onClick={() => setToggleMenu(false)} svg={< IoMdClose color='#fff' fontSize={27} />} ClassName='overlay_close' />
+            </div>
+            <h3 className='app_navbar-h3'>Seções do site</h3>
             <ul className='app_navbar-smallscreen-links'>
-              <a href='#Home'><img src={RosesICON} alt='RosesHClub' className='logo'/></a>
-              <li className='texto-title_small h2'>Categorias</li>
-              <li className='texto_small p'><a href='#Builds'>Builds</a></li>
-              <li className='texto_small p'><a href='#Noticias'>Noticias</a></li>
-              <li className='texto_small p'><a href='#Mercado'>Mercado</a></li>
-              <li className='texto_small p'><a href='#Reviews'></a>Reviews</li>
-              <li className='texto-title_small h2'>Ajuda e Informações</li>
-              <li className='texto_small p'><a href="#Conta">Minha Conta</a></li>
-              <li className='texto_small p'><a href='#SobreNos'>Sobre Nós</a></li>
-              <li className='texto_small p'><a href='#Contato'>Contato</a></li>
+              <li><LinkSecondary link={'#Builds'} text='Builds' /></li>
+              <li><LinkSecondary link={'#Noticias'} text='Noticias' /></li>
+              <li><LinkSecondary link={'#Reviews'} text='Reviews' /></li>
+              <li><LinkSecondary link={'#Mercado'} text='Mercado' /></li>
+              <li><LinkSecondary link={'#Peças'} text='Peças' /> </li>
+            </ul>
+            <h3 className='app_navbar-h3'>Ajuda e Informações</h3>
+            <ul className='app_navbar-smallscreen-links'>
+              <li><LinkSecondary link={'#Conta'} text='Conta' /></li>
+              <li><LinkSecondary link={'#SobreNos'} text='Sobre nós' /></li>
+              <li><LinkSecondary link={'#Contato'} text='Contato' /> </li>
             </ul>
           </div>
         )}
       </div>
-      {/* os componentes da navbar, ou seja:  os svgs de conta, builder e favoritos e a caixa de pessquisa */}
       <div className='app_navbar-components'>
-        {/* Barra de Fecha */}
-        <div className='app_navbar-search'>
-          <IoMdSearch color='#fff' fontSize={27} onClick={Pesquisa} />
+        <div className='app_navbar-searchBar'>
+          <SearchBarFull placeholder={'Clique para pesquisar'} />
         </div>
-        {searchVisible && (
-          <div className='app_navbar-search-box'>
-            <IoMdClose color='#fff' fontSize={27} onClick={FechaPesquisa} /> {/* pra fechar a pesquisa */}
-            <input
-              type='text'
-              placeholder='  Pesquisar...'
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)} // para atualizar input conforme o user digita
-            />
-          </div>
-        )}
-        <div className='app_navbar-imgbutton'>
-          <div className='app_navbar-builder'>
-
-            < a href='#Builder'><IoMdConstruct color='#fff' fontSize={27} onClick={() => { }} /></a>
-          </div>
-          <div className='app_navbar-favorites'>
-            <a href='#Favoritos'><IoMdHeart color='#fff' fontSize={27} onClick={() => { }} /></a>
-          </div>
-          <div className='app_navbar-account'>
-            {Logado ? (
-              // Se o usuário está logado, mostra o SVG
-              <a href='#Conta'>
-                <IoMdContact color='#fff' fontSize={27} />
-              </a>
-            ) : (
-              // Se não está logado, mostra Logar | Registrar
-              <div className='app_navbar-login p'>
-                <a href="#login" style={{ marginRight: '10px', color: '#fff' }}>Logar | Registrar</a> 
-              </div>
-            )}
-          </div>
+        <div className='app_navbar-login'>
+          {Logado ? (
+            <UserBanner />
+          ) : (
+            <LinkSVG svg={<IoMdContact color='#fff' fontSize={27} title='Registrar-se' />} link={'#Login'} />
+          )}
         </div>
       </div>
-    </nav>
+
+    </nav >
 
   )
 }

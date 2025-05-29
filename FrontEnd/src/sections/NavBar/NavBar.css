@@ -1,37 +1,26 @@
-/* div da nabar sla pq to comentando isso obv q é a navbar wtf bomboclat*/
 .app_navbar {
-    background-color: var(--color-preto);
-    color: var(--color-cinzac);
+    background-color: var(--color-black);
+    color: var(--color-grey-600);
     width: 100%;
-    min-height: 20px;
+    min-height: 40px;
+    max-height: 100px;
+    overflow: hidden;
     display: flex;
     flex-direction: row;
     position: relative;
     align-items: center;
-    padding: 0px 10px 0px 10px;
-} 
-
-svg {
-    cursor: pointer;
+    padding: var(--space-md);
+    gap: var(--space-sm);
 }
-
-/* div da logo */
 .app_navbar-logo {
-    width: fit-content;
-    height: 100%;
-    justify-content: flex-start;
-    align-items: center;
-    display: flex; /* importante para alinhar o conteúdo */
+  height: 80px;
+  width: auto;
 }
-
-/*ajustando tamanho da imagem da minha logo*/
 .app_navbar-logo img {
-    max-height: 100px;
-    min-height: 30px;
-    width: auto;
+  height: 100%;
+  width: auto;
+  object-fit: contain;
 }
-
-/* div dos links da pagina, comunidade, hub, builds sla mais oq vou colocar nessa jaca*/
 .app_navbar-links {
     flex: 1;
     display: flex;
@@ -43,189 +32,73 @@ svg {
     left: 50%;
     transform: translateX(-50%);
 }
-
-/*estilizando os links em si*/
-.app_navbar-links li {
-    margin: 0 1rem;
-    cursor: pointer;
-}
-
-/*animacao hover dos links*/
-.app_navbar-links li:hover {
-    color: var(--color-branco);
-    transition-duration: 0.4s;
-    border-bottom: solid 1px var(--color-roses);
-}
-
 .app_navbar-components {
     display: flex;
+    flex-direction: row;
     justify-content: end;
-    gap: 10px;
+    align-items: center;
+    gap: var(--space-sm);
     width: 100%;
-    padding: 15px;
 }
-
-.app_navbar-search {
-    display: flex;
-    align-items: center;
-}
-
-.app_navbar-search-box {
-    display: flex;
-    align-items: center;
-    justify-content: start;
-    width: 15%;
-    max-width: 350px;
-}
-
-.app_navbar-search-box input {
-    border: none;
+.app_navbar-searchBar{
+    display: none;
     width: 100%;
-    height: 25px;
-    border-radius: 15px;
-    padding: 0 10px;
-}
-
-/* componente botão com imagem */
-.app_navbar-components .app_navbar-imgbutton {
-    display: flex;
+    justify-content: center;
     align-items: center;
-    gap: 10px;
-    justify-content: end;
 }
-
-/*secao de login da pagina, estilizacao pura*/
-.app_navbar-login {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    margin-bottom: 1px;
-}
-
-/* animacao tosca  do login, repeti sla pq*/
-.app_navbar-login:hover {
-    color: var(--color-branco);
-    transition-duration: 0.4s;
-    border-bottom: solid 1px var(--color-roses);
-}
-
 /* o hamburguer da pagina, contem os links dentro*/
 .app_navbar-smallscreen {
     display: none;
     justify-content: start;
 }
-
 /* o overlay da navbar, configurando os elementos dentro do hamburger */
 .app_navbar-smallscreen_overlay {
     position: fixed;
+    overflow-x: hidden;
+    gap: var(--space-xl);
+    padding: var(--space-md);
+    background: var(--color-black);
+    display: flex;
+    flex-direction: column;
+    /* para ficar no topo da esquerda top e left 0*/
     top: 0;
     left: 0;
-    width: 20%;
-    height: 100vh;
-    transition: 0.5s ease;
-    flex-direction: column;
+    min-width: 200px;
+    max-width: 300px;
+    height: 100%;
     z-index: 5;
-    background: var(--color-preto);
-    overflow-x: hidden;
-    padding: 15px;    
+    transition: 0.5s ease;
 }
-
-.app_navbar-smallscreen_overlay .texto-title_small {
-    border-bottom: solid 1px var(--color-roses);
-    color: var(--color-roses);
+.app_navbar-smallscreen_overlay .app_navbar-h3 {
+    color: var(--color-accent);
+    font-weight: var(--font-weight-regular);
 }
-
-/* o hamburger do overlay.*/
-.app_navbar-smallscreen_overlay .overlay_close {
-    font-size: 2em;
-    cursor: pointer;
-    color: var(--color-branco);
-    position: absolute;
-    top: 20px;
-    right: 20px;
-    justify-content: start;
-}
-
-/* estilizacao do overlay do smallscreen*/
 .app_navbar-smallscreen-links {
     list-style: none;
     display: flex;
     flex-direction: column;
-    gap: 40px;
+    gap: var(--space-xl);
+}
+.app_navbar-smallscreen_overlay_header{
+    display: grid;
+    grid-template-columns: 50% 50%;
 }
 
-/* animacao hover dos intens do smallscreen ( obviamente os li's*/
-.app_navbar-smallscreen-links .texto_small :hover {
-    border-bottom: 1px solid var(--color-roses);
-    color: var(--color-branco);
-    transition: 0.5s ease;
-    cursor: pointer;
-}
-
-/* definindo tamanho da img do overlay*/
-.app_navbar-smallscreen-links img {
-    width: 100px;
-}
-
-@media screen and (max-width: 2000px) {
-    .app_navbar-logo img {
-        width: 100px;
+@media screen and (max-width: 768px) {
+    .app_navbar-links {
+        display: none;
     }
-}
-
-@media screen and (max-width: 1780px) {
-    .app_navbar-smallscreen {
+    .app_navbar-searchBar{
+    display: flex;
+ }
+ .app_navbar-smallscreen {
         display: flex;
         align-items: start;
     }
 
-    .app_navbar-links {
+}
+@media screen and (max-width:480px){
+    .app_navbar-logo{
         display: none;
-    }
-
-    .app_navbar-smallscreen_overlay {
-        width: 40%;
-    }
-
-    .app_navbar-smallscreen-links img {
-        width: 70px;
-    }
-
-    .app_navbar-search-box {
-        width: 50%;
-    }
-}
-
-@media screen and (max-width: 650px) {
-    .app_navbar {
-        padding: 1rem;
-    }
-
-    .app_navbar-logo img {
-        width: 50px;
-    }
-
-    .app_navbar-login {
-        display: none;
-    }
-
-    .app_navbar-smallscreen_overlay {
-        width: 60%;
-    }
-
-    .app_navbar-smallscreen-links img {
-        width: 70px;
-    }
-}
-
-@media screen and (max-width: 400px) {
-    .app_navbar-smallscreen_overlay {
-        width: 80%;
-    }
-}
-
-@media screen and (max-width: 300px) {
-    .app_navbar-smallscreen_overlay {
-        width: 100%;
     }
 }
