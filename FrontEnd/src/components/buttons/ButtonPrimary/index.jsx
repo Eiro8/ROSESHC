@@ -3,7 +3,7 @@ import styles from './styles.module.css'
 
 const BtnPrimary = ({link, text}) => {
   return (
-    <a href={link} target='self' rel='noreferrer noopener' className={styles.button}>
+    <a href={link} target='self' rel='noreferrer noopener' className={styles.button} title={text}>
         <p className={styles.text}>{text}</p>
     </a>
   )
