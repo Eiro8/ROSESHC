@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 import './Header.css'
 import { IoMdSearch } from "react-icons/io";
-import anuncioImg from '../../assets/intel.png'
 import BtnPrimary from '../../components/buttons/ButtonPrimary/index'
-import SearchBarFull from '../../components/searchbar';
+import SearchBarFull from '../../components/inputs/InputSearchBar/index'
+import Anuncio from '../../components/anuncio';
 
 
 function Header() {
@@ -16,8 +16,17 @@ function Header() {
   return (
     <header className='app_header'>
 
-      <div className='anuncio'>
-        <img src={anuncioImg} alt="Anuncio " />
+      <div className='anuncioContainer'>
+        <Anuncio/>
+
+        {/* codigo real de anuncio do google, buscar aprender sobre como funcionam pois eu já ajustei o .anuncio
+        <ins className="adsbygoogle"
+          style={{ display: 'block', width: '100%', height: '200px' }}
+          data-ad-client="ca-pub-xxxxxxxxxxxxxxxx"
+          data-ad-slot="yyyyyyyyyy"
+          data-ad-format="auto"
+          data-full-width-responsive="true"></ins>
+          */}
       </div>
 
       <div className='app_header_content-wrapper'>
