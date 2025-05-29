@@ -234,7 +234,6 @@ a {
 }
 
 
-
 .anuncio {
   justify-content: center;
   border-radius: 8px;
@@ -270,17 +269,3 @@ p {
 /* a estilização de botoes em que há svg's dentro. ex:
     <button classname='svg'><SVG/></button>
 */
-.BtnSvg {
-  padding: var(--space-xs);
-  border-radius: var(--radius-full);
-  border: none;
-  display: flex;
-  align-items: center;
-  background-color: transparent;
-  transition: .5s ease;
-}
-
-.BtnSvg:hover {
-  background-color: var(--color-transparent);
-
-}
