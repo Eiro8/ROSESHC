@@ -1,0 +1,33 @@
+.PerformanceDiv {
+    padding: var(--space-xs);
+    border-radius: var(--radius-md);
+    background-color: var(--color-background-3);
+    color: var(--color-text-primary);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 2px solid var(--color-background-2);
+    height: 150px;
+    width: 80px;
+}
+.img{
+    width: 100%;
+    height: 75px;
+    object-fit: cover;
+    border-radius: var(--radius-xl);
+}
+.FPSWrapper{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    font-size: var(--font-size-lg);
+}
+.FPS{
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-accent);
+}
