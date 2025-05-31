@@ -6,11 +6,7 @@ function Footer() {
     <footer className='app_footer'>
       <div className='app_footer-container'>
         <div className='app_footer-column app_footer-brand'>
-          <address>{/*
-            Rua Exemplo, 123<br />
-            São Paulo, SP - Brasil<br />
-            <br />
-            <strong>Telefone:</strong> +55 11 9999-9999<br />*/}
+          <address>
             <strong>Email:</strong> support@rhc.com
           </address>
         </div>

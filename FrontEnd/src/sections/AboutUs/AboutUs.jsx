@@ -1,7 +1,7 @@
 import React from 'react'
 import './AboutUs.css'
 import imageRHC from '../../assets/RosesHC_White.png'
-import BtnTertiary from '../../components/buttons/ButtonTertiary'
+import LinkBtnTertiary from '../../components/links/ButtonLinks/ButtonTertiary'
 
 
 function AboutUs() {
@@ -25,7 +25,7 @@ function AboutUs() {
         </div>
       </div>
 
-      <BtnTertiary link='#AboutUs' text='Saiba Mais Sobre Nós!' />
+      <LinkBtnTertiary link='#AboutUs' text='Saiba Mais Sobre Nós!' />
       
 
     </section>

@@ -2,23 +2,17 @@
 .app_build{
     width: 100%;
     padding: 24px 20px;
-    /* Reduzido de 40px para 24px */
     background-color: var(--color-black);
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 24px;
 }
-
-/* Título */
-.app_build_builds-Box_Titulo {
+.app_build-title {
     color: var(--color-accent);
-    font-weight: 600;
-    text-align: center;
 }
-
 /* Carrossel wrapper */
-.app_build_builds-Carrosel_Box {
+.app_build-wrapper {
     position: relative;
     width: 100%;
     overflow: hidden;
@@ -27,11 +21,8 @@
     background-color: var(--color-bg-tertiary);
     border-radius: 16px;
     padding: 6px 0;
-    /* Reduzido de 10px para 6px */
 }
-
-/* Carrossel horizontal */
-.app_build_builds-Carrosel {
+.app_build-carrosel {
     display: flex;
     overflow-x: auto;
     scroll-behavior: smooth;
@@ -40,112 +31,12 @@
     width: 100%;
     scrollbar-width: none;
 }
-
-.app_build_builds-Carrosel::-webkit-scrollbar {
+.app_build-carrosel::-webkit-scrollbar {
     display: none;
 }
 
-/* Cartão da Build */
-/* Estilização refinada da build individual */
-.app_build_builds {
-    flex: 0 0 auto;
-    width: 320px;
-    max-width: 22vw;
-    background-color: var(--color-gray-100);
-    border-radius: 16px;
-    padding: 24px;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.app_build_builds:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
-}
-
-.app_build_builds .app_build_builds-img img {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 4 / 3;
-    border-radius: 12px;
-    object-fit: contain;
-    max-width: 600px;
-}
-
-/* Seção de usuário */
-.app_build_builds .app_build_builds-User {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    border-bottom: 1px solid var(--color-light-gray-variant);
-    padding-bottom: 8px;
-}
-
-.app_build_builds .app_build_builds-Nome {
-    font-weight: 600;
-    color: var(--color-dark-500);
-    font-size: 1rem;
-}
-
-/* Informações da build */
-.app_build_builds .app_build_builds-info_wrapper {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-}
-
-.app_build_builds .app_build_builds-titulo {
-    font-size: 1.1rem;
-    font-weight: 700;
-    color: var(--color-gray-900);
-}
-
-.app_build_builds .app_build_builds-data {
-    font-size: 0.85rem;
-    color: var(--color-dark-300);
-}
-
-/* Descrição */
-.app_build_builds-Descricao {
-    font-size: 0.95rem;
-    color: var(--color-dark-500);
-    line-height: 1.4;
-}
-
-/* Preço */
-.app_build_builds-Preco {
-    font-size: 1.2rem;
-    font-weight: bold;
-    color: green;
-    align-self: flex-start;
-}
-
-/* Botão interativo */
-.app_build_builds .app_build_builds-interact {
-    display: flex;
-    justify-content: center;
-    margin-top: auto;
-}
-
-.app_build_builds .app_build_builds-Button {
-    padding: 10px 20px;
-    border-radius: 8px;
-    font-size: 1rem;
-    background-color: var(--color-accent);
-    color: var(--color-black);
-    border: 2px solid var(--color-black);
-    transition: background-color 0.3s ease;
-}
-
-.app_build_builds .app_build_builds-Button:hover {
-    background-color: var(--color-gray-400);
-}
-
 /* Anúncio */
-.app_build_builds-Carrosel .anuncio {
+.app_build-carrosel .anuncio {
     display: flex;
     width: 40vw;
 }
@@ -177,7 +68,7 @@
         padding: 8px 16px;
     }
 
-    .app_build_builds-Carrosel .anuncio {
+    .app_build-carrosel .anuncio {
         width: 50vw;
     }
 }

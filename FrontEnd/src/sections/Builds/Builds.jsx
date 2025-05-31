@@ -1,11 +1,9 @@
 import React, { useRef, useState } from 'react'
 import './Builds.css'
-import { IoMdArrowDropright, IoMdArrowDropleft, IoMdContact } from "react-icons/io";
-import { IoMdAdd } from "react-icons/io";
-import imagemTeste from '../../assets/anuncio_teste.jpeg'; // quando for adicionar imagens, substituir essa imagem test nas builds
-import userBuild from '../../assets/rhc_fullLogo_black.png'
-import BtnTertiary from '../../components/buttons/ButtonTertiary';
-
+import { IoMdAdd, IoMdArrowDropright, IoMdArrowDropleft } from "react-icons/io";
+import LinkBtnTertiary from '../../components/links/ButtonLinks/ButtonTertiary';
+import ButtonSVG from '../../components/buttons/ButtonSVG';
+import BuildCard from '../../components/cards/BuildCard';
 
 function Builds() {
 
@@ -24,172 +22,27 @@ function Builds() {
       carroselRef.current.scrollLeft += 300;
     }
   };
+ 
 
-  
+
+
   return (
-    <section className='app_build'>
-      <p className='app_build_builds-Box_Titulo h2'>BUILDS DA COMUNIDADE</p>
-      <div className="app_build_builds-Carrosel_Box container">
+    <section className='app_build container'>
+      <h2 className='app_build-title'>BUILDS DA COMUNIDADE</h2>
+      <div className="app_build-wrapper">
         <div className="arrow left">
-          <IoMdArrowDropleft color="#ffff" size={30} onClick={scrollEsq} />
+          <ButtonSVG onClick={scrollEsq} title={'Scroll para esquerda'} svg={<IoMdArrowDropleft color="#ffff" size={30} />} />
         </div>
-        <div className="app_build_builds-Carrosel" ref={carroselRef}>
-          
-          {/* Aqui começam as builds uma por uma */}
-          <div className="app_build_builds" id='teste1'>
-            <div className='app_build_builds-img'>
-              <img src={userBuild} alt='Não Conseguimos Carregar a Imagem :(' />
-            </div>
-            <div className='app_build_builds-User'>
-              <div className='app_build_builds-Foto'>
-                <IoMdContact color='#000000' size={27} onClick={() => { }} />
-              </div>
-              <div className='app_build_builds-Nome p'>Nome</div>
-            </div>
-            <div className='app_build_builds-info_wrapper'>
-              <div className='app_build_builds-titulo h3'>Build pra fortnite</div>
-              <div className='app_build_builds-data p'>Criado em: 01/05/2025</div>
-            </div>
-            <div className='app_build_builds-Descricao p_small'>
-              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
-            </div>
-            <div className='app_build_builds-Preco p'>1.590,99 R$</div>
-            <div className='app_build_builds-interact'>
-              <button className='app_build_builds-Button button p'>VER BUILD</button>
-            </div>
-          </div>
-
-          <div className="app_build_builds" id='teste2'>
-            <div className='app_build_builds-img'>
-              <img src={userBuild} alt='Não Conseguimos Carregar a Imagem :(' />
-            </div>
-            <div className='app_build_builds-User'>
-              <div className='app_build_builds-Foto'>
-                <IoMdContact color='#000000' size={27} onClick={() => { }} />
-              </div>
-              <div className='app_build_builds-Nome p'>Nome</div>
-            </div>
-            <div className='app_build_builds-info_wrapper'>
-              <div className='app_build_builds-titulo h3'>Build pra fortnite</div>
-              <div className='app_build_builds-data p'>Criado em: 01/05/2025</div>
-            </div>
-            <div className='app_build_builds-Descricao p_small'>
-              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
-            </div>
-            <div className='app_build_builds-Preco p'>1.590,99 R$</div>
-            <div className='app_build_builds-interact'>
-              <button className='app_build_builds-Button button p'>VER BUILD</button>
-            </div>
-          </div>
-
-          {/* Configurar para aparecer um anuncio cada 3/4 builds */}
-          <div className='anuncio'>
-            <img src={imagemTeste} alt="Anuncio" className='anuncio_img' />
-          </div>
-
-          {/* repetição do anuncio teste 1 e 2 e o anuncio, apenas para visualização ignorar */}
-          <div className="app_build_builds" id='teste2'>
-            <div className='app_build_builds-img'>
-              <img src={userBuild} alt='Não Conseguimos Carregar a Imagem :(' />
-            </div>
-            <div className='app_build_builds-User'>
-              <div className='app_build_builds-Foto'>
-                <IoMdContact color='#000000' size={27} onClick={() => { }} />
-              </div>
-              <div className='app_build_builds-Nome p'>Nome</div>
-            </div>
-            <div className='app_build_builds-info_wrapper'>
-              <div className='app_build_builds-titulo h3'>Build pra fortnite</div>
-              <div className='app_build_builds-data p'>Criado em: 01/05/2025</div>
-            </div>
-            <div className='app_build_builds-Descricao p_small'>
-              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
-            </div>
-            <div className='app_build_builds-Preco p'>1.590,99 R$</div>
-            <div className='app_build_builds-interact'>
-              <button className='app_build_builds-Button button p'>VER BUILD</button>
-            </div>
-          </div>
-          <div className="app_build_builds" id='teste2'>
-            <div className='app_build_builds-img'>
-              <img src={userBuild} alt='Não Conseguimos Carregar a Imagem :(' />
-            </div>
-            <div className='app_build_builds-User'>
-              <div className='app_build_builds-Foto'>
-                <IoMdContact color='#000000' size={27} onClick={() => { }} />
-              </div>
-              <div className='app_build_builds-Nome p'>Nome</div>
-            </div>
-            <div className='app_build_builds-info_wrapper'>
-              <div className='app_build_builds-titulo h3'>Build pra fortnite</div>
-              <div className='app_build_builds-data p'>Criado em: 01/05/2025</div>
-            </div>
-            <div className='app_build_builds-Descricao p_small'>
-              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
-            </div>
-            <div className='app_build_builds-Preco p'>1.590,99 R$</div>
-            <div className='app_build_builds-interact'>
-              <button className='app_build_builds-Button button p'>VER BUILD</button>
-            </div>
-          </div>
-          <div className='anuncio'>
-            <img src={imagemTeste} alt="Anuncio" className='anuncio_img' />
-          </div>
-          <div className="app_build_builds" id='teste2'>
-            <div className='app_build_builds-img'>
-              <img src={userBuild} alt='Não Conseguimos Carregar a Imagem :(' />
-            </div>
-            <div className='app_build_builds-User'>
-              <div className='app_build_builds-Foto'>
-                <IoMdContact color='#000000' size={27} onClick={() => { }} />
-              </div>
-              <div className='app_build_builds-Nome p'>Nome</div>
-            </div>
-            <div className='app_build_builds-info_wrapper'>
-              <div className='app_build_builds-titulo h3'>Build pra fortnite</div>
-              <div className='app_build_builds-data p'>Criado em: 01/05/2025</div>
-            </div>
-            <div className='app_build_builds-Descricao p_small'>
-              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
-            </div>
-            <div className='app_build_builds-Preco p'>1.590,99 R$</div>
-            <div className='app_build_builds-interact'>
-              <button className='app_build_builds-Button button p'>VER BUILD</button>
-            </div>
-          </div>
-          <div className="app_build_builds" id='teste2'>
-            <div className='app_build_builds-img'>
-              <img src={userBuild} alt='Não Conseguimos Carregar a Imagem :(' />
-            </div>
-            <div className='app_build_builds-User'>
-              <div className='app_build_builds-Foto'>
-                <IoMdContact color='#000000' size={27} onClick={() => { }} />
-              </div>
-              <div className='app_build_builds-Nome p'>Nome</div>
-            </div>
-            <div className='app_build_builds-info_wrapper'>
-              <div className='app_build_builds-titulo h3'>Build pra fortnite</div>
-              <div className='app_build_builds-data p'>Criado em: 01/05/2025</div>
-            </div>
-            <div className='app_build_builds-Descricao p_small'>
-              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam veritatis consequatur vitae eaque dolor...
-            </div>
-            <div className='app_build_builds-Preco p'>1.590,99 R$</div>
-            <div className='app_build_builds-interact'>
-              <button className='app_build_builds-Button button p'>VER BUILD</button>
-            </div>
-          </div>
-          <div className='anuncio'>
-            <img src={imagemTeste} alt="Anuncio" className='anuncio_img' />
-          </div>
+        <div className="app_build-carrosel" ref={carroselRef}>
+          <BuildCard />
         </div>
         <div className="arrow right">
-          <IoMdArrowDropright color="#ffff" size={30} onClick={scrollDir} />
+          <ButtonSVG svg={ <IoMdArrowDropright color="#ffff" size={30} /> } onClick={scrollDir} title='scroll pra direita'  />
         </div>
       </div>
 
       {/* Botão "ver mais" no final */}
-                <BtnTertiary link='#Builds' text= {<> <IoMdAdd/> Ver Mais </> } />
+      <LinkBtnTertiary link='#Builds' text={<> <IoMdAdd /> Ver Mais </>} />
     </section>
   )
 }

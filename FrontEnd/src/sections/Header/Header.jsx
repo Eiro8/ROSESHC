@@ -1,7 +1,5 @@
-import React, { useState } from 'react';
 import './Header.css'
-import { IoMdSearch } from "react-icons/io";
-import BtnPrimary from '../../components/buttons/ButtonPrimary/index'
+import LinkBtnPrimary from '../../components/links/ButtonLinks/ButtonPrimary';
 import SearchBarFull from '../../components/inputs/InputSearchBar/index'
 import Anuncio from '../../components/anuncio';
 
@@ -39,10 +37,10 @@ function Header() {
             <SearchBarFull placeholder={'Pesquisar peças...'} onSearch={handleBuscaPecas} />
           </div>
           <div className='app_header-buttons'>
-            <BtnPrimary link='#Comunidade' text={'Ver Comunidade'} />
-            <BtnPrimary link='#Builder' text='Montar PC' />
-            <BtnPrimary link='#Noticias' text='Ver Noticias' />
-            <BtnPrimary link='#Mercado' text='Mercado' />
+            <LinkBtnPrimary link='#Comunidade' text={'Ver Comunidade'} />
+            <LinkBtnPrimary link='#Builder' text='Montar PC' />
+            <LinkBtnPrimary link='#Noticias' text='Ver Noticias' />
+            <LinkBtnPrimary link='#Mercado' text='Mercado' />
           </div>
         </div>
       </div>
