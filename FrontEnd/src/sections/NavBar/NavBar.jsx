@@ -2,12 +2,12 @@ import React, { useState } from 'react'
 import './NavBar.css'
 import RosesICON from '../../assets/rhc_fullLogo_white.png' // minha logo
 import { GiHamburgerMenu } from 'react-icons/gi'
-import { IoMdClose, IoMdSearch, IoMdHeart, IoMdContact, IoMdConstruct } from "react-icons/io";
-import LinkPrimary from '../../components/links/LinkPrimary';
-import LinkSecondary from '../../components/links/LinkSecondary';
+import { IoMdClose, IoMdContact} from "react-icons/io";
+import LinkPrimary from '../../components/links/TextLinks/LinkPrimary';
+import LinkSecondary from '../../components/links/TextLinks/LinkSecondary';
 import UserBanner from '../../components/banner/UserBanner';
 import SearchBarFull from '../../components/inputs/InputSearchBar';
-import LinkSVG from '../../components/links/LinkSVG';
+import LinkSVG from '../../components/links/ButtonLinks/LinkSVG';
 import ButtonSVG from '../../components/buttons/ButtonSVG';
 import ImageLink from '../../components/imageLink/index'
 
@@ -89,13 +89,12 @@ const NavBar = () => {
           {Logado ? (
             <UserBanner />
           ) : (
-            <LinkSVG svg={<IoMdContact color='#fff' fontSize={27} title='Registrar-se' />} link={'#Login'} />
+            <LinkSVG svg={<> <p>Registrar-se</p> <IoMdContact color='#fff' fontSize={27} title='Registrar-se'  /> </>} link={'#Login'} />
           )}
         </div>
       </div>
 
     </nav >
-
   )
 }
 

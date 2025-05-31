@@ -3,7 +3,7 @@
     color: var(--color-grey-600);
     width: 100%;
     min-height: 40px;
-    max-height: 100px;
+    max-height: 90px;
     overflow: hidden;
     display: flex;
     flex-direction: row;
@@ -11,6 +11,9 @@
     align-items: center;
     padding: var(--space-md);
     gap: var(--space-sm);
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 .app_navbar-logo {
   height: 80px;
@@ -63,8 +66,8 @@
     /* para ficar no topo da esquerda top e left 0*/
     top: 0;
     left: 0;
-    min-width: 200px;
-    max-width: 300px;
+    min-width: 250px;
+    max-width: 400px;
     height: 100%;
     z-index: 5;
     transition: 0.5s ease;
@@ -83,7 +86,6 @@
     display: grid;
     grid-template-columns: 50% 50%;
 }
-
 @media screen and (max-width: 768px) {
     .app_navbar-links {
         display: none;
@@ -91,7 +93,7 @@
     .app_navbar-searchBar{
     display: flex;
  }
- .app_navbar-smallscreen {
+    .app_navbar-smallscreen {
         display: flex;
         align-items: start;
     }
