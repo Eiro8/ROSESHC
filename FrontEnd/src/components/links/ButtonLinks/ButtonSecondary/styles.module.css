@@ -7,6 +7,10 @@
     color: var(--color-black);
     border: 2px solid var(--color-black);
     transition: background-color 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
 }
 .button:hover {
     background-color: var(--color-gray-200);
