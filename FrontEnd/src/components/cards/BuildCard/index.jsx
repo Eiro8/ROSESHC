@@ -4,8 +4,9 @@ import UserBanner from '../../banner/UserBanner';
 import PerformanceBanner from '../../banner/PerformanceBanner';
 import RosesHC from '../../../assets/RosesArt.jpg'
 import LinkBtnSecundario from '../../links/ButtonLinks/ButtonSecondary/index';
+import TitleWrapper from '../../banner/TitleWrapper';
 
-const BuildCard = ({ buildImg, buildTitle, buildFlair, buildPreco, buildLink, userName,
+const BuildCard = ({ buildImg, buildTitle, buildFlair,buildFlairLink, buildPreco, buildLink, userName,
     userPhoto }) => {
 
     return (
@@ -16,10 +17,7 @@ const BuildCard = ({ buildImg, buildTitle, buildFlair, buildPreco, buildLink, us
             </div>
             <div className={Styles.buildInfo}>
                 <img className={Styles.img} src={buildImg} alt='ops...não foi possivel carregar a imagem...' title='Build do usuario' />
-                <div className={Styles.titlewrap}>
-                    <a className={Styles.flair} href='#Flair' rel='noopener noreferrer' title={`Build criada para ${buildFlair}`}>{buildFlair}</a>
-                    <h3 className={Styles.titulo} title={buildTitle}>{buildTitle}</h3>
-                </div>
+                <TitleWrapper flair={buildFlair} title={buildTitle} flairLink={buildFlairLink} />
                 <div className={Styles.buildPerformance}>
                     <PerformanceBanner /><PerformanceBanner /><PerformanceBanner /><PerformanceBanner />
                 </div>
