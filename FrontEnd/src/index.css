@@ -120,7 +120,7 @@
   --line-height-md: 1.6;
   --line-height-lg: 1.8;
   /* grossura da fonte ( font-weight [ mesma logica q encima ] ) */
-  --font-weight-thin:200;
+  --font-weight-thin: 200;
   --font-weight-regular: 400;
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
@@ -154,11 +154,12 @@
 
 /* isso daqui altera tudo pra ficar bem colado na tela toda sem borda */
 
-body{
+body {
   font-family: var(--font-base);
   background-color: var(--color-background);
   overflow-x: hidden;
 }
+
 * {
   box-sizing: border-box;
   padding: 0;
@@ -174,7 +175,8 @@ a {
 .container {
   max-width: 1600px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: var(--space-md);
+  gap: var(--space-xs);
   width: 100%;
   box-sizing: border-box;
 }

@@ -1,12 +1,10 @@
 /* Container principal */
 .app_build{
     width: 100%;
-    padding: 24px 20px;
     background-color: var(--color-black);
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 24px;
 }
 .app_build-title {
     color: var(--color-accent);
@@ -19,8 +17,8 @@
     display: flex;
     align-items: center;
     background-color: var(--color-bg-tertiary);
-    border-radius: 16px;
-    padding: 6px 0;
+    border-radius: var(--radius-lg);
+    padding: var(--space-xs)
 }
 .app_build-carrosel {
     display: flex;
