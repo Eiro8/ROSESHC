@@ -267,7 +267,7 @@ h3 {
 p {
   font-family: var(--font-base);
   white-space: nowrap;
-  font-weight: var();
+  font-weight: var(--font-weight-regular);
   /* peso de fonte normal */
 }
 
