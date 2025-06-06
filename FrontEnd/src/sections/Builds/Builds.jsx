@@ -22,8 +22,6 @@ function Builds() {
       carroselRef.current.scrollLeft += 300;
     }
   };
- 
-
 
 
   return (
@@ -42,7 +40,7 @@ function Builds() {
       </div>
 
       {/* Botão "ver mais" no final */}
-      <LinkBtnTertiary link='#Builds' text={<> <IoMdAdd /> Ver Mais </>} />
+      <LinkBtnTertiary link='C:\Users\Ramos\Documents\Projects\GithubProjects\Sites\site pra eu\ROSESHC\ROSESHC\FrontEnd\src\pages\Builder' text={<> <IoMdAdd /> Ver Mais </>} />
     </section>
   )
 }
