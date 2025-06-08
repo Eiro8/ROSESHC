@@ -3,188 +3,38 @@
     height: fit-content;
     /* alterar esse no mediaquery */
     display: flex;
-    flex-direction: column;
     align-items: center;
+    flex-direction: column;
     background-color: var(--color-black);
-    padding: 10px;
-}
-.app_noticias_wrapper-title .section-title{
-    color: var(--color-accent);
-}
-.app_noticias_noticia .section-title {
-    color: var(--color-accent);
 }
 
-.app_noticias_noticia-grid {
+.app_noticias .section-title {
+    color: var(--color-accent);
+    margin-bottom: var(--space-xs);
+}
+
+.app_noticias_wrap {
     height: 100%;
     width: 100%;
     background-color: var(--color-bg-tertiary);
     border: 2px solid var(--color-bg-secondary);
-    display: grid;
-    grid-gap: 20px;
-    grid-template-columns: repeat(4, 1fr);
+    display: flex;
+    gap: var(--space-md);
     align-items: center;
-    justify-content: space-evenly;
-    padding: 2%;
-    border-radius: 15px;
+    padding: var(--space-md);
+    border-radius: var(--radius-lg);
     overflow-y: scroll;
     overflow: hidden;
 }
 
-.app_noticias_noticia {
-    width: 100%;
-    height:40vh; 
-    max-height: 500px;
-    display: grid;
-    grid-template-rows: 55% 45%;
-    align-items: flex-start;
-    border-radius: 10px;
-    gap: 2%;
-    background-color: var(--color-bg-secondary);
-    box-shadow: var(--color-black) 1px;
-    padding: 1%;
-    border: 3px solid var(--color-bg-secondary);
-    transition: .5s ease;
-}
-
-.app_noticias_noticia:hover {
-    border-color: var(--color-dark-600);
-}
-
-.app_noticias_noticia-img {
-    width: 100%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-}
-
-.app_noticias_noticia-img img {
-    width: 100%;
-    height: 100%;
-    border-radius: 8px;
-    object-fit:cover;
-}
-
-.app_noticias_noticia-content {
-    display: flex;
-    flex-direction: column;
-    justify-content: start;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    width: 100%;
-    height: 100%;
-    color: var(--color-white);
-    padding: 2%;
-}
-
-.app_noticias_noticia-info {
-    display: flex;
-    justify-content: start;
-    align-items: center;
-    font-size: 1rem;
-    gap: 1%;
-    width: 100%;
-}
-
-.app_noticias_noticia-hat {
-    width: 100%;
-    min-width: 0;
-    overflow: hidden;
-}
-
-.app_noticias_noticia-hat .hatNoticia {
-    display: block;
-    font-style: italic;
-    color: var(--color-accent);
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    overflow: hidden;
-}
-
-.app_noticias_noticia-type {
-    width: fit-content;
-    height: fit-content;
-    background-color: var(--color-gray-400);
-    border-radius: 20px;
-    color: var(--color-black);
-    border-radius: 5px;
-    padding: 5px;
-}
-.app_noticia-content-title .titulo {
-    padding: 2%;
-    height: 100%;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: wrap;
-    font-size: 1rem;
-    color: var(--color-white);
-    /* >> Abaixo, o metodo para dar dar ellipsis em texto no chrome << */
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    line-clamp: 2;
-    -webkit-box-orient: vertical;
-}
-
-.app_noticias_noticia-grid .anuncio {
-    width: 100%;
-    height: 40vh;
-    max-height: 500px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 2%;
-    background-color: var(--color-bg-secondary);
-    border: 3px solid var(--color-bg-secondary);
-}
-
-.app_noticias_noticia-grid .anuncio img {
-    width: 100%;
-    height: 100%;
-    border-radius: 8px;
-    object-fit: contain;
-}
-
-.app_noticias_noticia-link_box {
-    width: 100%;
-    padding: 2%;
-    display: flex;
-    justify-content: center;
-    background-color: var(--color-bg-secondary);
-}
-
 /* >> MEDIAS QUERIES << */
-@media(max-width: 1024px) {
-    .app_noticias_noticia-grid {
-        grid-template-columns: repeat(2, 1fr);
+
+@media(max-width: 768px) {
+    .app_noticias_wrap {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-sm);
         height: 100%;
-        padding: 5%;
-    }
-
-    .app_noticias_noticia {
-        height: 32vh;
-        max-height: 420px;
-    }
-
-    .app_noticias_noticia-grid .anuncio {
-        height: 32vh;
-        max-height: 420px;
-    }
-}
-@media(max-width: 650px) {
-    .app_noticias_noticia-grid {
-        grid-template-columns: 1fr;
-        height: 100%;
-        padding: 5%;
-        gap: 15px;
-    }
-
-    .app_noticias_noticia {
-        height: 22vh;
-        max-height: 350px;
-    }
-
-    .app_noticias_noticia-grid .anuncio {
-        height: 22vh;
-        max-height: 350px;
+        padding: var(--space-lg);
     }
 }

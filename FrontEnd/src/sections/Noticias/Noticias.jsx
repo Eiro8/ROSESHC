@@ -6,82 +6,23 @@ import imagemTeste2 from '../../assets/intel.png'
 import imagemTeste3 from '../../assets/amd.jpg'
 import fakeAnuncio from '../../assets/anuncio_teste.jpeg'
 import LinkBtnTertiary from '../../components/links/ButtonLinks/ButtonTertiary';
+import NoticiaCard from '../../components/cards/NoticiaCard/index';
+import Anuncio from '../../components/anuncio/index';
 
-function Noticias() 
+function Noticias() {
 
-{
+
   return (
-    <section className='app_noticias'>
-      <div className='app_noticias_wrapper-title'>
-        <p className='section-title'>NOTICIAS</p>
-      </div>
-      <div className='app_noticias_noticia-grid container'>
-        <a href='noticialink' type='link' target='blank' >
-        <div className='app_noticias_noticia'>
-          <div className='app_noticias_noticia-img'>
-            <img src={imagemTeste} alt='Imagem Noticia' className='imagemNoticia'></img>
-          </div>
-          <div className='app_noticias_noticia-content'>
-            <div className='app_noticias_noticia-info texto_small'>
-              <div className='app_noticias_noticia-type'>
-                <p className='tagNoticia'>Mercado</p></div>
-              <div className='app_noticias_noticia-hat'>
-                <p className='hatNoticia'>NVidia em ultimo lugar!</p>
-              </div>
-            </div>
-            <div className='app_noticia-content-title texto-title_small'>
-              <p className='titulo'>Quais são as melhores placas de vídeo em questão de performance X preço?</p>
-            </div>
-          </div>
-        </div>
-        </a>
-        <a href='noticialink' type='link' target='blank' >
-        <div className='app_noticias_noticia'>
-          <div className='app_noticias_noticia-img'>
-            <img src={imagemTeste2} alt='Imagem Noticia' className='imagemNoticia'></img>
-          </div>
-          <div className='app_noticias_noticia-content'>
-            <div className='app_noticias_noticia-info texto_small'>
-              <div className='app_noticias_noticia-type'>
-                <p className='tagNoticia'>Mercado</p></div>
-              <div className='app_noticias_noticia-hat'>
-                <p className='hatNoticia'>INTEL LANCOU A MELHOR DO ANO!</p>
-              </div>
-            </div>
-            <div className='app_noticia-content-title texto-title_small'>
-              <p className='titulo'>INTEL LUCRA 20 BILHOES EM 1 DIA DEPOIS DE LANCAR GPU QUE EQUIVALE A 5090 POR 2 REAIS</p>
-            </div>
-          </div>
-        </div>
-        </a>
-        <a href='noticialink' type='link' target='blank' >
-        <div className='app_noticias_noticia'>
-          <div className='app_noticias_noticia-img'>
-            <img src={imagemTeste3} alt='Imagem Noticia' className='imagemNoticia'></img>
-          </div>
-          <div className='app_noticias_noticia-content'>
-            <div className='app_noticias_noticia-info texto_small'>
-              <div className='app_noticias_noticia-type'>
-                <p className='tagNoticia'>Mercado</p></div>
-              <div className='app_noticias_noticia-hat'>
-                <p className='hatNoticia'>AMD ESTA MALUCA!</p>
-              </div>
-            </div>
-            <div className='app_noticia-content-title texto-title_small'>
-              <p className='titulo'>PLACAS POR MENOS DE 4 REAIS NESSA PROMOCAO DA AMD DEPOIS DA TROCA DE CEO</p>
-            </div>
-          </div>
-        </div>
-        </a>
-        <a href='anunciolink' type='link'>
-        <div className='anuncio'>
-          <img src={fakeAnuncio} alt='anuncio'></img>
-        </div>
-        </a>
+    <section className='app_noticias container'>
+      <h2 className='section-title'>NOTICIAS</h2>
+      <div className='app_noticias_wrap'>
+        <NoticiaCard noticiaImg={imagemTeste} noticiaLink={'#Link'} noticiaTitle={'Nvidia'} noticiaFlair={'MERCADO'} noticiaFlairLink={'#link'} noticiaText={'nvidia ficou um lixo e faliu KKKKKKKKKKKKKKKkkkkkkkkkkKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKkkkkkkkkkkKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKkkkkkkkkkkKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKkkkkkkkkkkKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKkkkkkkkkkkKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKkkkkkkkkkkKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKkkkkkkkkkkKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK'} />
+        <NoticiaCard noticiaImg={imagemTeste} noticiaLink={'#Link'} noticiaTitle={'Nvidia'} noticiaFlair={'MERCADO'} noticiaFlairLink={'#link'} noticiaText={'nvidia ficou um lixo e faliu KKKKKKKKKKKKKKKkkkkkkkkkkKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK'} />
+        <NoticiaCard noticiaImg={imagemTeste} noticiaLink={'#Link'} noticiaTitle={'Nvidia'} noticiaFlair={'MERCADO'} noticiaFlairLink={'#link'} noticiaText={'nvidia ficou um lixo e faliu KKKKKKKKKKKKKKKkkkkkkkkkkKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK'} />
+        <NoticiaCard noticiaImg={imagemTeste} noticiaLink={'#Link'} noticiaTitle={'Nvidia'} noticiaFlair={'MERCADO'} noticiaFlairLink={'#link'} noticiaText={'nvidia ficou um lixo e faliu KKKKKKKKKKKKKKKkkkkkkkkkkKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK'} />
       </div>
       {/* Botão "ver mais" no final */}
-                          {/* Botão "ver mais" no final */}
-                <LinkBtnTertiary link='#Builds' text= {<> <IoMdAdd/> Ver Mais </> } />
+      <LinkBtnTertiary link='#Builds' text={<> <IoMdAdd /> Ver Mais </>} />
     </section>
   )
 }
