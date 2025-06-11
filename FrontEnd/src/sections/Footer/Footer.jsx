@@ -1,10 +1,11 @@
 import React from 'react'
 import './Footer.css'
+import LinkSecondary from '../../components/links/TextLinks/LinkSecondary'
 
 function Footer() {
   return (
-    <footer className='app_footer'>
-      <div className='app_footer-container'>
+    <footer className='app_footer container'>
+      <div className='app_footer-wrapper'>
         <div className='app_footer-column app_footer-brand'>
           <address>
             <strong>Email:</strong> support@rhc.com
@@ -14,30 +15,31 @@ function Footer() {
         <div className='app_footer-column'>
           <h4>Links rápidos</h4>
           <ul>
-            <li><a href='#Builds'>Builds</a></li>
-            <li><a href='#Reviews'>Reviews</a></li>
-            <li><a href='#Preços'>Preços</a></li>
-            <li><a href='#Noticias'>Notícias</a></li>
-            <li><a href='#Contato'>Contato</a></li>
+            <li><LinkSecondary link={'#'} text={'Builds'}/></li>
+            <li><LinkSecondary link={'#'} text={'Review'}/></li>
+            <li><LinkSecondary link={'#'} text={'Preços'}/></li>
+            <li><LinkSecondary link={'#'} text={'Noticias'}/></li>
+            <li><LinkSecondary link={'#'} text={'Contato'}/></li>
           </ul>
         </div>
 
         <div className='app_footer-column'>
           <h4>Redes Sociais</h4>
           <ul>
-            <li><a href='#'>Twitter</a></li>
-            <li><a href='#'>Instagram</a></li>
-            <li><a href='#'>Facebook</a></li>
-            <li><a href='#'>BlueSky</a></li>
+            <li><LinkSecondary link={'#'} text={'Twitter'}/></li>
+            <li><LinkSecondary link={'#'} text={'Instagram'}/></li>
+            <li><LinkSecondary link={'#'} text={'Facebook'}/></li>
+            <li><LinkSecondary link={'#'} text={'BlueSky'}/></li>
+            <li><LinkSecondary link={'#'} text={'Github'}/></li>
           </ul>
         </div>
 
         <div className='app_footer-column'>
           <h4>Termos e Políticas</h4>
           <ul>
-            <li><a href='#Termos'>Termos de serviço</a></li>
-            <li><a href='#Cookies'>Política de cookies</a></li>
-            <li><a href='#Privacidade'>Política de privacidade</a></li>
+            <li><LinkSecondary link={'#'} text={'Termos de serviço'}/></li>
+            <li><LinkSecondary link={'#'} text={'Política de serviço'}/></li>
+            <li><LinkSecondary link={'#'} text={'Política de privacidade'}/></li>
           </ul>
         </div>
       </div>
