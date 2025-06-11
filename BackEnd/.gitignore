@@ -1,3 +1,42 @@
-node_modules/
+# Ignorar a pasta de módulos de nó
+/node_modules
+
+# Ignorar logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Ignorar variáveis de ambiente (se você usar um arquivo .env)
 .env
+.env*.local
+
+# Ignorar arquivos de build/dist
+/dist
+/build
+
+# Ignorar arquivos de editor/IDE (opcional, mas comum)
+.vscode/        # VS Code
+.idea/          # WebStorm/IntelliJ
+*.sublime-project
+*.sublime-workspace
+
+# Ignorar resultados de testes (se você tiver)
+/coverage
+
+# Ignorar dados de banco de dados (se você tiver arquivos de banco de dados locais)
+*.sqlite
+*.db
+/data/*.sqlite
+/data/*.db
+
+# Ignorar arquivos temporários ou de sistema
+*.tmp
 *.log
+
+# Ignorar variáveis de ambiente
+.env
+.env*.local
+
+# Arquivos de upload de usuário ou outros arquivos gerados dinamicamente
+/uploads/
