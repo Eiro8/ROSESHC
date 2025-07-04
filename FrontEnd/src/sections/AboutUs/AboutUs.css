@@ -19,13 +19,11 @@
     flex: 1;
     white-space: normal; 
 }
-
 .app_aboutUs .app_aboutUs-title {
     color: var(--color-roses);
     font-size: var(--font-size-xxl);
     font-weight: var(--font-weight-regular);
 }
-
 .app_aboutUs .app_aboutUs-text {
     font-size: var(--font-size-xl);
     line-height:var(--line-height-sm);
@@ -34,7 +32,6 @@
     color: var(--color-cinza-2);
     font-weight: var(--font-weight-regular);
 }
-
 .app_aboutUs .app_aboutUs-highlight {
     color: var(--color-roses);
     font-weight: var(--font-weight-semibold);
