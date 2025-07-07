@@ -2,9 +2,11 @@ import express from "express";
 import cors from "cors";
 import 'dotenv/config';
 import cookieParser from "cookie-parser";
+import connectDB from './config/mongodb.js';
 
 const app = express();
 const port = process.env.PORT || 4000;
+connectDB();
 
 app.use(express.json());
 // para todas requests serem parseadas em json
@@ -13,5 +15,10 @@ app.use(cookieParser());
 app.use(cors({credentials: true}));
 //para compartilhar data entre diferentes origens
 
-app.listen(port, () => console.log(`App funcionando na port ${port}`));
 
+
+
+app.get('/', (req,res) => res.send("API Funcionando"));
+
+app.listen(port, () => console.log(`App funcionando na port ${port}`));
+// inicializando servidor na port definida na const port.
