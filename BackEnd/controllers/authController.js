@@ -1,24 +1,25 @@
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 import userModel from '../models/userModel.js';
+import { text } from 'express';
+import transporter from '../config/nodemailer.js';
 
+//cria e manda email para novos usuarios
 export const register = async (req, res) => {
     const { name, email, password } = req.body
     if (!name || !email || !password) {
-        return res.json({ sucess: false, message: 'Ei..Tem Informações Faltando' });
+        return res.json({ success: false, message: 'Ei..Tem Informações Faltando' });
     }
     try {
-        const existingUser = await userModel.findOne({ email })
-
+        const existingUser = await userModel.findOne({email});
         if (existingUser) {
-            return res.json({ sucess: failed, message: "Poxa... alguém já usa esse nome" });
+            return res.json({ success: false, message: "Poxa... alguém já usa esse nome" });
 
 
         }
 
         const hashedPassword = await bcrypt.hash(password, 10);
-
-        const user = new userModel({ name, email, password });
+        const user = new userModel({ name, email, password: hashedPassword });
         await user.save();
 
         const token = jwt.sign({ id: user._id }, process.env.JWT_SECRET, { expiresIn: '7d' });
@@ -29,10 +30,33 @@ export const register = async (req, res) => {
             sameSite: process.env.NODE_ENV === 'production' ? 'none' : 'strict',
             maxAge: 7 * 24 * 60 * 60 * 1000
         });
-        return res.json({sucess:true});
+
+        // const async contento o envio de 
+        /*(async () => {
+            const mailOptions = await transporter.sendMail({
+                from: process.env.SENDER_EMAIL,
+                to: email,
+                subject: 'Boas vindas a RHC',
+                text: `Bem vindo a RosesHardware Club! Sua conta foi criada com o email: ${email} `
+            });
+
+            console.log("Email enviado á:", email);
+        })();*/
+
+        //Enviando e-mail de boas vindas
+        const mailOptions = {
+            from: process.env.SENDER_EMAIL,
+            to: email,
+            subject: 'Boas vindas a RHC',
+            text: `Bem vindo a RosesHardware Club! Sua conta foi criada com o email: ${email} `
+        }
+
+        await transporter.sendMail(mailOptions);
+
+        return res.json({ sucess: true });
     }
     catch (error) {
-        res.json({ sucess: false, message: error.message })
+        res.json({ sucess: false, message: "erro interno do servidor: " + error.message })
     }
 }
 
@@ -42,20 +66,18 @@ export const login = async (req, res) => {
     if (!email || !password) {
         return res.json({ sucess: false, message: 'O Email e a Senha são Necessários!' })
     } try {
-
         const user = await userModel.findOne({ email });
         if (!user) {
-            return res.json({ success: false, message: 'Usuário ou Senha Inválidos' });
-        } else {
             // faz uma comparação falsa de senha para manter tempo consistente
             await bcrypt.compare(password, '$2b$10$invalidsaltinvalidsaltinv.aZsKq/h.p7tR3v7uWZ');
+            return res.json({ success: false, message: 'Usuário ou Senha Inválidos' });
         }
 
         const isMatch = await bcrypt.compare(password, user.password);
         if (!isMatch) {
             return res.json({ success: false, message: 'Usuário ou Senha Inválidos' });
         }
-
+        return res.json({ success: true, message: 'Usuário logado com sucesso!' });
 
         const token = jwt.sign({ id: user._id }, process.env.JWT_SECRET, { expiresIn: '7d' });
         res.cookie('token', token, {
@@ -65,15 +87,15 @@ export const login = async (req, res) => {
             maxAge: 7 * 24 * 60 * 60 * 1000
         });
 
-        return res.json({sucess:true});
+        return res.json({ sucess: true });
 
     } catch (error) {
-        return res.json({ sucess: false, message: error.message });
-
+        console.log(error);
+        return res.json({ sucess: false, message: 'Erro interno no servidor' });
     }
-}
+};
 
-export const logout = async (req,res) => {
+export const logout = async (req, res) => {
     try {
         res.clearCookie('token', {
             httpOnly: true,
@@ -81,8 +103,9 @@ export const logout = async (req,res) => {
             sameSite: process.env.NODE_ENV === 'production' ? 'none' : 'strict',
             maxAge: 7 * 24 * 60 * 60 * 1000
         })
-        return res.json({sucess:true, message: 'Saiu da conta'})
-    }catch(error){
-        return res.json({sucess:false, message: error.message});
+        return res.json({ sucess: true, message: 'Saiu da conta' })
+    } catch (error) {
+        return res.json({ sucess: false, message: error.message });
     }
 }
+
