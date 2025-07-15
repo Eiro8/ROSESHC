@@ -174,4 +174,12 @@ export const verifyEmail = async (req, res) => {
     }
 }
 
+//verifica se o usuario esta autenticado ou nao
+export const isAuthenticated = async (req, res) => {
+    try {
+        return res.json({sucess:true});
+    } catch (error) {
+        res.json({success:false,message: 'UAI: '+error.message});
+    }
+}
 
