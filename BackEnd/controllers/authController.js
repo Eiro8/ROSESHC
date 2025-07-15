@@ -138,3 +138,40 @@ export const sendVerifyOtp = async (req, res) => {
         res.json({ success: false, message: error.message });
     }
 }
+// verifica se o email está correto via jwt comparando id com otp enviado 
+// referente a certo id, e se estiver, muda o user.isVerified de false para true.
+export const verifyEmail = async (req, res) => {
+    const { otp } = req.body;
+    const userID = req.userId;
+
+    if (!userID || !otp) {
+        return res.json({ success: false, message: 'Código ou ID de Usuário errados.' }); s
+    }
+    try {
+        const user = await userModel.findById(userID);
+        if (!user) {
+            {
+                return res.json({ success: false, message: "Usuário não encontrado, tente novamente." });
+            }
+        }
+        if (user.verifyOtp === '' || user.verifyOtp !== otp) {
+            return res.json({ success: false, message: 'Código de verificação Inválido.' })
+        }
+        if (user.verifyOtpExpireAt < Date.now()) {
+            return res.json({ success: false, message: 'Esse código de verificação expirou' });
+        }
+
+        user.isAccountVerified = true;
+        user.verifyOtp = '';
+        user.verifyOtpExpireAt = 0;
+
+        await user.save();
+        return res.json({ success: true, message: 'Email verificado com sucesso!' });
+
+    } catch (error) {
+        return res.json({ success: false, message: '' + error.message });
+
+    }
+}
+
+
