@@ -11,7 +11,7 @@ export const register = async (req, res) => {
         return res.json({ success: false, message: 'Ei..Tem Informações Faltando' });
     }
     try {
-        const existingUser = await userModel.findOne({email});
+        const existingUser = await userModel.findOne({ email });
         if (existingUser) {
             return res.json({ success: false, message: "Poxa... alguém já usa esse nome" });
 
@@ -56,7 +56,7 @@ export const register = async (req, res) => {
         return res.json({ sucess: true });
     }
     catch (error) {
-        res.json({ sucess: false, message: "erro interno do servidor: " + error.message })
+        res.json({ sucess: false, message: "erro interno do servidor: " + error.message });
     }
 }
 
@@ -108,4 +108,33 @@ export const logout = async (req, res) => {
         return res.json({ sucess: false, message: error.message });
     }
 }
+//Manda o OTP ( codigo ) de verificação para o email do usuario.
+export const sendVerifyOtp = async (req, res) => {
+    try {
+        const userID = req.userId;
 
+        const user = await userModel.findById(userID);
+
+        if (user.isAccountVerified) {
+            return res.json({ success: false, message: " Conta já verificada!" })
+        }
+        const otp = String(Math.floor(100000 + Math.random() * 900000));
+
+        user.verifyOtp = otp;
+        user.verifyOtpExpireAt = Date.now() + 24 * 60 * 60 * 1000;
+        await user.save();
+
+        const mailOptions = {
+            from: process.env.SENDER_EMAIL,
+            to: user.email,
+            subject: 'Código de verificação RHC',
+            text: `Seu código de verificação é ${otp}, insira esse codigo para verificar. `
+        }
+        await transporter.sendMail(mailOptions);
+        return res.json({ sucess: true, message: 'codigo de verificacao enviado ao Email' });
+
+
+    } catch (error) {
+        res.json({ success: false, message: error.message });
+    }
+}
