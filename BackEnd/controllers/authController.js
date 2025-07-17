@@ -108,18 +108,17 @@ export const logout = async (req, res) => {
         return res.json({ sucess: false, message: error.message });
     }
 }
+
 //Manda o OTP ( codigo ) de verificação para o email do usuario.
 export const sendVerifyOtp = async (req, res) => {
     try {
         const userID = req.userId;
-
         const user = await userModel.findById(userID);
 
         if (user.isAccountVerified) {
             return res.json({ success: false, message: " Conta já verificada!" })
         }
         const otp = String(Math.floor(100000 + Math.random() * 900000));
-
         user.verifyOtp = otp;
         user.verifyOtpExpireAt = Date.now() + 24 * 60 * 60 * 1000;
         await user.save();
@@ -138,6 +137,7 @@ export const sendVerifyOtp = async (req, res) => {
         res.json({ success: false, message: error.message });
     }
 }
+
 // verifica se o email está correto via jwt comparando id com otp enviado 
 // referente a certo id, e se estiver, muda o user.isVerified de false para true.
 export const verifyEmail = async (req, res) => {
@@ -177,9 +177,42 @@ export const verifyEmail = async (req, res) => {
 //verifica se o usuario esta autenticado ou nao
 export const isAuthenticated = async (req, res) => {
     try {
-        return res.json({sucess:true});
+        return res.json({ sucess: true });
     } catch (error) {
-        res.json({success:false,message: 'UAI: '+error.message});
+        res.json({ success: false, message: 'UAI: ' + error.message });
     }
+}
+
+// Reset de senha
+export const sendResetOtp = async (req, res) => {
+    const { email } = req.body;
+
+    if (!email || email == '') {
+        return res.json({ success: false, message: 'Você precisa colocar o Email' });
+    }
+    try {
+        const user = await userModel.findOne({ email });
+        if (!user) {
+            return res.json({ success: false, message: 'Usuário/Email Inválidos' })
+        }
+
+        const otp = String(Math.floor(100000 + Math.random() * 900000));
+
+        user.resetOtp = otp;
+        user.resetOtpExpireAt = Date.now() + 15 * 60 * 1000;
+        await user.save();
+
+        const mailOptions = {
+            from: process.env.SENDER_EMAIL,
+            to: user.email,
+            subject: 'Código de Alteração de Senha RHC',
+            text: `Seu código de alteração é ${otp}; Use o codigo para alterar sua senha.`
+        }
+        await transporter.sendMail(mailOptions);
+        return res.json({ sucess: true, message: 'codigo de alteração de enviado ao Email' });
+    } catch (error) {
+        return res.json({ success: false, message: `Houve um erro: UA:${error}` });
+    }
+
 }
 
