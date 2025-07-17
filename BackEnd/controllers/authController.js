@@ -216,3 +216,35 @@ export const sendResetOtp = async (req, res) => {
 
 }
 
+// Resetar senha
+export const resetPassword = async (req, res) => {
+    const { email, otp, newPassword } = req.body;
+
+    if (!email || !otp || !newPassword) {
+        return res.json({ success: false, message: "Preencha todos campos corretamente" });
+    }
+    try {
+        const user = await userModel.findOne({ email });
+        if (!user) {
+            return res.json({ success: false, message: 'Usuário/Email não encontrados' })
+        }
+        if (user.resetOtp === "" || user.resetOtp !== otp) {
+            return res.json({ success: false, message: 'Código inválido, tente novamente.' });
+        }
+        if (user.resetOtpExpireAt < Date.now()) {
+            return res.json({ success: false, message: 'Código expirado' });
+        }
+        const hashedPassword = await bcrypt.hash(newPassword, 10);
+
+        user.password = hashedPassword;
+        user.resetOtp = '';
+        user.resetOtpExpireAt = 0;
+
+        await user.save();
+
+        return res.json({ success: true, message: 'Sua senha foi alterada com sucesso!' });
+
+    } catch (error) {
+        return res.json({ success: false, message: + 'Erro URP ' + error.message });
+    }
+}
