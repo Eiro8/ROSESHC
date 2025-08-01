@@ -182,7 +182,6 @@ export const isAuthenticated = async (req, res) => {
         res.json({ success: false, message: 'UAI: ' + error.message });
     }
 }
-
 // Reset de senha
 export const sendResetOtp = async (req, res) => {
     const { email } = req.body;
