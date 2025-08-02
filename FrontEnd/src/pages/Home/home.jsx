@@ -4,12 +4,19 @@ import Builds from '../../sections/Builds/Builds'
 import Noticias from '../../sections/Noticias/Noticias'
 import AboutUs from '../../sections/AboutUs/AboutUs'
 import Footer from '../../sections/Footer/Footer'
-
+import Header from '../../sections/Header/Header'
 
 import React from'react'
 
 export const Home = () => {
   return (
-    <div>home</div>
+
+    // construção da page home, terminar em breve
+    <div>
+      <NavBar/>
+      <Header/>
+      <Builds />
+      
+    </div>
   )
 }
