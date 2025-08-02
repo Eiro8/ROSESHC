@@ -5,6 +5,7 @@ import Header from './sections/Header/Header';
 import NavBar from './sections/NavBar/NavBar';
 import Noticias from './sections/Noticias/Noticias';
 import Footer from './sections/Footer/Footer'
+
 function App() {
   return (
     
