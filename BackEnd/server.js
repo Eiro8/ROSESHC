@@ -20,6 +20,7 @@ app.use(cors({credentials: true}));
 
  
 //API Endpoints
+//syntax: nomedoapp.use('/rotadoendpoint', nomedoendpoint)
 app.get('/', (req,res) => res.send("API Funcionando"));
 app.use('/api/auth' , authRouter)
 app.use('/api/user' , userRouter)
