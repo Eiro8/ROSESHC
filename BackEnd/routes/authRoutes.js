@@ -7,10 +7,10 @@ const authRouter = express.Router();
 authRouter.post('/registro', register);
 authRouter.post('/login', login);
 authRouter.post('/logout', logout);
-authRouter.post('/enviar-codigo-verificacao', userAuth, sendVerifyOtp);
+authRouter.post('/codigo-conta', userAuth, sendVerifyOtp);
 authRouter.post('/verificar-conta', userAuth, verifyEmail);
 authRouter.post('/autenticado', userAuth, isAuthenticated);
-authRouter.post('/enviar-codigo-reset', sendResetOtp);
+authRouter.post('/codigo-senha', sendResetOtp);
 authRouter.post('/alterar-senha', resetPassword);
 
 export default authRouter;
