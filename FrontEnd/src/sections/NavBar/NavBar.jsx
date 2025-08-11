@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import './NavBar.css'
 import RosesICON from '../../assets/rhc_fullLogo_white.png' // minha logo
 import { GiHamburgerMenu } from 'react-icons/gi'
-import { IoMdClose, IoMdContact} from "react-icons/io";
+import { IoMdClose, IoMdContact } from "react-icons/io";
 import LinkPrimary from '../../components/links/TextLinks/LinkPrimary';
 import LinkSecondary from '../../components/links/TextLinks/LinkSecondary';
 import UserBanner from '../../components/banner/UserBanner';
@@ -10,6 +10,7 @@ import SearchBarFull from '../../components/inputs/InputSearchBar';
 import LinkSVG from '../../components/links/ButtonLinks/LinkSVG';
 import ButtonSVG from '../../components/buttons/ButtonSVG';
 import ImageLink from '../../components/imageLink/index'
+import { useNavigate } from 'react-router-dom';
 
 const NavBar = () => {
   // boolean para usar o GiHamburger, nosso hamburgi
@@ -34,6 +35,11 @@ const NavBar = () => {
     setSearchQuery(''); // Reseta o conteúdo do input, se desejar
   };
   const [Logado, NaoLogado] = useState(false);
+
+  const [handleLogin,Login] = useState(false);
+
+  //logica para navegação da página
+  const navigate = useNavigate()
 
 
   return (
@@ -86,11 +92,12 @@ const NavBar = () => {
           <SearchBarFull placeholder={'Clique para pesquisar'} />
         </div>
         <div className='app_navbar-login'>
-          {Logado ? (
-            <UserBanner />
-          ) : (
-            <LinkSVG svg={<> <p>Registrar-se</p> <IoMdContact color='#fff' fontSize={27} title='Registrar-se'  /> </>} link={'#Login'} />
-          )}
+          {Logado ? (<UserBanner />) :
+            (<ButtonSVG 
+              svg={<><p>Entrar</p> <IoMdContact color='#fff' fontSize={27} title='Registrar-se' /> </>}
+              onClick={handleLogin}
+
+            />)}
         </div>
       </div>
 
