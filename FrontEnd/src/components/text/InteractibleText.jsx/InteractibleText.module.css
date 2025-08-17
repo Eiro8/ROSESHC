@@ -1,0 +1,9 @@
+.Invisible{
+    color: var(--color-white);
+    font-size: small;
+    font-family: var(--font-base);
+    font-weight: var(--font-weight-thin);
+}.Invisible:hover{
+    cursor: pointer;
+    color: var(--color-accent);
+}
