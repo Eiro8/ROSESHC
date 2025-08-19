@@ -1,9 +1,9 @@
 import React from 'react'
 import styles from './styles.module.css'
 
-const LinkBtnPrimary = ({link, text}) => {
+const LinkBtnPrimary = ({link, text,target}) => {
   return (
-    <a href={link} target='self' rel='noreferrer noopener' className={styles.button} title={text}>
+    <a href={link} target={target} rel='noreferrer noopener' className={styles.button} title={text}>
         <p className={styles.text}>{text}</p>
     </a>
   )
