@@ -1,0 +1,58 @@
+/* base para todos os botões */
+.button {
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+  text-decoration: none;
+  width: fit-content;
+}
+
+.text {
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-md);
+  white-space: nowrap;
+}
+
+/* --------------------
+   VARIANTES
+-------------------- */
+
+/* Primary */
+.primary {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  border: none;
+}
+
+.primary:hover {
+  background-color: var(--color-accent-dark);
+}
+
+/* Secondary */
+.secondary {
+  background-color: var(--color-white);
+  border: 2px solid var(--color-accent);
+  color: var(--color-accent);
+}
+
+.secondary:hover {
+  background-color: var(--color-gray-100);
+  border-color: var(--color-accent-dark);
+}
+
+/* Tertiary */
+.tertiary {
+  background-color: transparent;
+  border: none;
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.tertiary:hover {
+  color: var(--color-accent-dark);
+}
