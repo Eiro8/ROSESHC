@@ -9,12 +9,16 @@ import userRouter from "./routes/userRoutes.js";
 const app = express();
 const port = process.env.PORT || 4000;
 connectDB();
+ 
+const allowedOrigins = ['http://localhost:5168']
+
+
 
 app.use(express.json());
 // para todas requests serem parseadas em json
 app.use(cookieParser());
 //para ler cookies e trabalhar com eles
-app.use(cors({credentials: true}));
+app.use(cors({origin: allowedOrigins,credentials: true}));
 //para compartilhar data entre diferentes origens
 
 
