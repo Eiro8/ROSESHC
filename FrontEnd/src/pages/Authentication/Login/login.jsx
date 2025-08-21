@@ -53,29 +53,28 @@ const Login = () => {
             axios.defaults.withCredentials = true;
             if (state === 'Sign Up') {
                 //manter backendurl em concordancia com o url do backend, definido no .env 
-                const data = await axios.post(backendUrl +
-                    '/api/auth/registro', { name, email, password })
+                const response = await axios.post(backendUrl + '/api/auth/registro', { name, email, password });
 
-                if (data.success) {
+                if (response.data.success) {
                     setIsLoggedin(true);
                     navigate('/');
                 } else {
-                    toast.error(data.message);
+                    toast.error(response.data.message);
                 }
-                
-            } else {
-                const data = await axios.post(backendUrl +
-                    '/api/auth/login', { email, password })
 
-                if (data.success) {
+            } else {
+
+                const response = await axios.post(backendUrl + '/api/auth/login', { email, password });
+
+                if (response.data.success) {
                     setIsLoggedin(true);
                     navigate('/');
                 } else {
-                    toast.error(data.message);
+                    toast.error(response.data.message);
                 }
             }
         } catch (error) {
-            toast.error(error);
+            toast.error(error.response?.data?.message || error.message || "Erro inesperado");
         }
 
 
@@ -187,11 +186,11 @@ const Login = () => {
                             )}
 
                             {/* Link Esqueceu a senha */}
-                            { state === 'Login' && (
-                            <div className={styles.forgotPassword} onClick={handleForgotPassword} tabIndex={0} role="button" onKeyDown={(e) => e.key === 'Enter' && handleForgotPassword()}>
-                                Esqueceu a senha?
-                            </div>)}
-                            <Button variant='primary' type={'submit'} text={state == 'Sign Up' ? 'Criar' : 'Entrar'} />
+                            {state === 'Login' && (
+                                <div className={styles.forgotPassword} onClick={handleForgotPassword} tabIndex={0} role="button" onKeyDown={(e) => e.key === 'Enter' && handleForgotPassword()}>
+                                    Esqueceu a senha?
+                                </div>)}
+                            <Button variant='primary' type={'submit'} text={state === 'Sign Up' ? 'Criar' : 'Entrar'} />
 
 
                         </form>
