@@ -6,6 +6,7 @@ import Button from '../../../components/buttons/Button/button.jsx';
 import ButtonSVG from '../../../components/buttons/ButtonSVG/index.jsx'
 import NavBar from '../../../sections/NavBar/NavBar.jsx'
 import { IoMdContact, IoMdClose } from "react-icons/io";
+import { FaEye, FaEyeSlash } from "react-icons/fa";
 import { RiLockPasswordLine } from "react-icons/ri";
 import { MdEmail } from "react-icons/md";
 import { siteConfig } from '../../../config/siteConfig.js'
@@ -25,13 +26,14 @@ const Login = () => {
 
 
     // consts dos user inputs
+    const [name, setName] = useState('');
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
     const [confirmationPassword, setConfirmationPassword] = useState('');
-    const [name, setName] = useState('');
     const [Uerror, setUError] = useState('');
     const [serverMessage, setServerMessage] = useState('');
 
+    //verificacao do nome do user
     const handleNameChange = (e) => {
         const value = e.target.value;
         setName(value);
@@ -45,9 +47,39 @@ const Login = () => {
         }
     };
 
+    //validador de form (nome,email,senha)
+    const validateForm = () => {
+        if (state === 'Sign Up') {
+            if (!/^[a-zA-Z0-9_]{3,15}$/.test(name)) {
+                toast.error('Nome inválido: use de 3 a 15 caracteres e apenas letras, números ou _');
+                return false;
+            }
+            if (!/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{6,}$/.test(password)) {
+                toast.error("Senha inválida: mínimo 6 caracteres, ao menos 1 maiúscula, 1 número e 1 símbolo");
+                return false;
+            }
+            if (password !== confirmationPassword) {
+                toast.error("Senha e confirmação não coincidem");
+                return false;
+            }
+        } else {
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                toast.error("Email inválido");
+                return false;
+            }
+            if (!password) {
+                toast.error("Digite sua senha");
+                return false;
+            }
+        }
+        return true;
+    }
+
+    //ligacao ao backend, handler de forms logger de erros
     const handleSubmit = async (e) => {
 
         e.preventDefault();
+        if (!validateForm()) return; // se o user nao passar na validação, nao envia.
 
         try {
             axios.defaults.withCredentials = true;
@@ -84,6 +116,7 @@ const Login = () => {
     const handleForgotPassword = () => {
         navigate('/trocar-senha');
     };
+
 
 
     return (
