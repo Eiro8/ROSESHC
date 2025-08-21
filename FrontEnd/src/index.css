@@ -167,6 +167,8 @@ body {
   padding: 0;
   margin: 0;
   scroll-behavior: smooth;
+  scrollbar-width: 10px;
+  scrollbar-color: var(--color-branco) var(--color-background-3);
 }
 
 a {
