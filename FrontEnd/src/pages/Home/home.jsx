@@ -6,9 +6,8 @@ import AboutUs from '../../sections/AboutUs/AboutUs'
 import Footer from '../../sections/Footer/Footer'
 import Header from '../../sections/Header/Header'
 
-import React from 'react'
-
 const Home = () => {
+
   return (
 
     // construção da page home, terminar em breve
