@@ -1,6 +1,7 @@
 import React from 'react'
 import { Routes, Route } from 'react-router-dom';
 import { ToastContainer, toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
 import Home from './pages/Home/home.jsx';
 import Login from './pages/Authentication/Login/login.jsx';
 import EmailVerify from './pages/Authentication/emailVerify/emailVerify.jsx';
@@ -11,7 +12,15 @@ function App() {
   return (
 
     <div>
-      <ToastContainer />
+      <ToastContainer
+        position="top-right"
+        autoClose={3000}
+        hideProgressBar={false}
+        closeOnClick
+        rtl={false}
+        draggable={false}
+        theme="dark"
+      />
       <Routes>
         <Route path='/' element={<Home />} />
         <Route path='/login' element={<Login />} />
