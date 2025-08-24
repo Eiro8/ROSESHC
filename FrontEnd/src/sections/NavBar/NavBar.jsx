@@ -13,6 +13,8 @@ import ImageLink from '../../components/imageLink/index'
 import { useNavigate } from 'react-router-dom';
 
 const NavBar = () => {
+
+
   // boolean para usar o GiHamburger, nosso hamburgi
   const [toggleMenu, setToggleMenu] = React.useState(false);
   //boolean para poder ver ou nao a aba de pesquisa
@@ -34,18 +36,22 @@ const NavBar = () => {
     setSearchVisible(false);
     setSearchQuery(''); // Reseta o conteúdo do input, se desejar
   };
+
+  
   const [Logado, NaoLogado] = useState(false);
 
-  const [handleLogin,Login] = useState(false);
-
   //logica para navegação da página
-  const navigate = useNavigate()
+  const navigate = useNavigate();
+
+  const handleLogin = () => {
+    navigate('/login');
+  }
 
 
   return (
     <nav className='app_navbar'>
       <div className='app_navbar-logo'>
-        <ImageLink link={'#Home'} src={RosesICON} alt={'RosesHClub'} />
+        <ImageLink onClick={() => navigate('/')} src={RosesICON} alt={'RosesHClub'} />
       </div>
       <ul className='app_navbar-links'>
         <li><LinkPrimary link={'#Builds'} text='Builds' /></li>
@@ -64,12 +70,16 @@ const NavBar = () => {
         />
 
         {/* caso o toggleMenu esteja ativado, ira ativar o navbarsmallscreen overlay, precisando ser clicado no GiHamburger denovo para sair do overlay */}
-        {toggleMenu && (
-          <div className='app_navbar-smallscreen_overlay'>
-            <div className='app_navbar-smallscreen_overlay_header'>
-              <ImageLink src={RosesICON} alt={'RosesHClub'} link={'#Home'} />
-              <ButtonSVG title={'Fechar Menu'} onClick={() => setToggleMenu(false)} svg={< IoMdClose color='#fff' fontSize={27} />} ClassName='overlay_close' />
-            </div>
+        <div className={`app_navbar-smallscreen_overlay ${toggleMenu ? "open" : ""}`}>
+  <div className='app_navbar-smallscreen_overlay_header'>
+    <ImageLink src={RosesICON} alt={'RosesHClub'} link={'#Home'} />
+    <ButtonSVG 
+      title={'Fechar Menu'} 
+      onClick={() => setToggleMenu(false)} 
+      svg={<IoMdClose color='#fff' fontSize={27} />} 
+      ClassName='overlay_close' 
+    />
+  </div>
             <h3 className='app_navbar-h3'>Seções do site</h3>
             <ul className='app_navbar-smallscreen-links'>
               <li><LinkSecondary link={'#Builds'} text='Builds' /></li>
@@ -85,7 +95,7 @@ const NavBar = () => {
               <li><LinkSecondary link={'#Contato'} text='Contato' /> </li>
             </ul>
           </div>
-        )}
+        
       </div>
       <div className='app_navbar-components'>
         <div className='app_navbar-searchBar'>
