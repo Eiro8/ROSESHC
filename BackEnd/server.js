@@ -21,8 +21,6 @@ app.use(cookieParser());
 app.use(cors({origin: allowedOrigins,credentials: true}));
 //para compartilhar data entre diferentes origens
 
-
- 
 //API Endpoints
 //syntax: nomedoapp.use('/rotadoendpoint', nomedoendpoint)
 app.get('/', (req,res) => res.send("API Funcionando"));
