@@ -5,8 +5,7 @@ import InputField from '../../../components/inputs/inputField/InputField.jsx';
 import Button from '../../../components/buttons/Button/button.jsx';
 import ButtonSVG from '../../../components/buttons/ButtonSVG/index.jsx'
 import NavBar from '../../../sections/NavBar/NavBar.jsx'
-import { IoMdContact, IoMdClose } from "react-icons/io";
-import { FaEye, FaEyeSlash } from "react-icons/fa";
+import { IoMdContact, IoMdClose, IoMdEye, IoMdEyeOff } from "react-icons/io";
 import { RiLockPasswordLine } from "react-icons/ri";
 import { MdEmail } from "react-icons/md";
 import { siteConfig } from '../../../config/siteConfig.js'
@@ -19,19 +18,17 @@ const Login = () => {
     // usado para navegar entre paginas
     const navigate = useNavigate();
 
-    const { backendUrl, setIsLoggedin } = useContext(AppContent)
-
-
+    const { backendUrl, setIsLoggedin,getUserData } = useContext(AppContent)
     const [state, setState] = useState('Sign Up');
-
 
     // consts dos user inputs
     const [name, setName] = useState('');
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
     const [confirmationPassword, setConfirmationPassword] = useState('');
+    const [showPassword, setShowPassword] = useState(false);
+    const [showConfirmationPassword, setShowConfirmationPassword] = useState(false);
     const [Uerror, setUError] = useState('');
-    const [serverMessage, setServerMessage] = useState('');
 
     //verificacao do nome do user
     const handleNameChange = (e) => {
@@ -46,6 +43,7 @@ const Login = () => {
             setUError('');
         }
     };
+
 
     //validador de form (nome,email,senha)
     const validateForm = () => {
@@ -85,10 +83,13 @@ const Login = () => {
             axios.defaults.withCredentials = true;
             if (state === 'Sign Up') {
                 //manter backendurl em concordancia com o url do backend, definido no .env 
-                const response = await axios.post(backendUrl + '/api/auth/registro', { name, email, password });
+                const response = await axios.post(backendUrl + 
+                    '/api/auth/registro', { name, email, password });
 
+                //register
                 if (response.data.success) {
                     setIsLoggedin(true);
+                    getUserData();
                     navigate('/');
                 } else {
                     toast.error(response.data.message);
@@ -96,10 +97,12 @@ const Login = () => {
 
             } else {
 
+                //login
                 const response = await axios.post(backendUrl + '/api/auth/login', { email, password });
 
                 if (response.data.success) {
                     setIsLoggedin(true);
+                    getUserData();
                     navigate('/');
                 } else {
                     toast.error(response.data.message);
@@ -161,7 +164,6 @@ const Login = () => {
 
                                 </div>
                             )}
-
                             {/* Input email */}
                             <div className={styles.inputField}>
                                 <MdEmail size={25} />
@@ -178,41 +180,37 @@ const Login = () => {
                                     onClick={() => (setEmail(''))}
                                 />
                             </div>
-
                             {/* Input senha */}
                             <div className={styles.inputField}>
                                 <RiLockPasswordLine size={25} />
                                 <InputField
-                                    type="password"
+                                    type={showPassword ? 'text' : 'password'}
                                     placeholder="Digite sua senha"
                                     value={password}
                                     onChange={(e) => setPassword(e.target.value)}
                                     required
                                 />
                                 <ButtonSVG
-                                    svg={<IoMdClose />}
-                                    title={'Limpar campo de digitação de senha'}
-                                    onClick={() => (setPassword(''))}
+                                    svg={showPassword ? <IoMdEyeOff /> : <IoMdEye />}
+                                    title={showPassword ? "Esconder senha" : "Mostrar senha"}
+                                    onClick={() => setShowPassword(!showPassword)}
                                 />
-
                             </div>
-
-
                             {/* Input confirmação de senha */}
                             {state === 'Sign Up' && (
                                 <div className={styles.inputField}>
                                     <RiLockPasswordLine size={25} />
                                     <InputField
-                                        type="password"
+                                        type={showConfirmationPassword ? 'text' : 'password'}
                                         placeholder="confirme sua senha"
                                         value={confirmationPassword}
                                         onChange={(e) => setConfirmationPassword(e.target.value)}
                                         required
                                     />
                                     <ButtonSVG
-                                        svg={<IoMdClose />}
-                                        title={'limpar campo de confirmação de senha'}
-                                        onClick={() => (setConfirmationPassword(''))}
+                                        svg={showConfirmationPassword ? <IoMdEyeOff /> : <IoMdEye />}
+                                        title={showConfirmationPassword ? "Esconder senha" : "Mostrar senha"}
+                                        onClick={() => setShowConfirmationPassword(!showConfirmationPassword)}
                                     />
 
                                 </div>

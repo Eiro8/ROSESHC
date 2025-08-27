@@ -15,15 +15,18 @@
     top: 0;
     z-index: 10;
 }
+
 .app_navbar-logo {
-  height: 80px;
-  width: auto;
+    height: 80px;
+    width: auto;
 }
+
 .app_navbar-logo img {
-  height: 100%;
-  width: auto;
-  object-fit: contain;
+    height: 100%;
+    width: auto;
+    object-fit: contain;
 }
+
 .app_navbar-links {
     flex: 1;
     display: flex;
@@ -35,6 +38,7 @@
     left: 50%;
     transform: translateX(-50%);
 }
+
 .app_navbar-components {
     display: flex;
     flex-direction: row;
@@ -43,64 +47,90 @@
     gap: var(--space-sm);
     width: 100%;
 }
-.app_navbar-searchBar{
+
+.app_navbar-searchBar {
     display: none;
     width: 100%;
     justify-content: center;
     align-items: center;
 }
+
 /* o hamburguer da pagina, contem os links dentro*/
 .app_navbar-smallscreen {
     display: none;
     justify-content: start;
 }
+
 /* o overlay da navbar, configurando os elementos dentro do hamburger */
+/* Estado base: overlay fora da tela */
 .app_navbar-smallscreen_overlay {
     position: fixed;
-    overflow-x: hidden;
-    gap: var(--space-xl);
-    padding: var(--space-md);
-    background: var(--color-black);
-    display: flex;
-    flex-direction: column;
-    /* para ficar no topo da esquerda top e left 0*/
     top: 0;
-    left: 0;
+    left: -100%;
+    /* começa fora da tela */
     min-width: 250px;
     max-width: 400px;
     height: 100%;
+    background: var(--color-black);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+    padding: var(--space-md);
     z-index: 5;
-    transition: 0.5s ease;
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    transition: left 0.5s ease;
+    /* anima só o 'left' */
 }
+
+/* Quando ativo (classe extra) */
+.app_navbar-smallscreen_overlay.open {
+    left: 0;
+    /* desliza para dentro */
+}
+
 .app_navbar-smallscreen_overlay .app_navbar-h3 {
     color: var(--color-accent);
     font-weight: var(--font-weight-regular);
 }
+
 .app_navbar-smallscreen-links {
     list-style: none;
     display: flex;
     flex-direction: column;
     gap: var(--space-xl);
 }
-.app_navbar-smallscreen_overlay_header{
-    display: grid;
-    grid-template-columns: 50% 50%;
+
+.app_navbar-smallscreen_overlay_header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--color-background);
 }
+.app_navbar-smallscreen_overlay_header a {
+    width: fit-content;
+}
+
 @media screen and (max-width: 768px) {
     .app_navbar-links {
         display: none;
     }
-    .app_navbar-searchBar{
-    display: flex;
- }
+
+    .app_navbar-searchBar {
+        display: flex;
+    }
+
     .app_navbar-smallscreen {
         display: flex;
         align-items: start;
     }
 
 }
-@media screen and (max-width:480px){
-    .app_navbar-logo{
+
+@media screen and (max-width:480px) {
+    .app_navbar-logo {
         display: none;
     }
 }

@@ -1,11 +1,17 @@
-import React from 'react'
+import React, { useContext } from 'react'
 import styles from './styles.module.css'
-const UserBanner = ({userName,userPhoto}) => {
+import { AppContent } from '../../../context/AppContext'
+
+
+const UserBanner = () => {
+
+  const {userData} = useContext(AppContent);
+  const userName  = userData.name;
 
   return (
     <div className={styles.userBanner}>
-        <p className={styles.userName} title={userName}>{userName}</p>
-        <img src={userPhoto} alt={'Imagem indisponivel'} title={`foto de perfil de ${userName}`} />
+        <p className={styles.userName} title={userName}>Ver Conta</p>
+        <img src={userData? userData.photo : ''} alt={'Imagem indisponivel'} title={`foto de perfil de ${userName}`} />
     </div>
   )
 }

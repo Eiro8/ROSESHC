@@ -2,6 +2,8 @@ import './Header.css'
 import LinkBtnPrimary from '../../components/links/ButtonLinks/ButtonPrimary';
 import SearchBarFull from '../../components/inputs/InputSearchBar/index'
 import Anuncio from '../../components/anuncio';
+import { useContext } from 'react';
+import { AppContent } from '../../context/AppContext';
 
 
 function Header() {
@@ -11,6 +13,9 @@ function Header() {
     // Aqui você chama sua API de produtos ou faz filtro
   };
 
+  const {userData} = useContext(AppContent);
+
+const nome = 'joao';
   return (
     <header className='app_header'>
 
@@ -29,7 +34,7 @@ function Header() {
 
       <div className='app_header_content-wrapper'>
 
-        <h1 className='app_header-title'>E aí? Oque deseja fazer?</h1>
+        <h1 className='app_header-title'>E aí {userData? userData.name : ''}? Oque deseja fazer?</h1>
 
         <div className='app_header-components'>
 

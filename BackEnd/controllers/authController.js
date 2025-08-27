@@ -4,7 +4,7 @@ import userModel from '../models/userModel.js';
 import { text } from 'express';
 import transporter from '../config/nodemailer.js';
 
-//cria e manda email para novos usuarios
+//cria usuario a partir do input em form e manda email imediatamente
 export const register = async (req, res) => {
     const { name, email, password } = req.body
     if (!name || !email || !password) {
@@ -59,7 +59,7 @@ export const register = async (req, res) => {
         res.json({ sucess: false, message: "erro interno do servidor: " + error.message });
     }
 }
-
+//corrige e verifica input em forms, se === a algum usuario no bd, loga.
 export const login = async (req, res) => {
     const { email, password } = req.body;
 

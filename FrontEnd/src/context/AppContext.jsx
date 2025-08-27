@@ -1,4 +1,7 @@
 import { createContext, useState } from "react";
+import { ToastContainer, toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
+import axios from "axios";
 
 export const AppContent = createContext()
 
@@ -8,12 +11,24 @@ export const AppContextProvider = (props) => {
     const [isLoggedin, setIsLoggedin] = useState(false);
     const [userData, setUserData] = useState(false);
 
+    const getUserData = async () => {
+        try {
+            const {data} = await axios.get(backendUrl + '/api/user/data')
+            data.sucess ? setUserData(data.userData) : toast.error(data.message)
+
+        } catch (error) {
+            toast.error(error.response?.data?.message || error.message || "Erro inesperado")
+        }
+
+    }
+
     const value = {
         backendUrl,
         isLoggedin,
         setIsLoggedin,
         userData,
-        setUserData
+        setUserData,
+        getUserData
     }
 
     return (
