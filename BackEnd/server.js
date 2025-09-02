@@ -16,8 +16,10 @@ const allowedOrigins = [`http://localhost:${process.env.REACT_APP_FRONTEND_PORT}
 
 app.use(express.json());
 // para todas requests serem parseadas em json
+
 app.use(cookieParser());
 //para ler cookies e trabalhar com eles
+
 app.use(cors({origin: allowedOrigins,credentials: true}));
 //para compartilhar data entre diferentes origens
 
