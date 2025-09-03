@@ -1,4 +1,4 @@
-import { createContext, useState } from "react";
+import { createContext, useEffect, useState } from "react";
 import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 import axios from "axios";
@@ -15,10 +15,14 @@ export const AppContextProvider = (props) => {
     const getAuthState = async () => {
         try {
             const {data} = await axios.get(backendUrl + '/api/auth/autenticado')
+            if(data.success){
+                setIsLoggedin(true)
+                getUserData();
+            }
 
 
         } catch (error) {
-            toast.error(data.message)
+            toast.error(error.message)
 
         }
     }
@@ -28,10 +32,14 @@ export const AppContextProvider = (props) => {
             data.sucess ? setUserData(data.userData) : toast.error(data.message)
 
         } catch (error) {
-            toast.error(error.response?.data?.message || error.message || "Erro inesperado")
+            toast.error(error.message || "Erro inesperado")
         }
 
     }
+    //checando o estado de autenticacao do user vgb
+    useEffect(() => {
+        getAuthState();
+    }, [])
 
     const value = {
         backendUrl,
