@@ -7,6 +7,7 @@ import Login from './pages/Authentication/Login/login.jsx';
 import EmailVerify from './pages/Authentication/emailVerify/emailVerify.jsx';
 import ResetPassword from './pages/Authentication/resetPassword/ResetPassword.jsx';
 
+
 function App() {
 
   return (
