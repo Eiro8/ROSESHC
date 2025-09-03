@@ -105,7 +105,7 @@ const NavBar = () => {
           <SearchBarFull placeholder={'Clique para pesquisar'} />
         </div>
         <div className='app_navbar-login'>
-          {userData ? (<UserBanner />) :
+          {userData ? (<div>{userData.name[0].toUpperCase()}</div>) :
             (<ButtonSVG
               svg={<><p>Entrar</p> <IoMdContact color='#fff' fontSize={27} title='Registrar-se' /> </>}
               onClick={handleLogin}
