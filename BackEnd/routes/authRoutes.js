@@ -9,7 +9,7 @@ authRouter.post('/login', login);
 authRouter.post('/logout', logout);
 authRouter.post('/codigo-conta', userAuth, sendVerifyOtp);
 authRouter.post('/verificar-conta', userAuth, verifyEmail);
-authRouter.post('/autenticado', userAuth, isAuthenticated);
+authRouter.get('/autenticado', userAuth, isAuthenticated);
 authRouter.post('/codigo-senha', sendResetOtp);
 authRouter.post('/alterar-senha', resetPassword);
 
