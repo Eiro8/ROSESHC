@@ -11,9 +11,20 @@ export const AppContextProvider = (props) => {
     const [isLoggedin, setIsLoggedin] = useState(false);
     const [userData, setUserData] = useState(false);
 
+
+    const getAuthState = async () => {
+        try {
+            const {data} = await axios.get(backendUrl + '/api/auth/autenticado')
+
+
+        } catch (error) {
+            toast.error(data.message)
+
+        }
+    }
     const getUserData = async () => {
         try {
-            const {data} = await axios.get(backendUrl + '/api/user/data')
+            const { data } = await axios.get(backendUrl + '/api/user/data')
             data.sucess ? setUserData(data.userData) : toast.error(data.message)
 
         } catch (error) {
