@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useContext, useState } from 'react'
 import './NavBar.css'
 import RosesICON from '../../assets/rhc_fullLogo_white.png' // minha logo
 import { GiHamburgerMenu } from 'react-icons/gi'
@@ -11,8 +11,16 @@ import LinkSVG from '../../components/links/ButtonLinks/LinkSVG';
 import ButtonSVG from '../../components/buttons/ButtonSVG';
 import ImageLink from '../../components/imageLink/index'
 import { useNavigate } from 'react-router-dom';
+import { AppContent, AppContextProvider } from '../../context/AppContext';
 
 const NavBar = () => {
+
+  const navigate = useNavigate();
+  const { userData, backendUrl, setUserData, setIsLoggedin } = useContext(AppContent)
+
+
+  const {AuthState, setAuthState} = useContext(AppContent);
+
 
 
   // boolean para usar o GiHamburger, nosso hamburgi
@@ -36,12 +44,7 @@ const NavBar = () => {
     setSearchVisible(false);
     setSearchQuery(''); // Reseta o conteúdo do input, se desejar
   };
-
-  
-  const [Logado, NaoLogado] = useState(false);
-
   //logica para navegação da página
-  const navigate = useNavigate();
 
   const handleLogin = () => {
     navigate('/login');
@@ -71,39 +74,39 @@ const NavBar = () => {
 
         {/* caso o toggleMenu esteja ativado, ira ativar o navbarsmallscreen overlay, precisando ser clicado no GiHamburger denovo para sair do overlay */}
         <div className={`app_navbar-smallscreen_overlay ${toggleMenu ? "open" : ""}`}>
-  <div className='app_navbar-smallscreen_overlay_header'>
-    <ImageLink src={RosesICON} alt={'RosesHClub'} link={'#Home'} />
-    <ButtonSVG 
-      title={'Fechar Menu'} 
-      onClick={() => setToggleMenu(false)} 
-      svg={<IoMdClose color='#fff' fontSize={27} />} 
-      ClassName='overlay_close' 
-    />
-  </div>
-            <h3 className='app_navbar-h3'>Seções do site</h3>
-            <ul className='app_navbar-smallscreen-links'>
-              <li><LinkSecondary link={'#Builds'} text='Builds' /></li>
-              <li><LinkSecondary link={'#Noticias'} text='Noticias' /></li>
-              <li><LinkSecondary link={'#Reviews'} text='Reviews' /></li>
-              <li><LinkSecondary link={'#Mercado'} text='Mercado' /></li>
-              <li><LinkSecondary link={'#Peças'} text='Peças' /> </li>
-            </ul>
-            <h3 className='app_navbar-h3'>Ajuda e Informações</h3>
-            <ul className='app_navbar-smallscreen-links'>
-              <li><LinkSecondary link={'#Conta'} text='Conta' /></li>
-              <li><LinkSecondary link={'#SobreNos'} text='Sobre nós' /></li>
-              <li><LinkSecondary link={'#Contato'} text='Contato' /> </li>
-            </ul>
+          <div className='app_navbar-smallscreen_overlay_header'>
+            <ImageLink src={RosesICON} alt={'RosesHClub'} link={'#Home'} />
+            <ButtonSVG
+              title={'Fechar Menu'}
+              onClick={() => setToggleMenu(false)}
+              svg={<IoMdClose color='#fff' fontSize={27} />}
+              ClassName='overlay_close'
+            />
           </div>
-        
+          <h3 className='app_navbar-h3'>Seções do site</h3>
+          <ul className='app_navbar-smallscreen-links'>
+            <li><LinkSecondary link={'#Builds'} text='Builds' /></li>
+            <li><LinkSecondary link={'#Noticias'} text='Noticias' /></li>
+            <li><LinkSecondary link={'#Reviews'} text='Reviews' /></li>
+            <li><LinkSecondary link={'#Mercado'} text='Mercado' /></li>
+            <li><LinkSecondary link={'#Peças'} text='Peças' /> </li>
+          </ul>
+          <h3 className='app_navbar-h3'>Ajuda e Informações</h3>
+          <ul className='app_navbar-smallscreen-links'>
+            <li><LinkSecondary link={'#Conta'} text='Conta' /></li>
+            <li><LinkSecondary link={'#SobreNos'} text='Sobre nós' /></li>
+            <li><LinkSecondary link={'#Contato'} text='Contato' /> </li>
+          </ul>
+        </div>
+
       </div>
       <div className='app_navbar-components'>
         <div className='app_navbar-searchBar'>
           <SearchBarFull placeholder={'Clique para pesquisar'} />
         </div>
         <div className='app_navbar-login'>
-          {Logado ? (<UserBanner />) :
-            (<ButtonSVG 
+          {userData ? (<UserBanner />) :
+            (<ButtonSVG
               svg={<><p>Entrar</p> <IoMdContact color='#fff' fontSize={27} title='Registrar-se' /> </>}
               onClick={handleLogin}
 
