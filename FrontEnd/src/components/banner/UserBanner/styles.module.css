@@ -1,3 +1,7 @@
 .userBanner{
     max-width: 150px;
+    overflow-x: hidden;
+}
+.userName{
+    text-overflow: ellipsis;
 }
