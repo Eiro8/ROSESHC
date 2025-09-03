@@ -89,6 +89,7 @@ const Login = () => {
                 if (response.data.success) {
                     setIsLoggedin(true);
                     getUserData();
+                    
                     navigate('/');
                 } else {
                     toast.error(response.data.message);
