@@ -17,8 +17,7 @@ import 'react-toastify/dist/ReactToastify.css';
 const Login = () => {
     // usado para navegar entre paginas
     const navigate = useNavigate();
-
-    const { backendUrl, setIsLoggedin,getUserData } = useContext(AppContent)
+    const { backendUrl, setIsLoggedin, getUserData, } = useContext(AppContent)
     const [state, setState] = useState('Sign Up');
 
     // consts dos user inputs
@@ -83,7 +82,7 @@ const Login = () => {
             axios.defaults.withCredentials = true;
             if (state === 'Sign Up') {
                 //manter backendurl em concordancia com o url do backend, definido no .env 
-                const response = await axios.post(backendUrl + 
+                const response = await axios.post(backendUrl +
                     '/api/auth/registro', { name, email, password });
 
                 //register
