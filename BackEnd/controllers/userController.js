@@ -3,7 +3,7 @@ import userModel from "../models/userModel.js";
 export const getUserData = async (req, res) => {
     try {
 
-        const  userID  = req.userId;
+        const userID  = req.userId;
 
         if (!userID) {
             return res.json({ success: false, message: "UD53: userID não fornecido" });
