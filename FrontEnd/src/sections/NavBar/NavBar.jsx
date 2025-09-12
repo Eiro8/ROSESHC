@@ -18,11 +18,6 @@ const NavBar = () => {
   const navigate = useNavigate();
   const { userData, backendUrl, setUserData, setIsLoggedin } = useContext(AppContent)
 
-
-  const {AuthState, setAuthState} = useContext(AppContent);
-
-
-
   // boolean para usar o GiHamburger, nosso hamburgi
   const [toggleMenu, setToggleMenu] = React.useState(false);
   //boolean para poder ver ou nao a aba de pesquisa
