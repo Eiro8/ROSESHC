@@ -44,11 +44,7 @@ const NavBar = () => {
     setSearchVisible(false);
     setSearchQuery(''); // Reseta o conteúdo do input, se desejar
   };
-  //logica para navegação da página
 
-  const handleLogin = () => {
-    navigate('/login');
-  }
 
 
   return (
@@ -108,7 +104,7 @@ const NavBar = () => {
           {userData ? (<div>{userData.name[0].toUpperCase()}</div>) :
             (<ButtonSVG
               svg={<><p>Entrar</p> <IoMdContact color='#fff' fontSize={27} title='Registrar-se' /> </>}
-              onClick={handleLogin}
+              onClick={() => navigate('/login')}
 
             />)}
         </div>
