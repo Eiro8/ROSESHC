@@ -66,6 +66,7 @@ export const login = async (req, res) => {
     if (!email || !password) {
         return res.json({ sucess: false, message: 'O Email e a Senha são Necessários!' })
     } try {
+
         const user = await userModel.findOne({ email });
         if (!user) {
             // faz uma comparação falsa de senha para manter tempo consistente
@@ -85,7 +86,10 @@ export const login = async (req, res) => {
             sameSite: process.env.NODE_ENV === 'production' ? 'none' : 'strict',
             maxAge: 7 * 24 * 60 * 60 * 1000
         });
-        return res.json({ success: true, message: 'Usuário logado com sucesso!' });
+        return res.json({
+            success: true,
+            message: 'Usuário logado com sucesso!'
+        });
 
     } catch (error) {
         console.log(error);
@@ -175,9 +179,11 @@ export const verifyEmail = async (req, res) => {
 //verifica se o usuario esta autenticado ou nao
 export const isAuthenticated = async (req, res) => {
     try {
+        console.log('logou, isAuthenticated')
         return res.json({ sucess: true });
     } catch (error) {
-        res.json({ success: false, message: 'UAI: ' + error.message });
+        console.log('nn logou isAuthenticated')
+        return res.json({ success: false, message: 'UAI: ' + error.message });
     }
 }
 // Reset de senha

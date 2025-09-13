@@ -20,6 +20,7 @@ export const getUserData = async (req, res) => {
             success: true,
             userData: {
                 name: user.name,
+                gmail: user.gmail,
                 isAccountVerified: user.isAccountVerified
             }
         });

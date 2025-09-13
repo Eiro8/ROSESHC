@@ -9,15 +9,15 @@ export const AppContextProvider = (props) => {
 
     const backendUrl = process.env.REACT_APP_BACKEND_URL;
     const [isLoggedin, setIsLoggedin] = useState(false);
-    const [userData, setUserData] = useState(false);
+    const [userData, setUserData] = useState(null);
 
 
     const getAuthState = async () => {
         try {
-            const {data} = await axios.get(backendUrl + '/api/auth/autenticado')
+            const {data} = await axios.get(backendUrl + '/api/auth/autenticado', {withCredentials:true})
             if(data.success){
                 setIsLoggedin(true)
-                getUserData();
+                await getUserData();
             }
 
 
@@ -28,8 +28,8 @@ export const AppContextProvider = (props) => {
     }
     const getUserData = async () => {
         try {
-            const { data } = await axios.get(backendUrl + '/api/user/data')
-            data.sucess ? setUserData(data.userData) : toast.error(data.message)
+            const { data } = await axios.get(backendUrl + '/api/user/data', {withCredentials:true})
+            data.success ? setUserData(data.userData) : toast.error(data.message)
 
         } catch (error) {
             toast.error(error.message || "Erro inesperado")
