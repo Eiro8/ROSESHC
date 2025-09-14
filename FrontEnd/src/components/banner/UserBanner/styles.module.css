@@ -1,7 +1,102 @@
-.userBanner{
-    max-width: 150px;
-    overflow-x: hidden;
+.userBanner {
+    display: flex;
+    align-items: center;
+    padding: 6px 10px;
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-md);
+    color: var(--color-text-primary);
+    font-family: var(--font-base, 'Inter', sans-serif);
+    transition: background 0.3s ease;
+    width: 120px;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    border: none;
 }
-.userName{
-    text-overflow: ellipsis;
+.userBanner:focus{
+    outline: none;
+}
+
+.userBanner:hover {
+    background: var(--color-bg-tertiary);
+    cursor: pointer;
+}
+
+.userBanner {
+    position: relative;
+    /* necessário pra borda animada */
+    overflow: hidden;
+    /* evita que o ::before vaze */
+}
+
+.userBanner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: var(--radius-md);
+    padding: 2px;
+    /* espessura da borda */
+    background: linear-gradient(90deg, var(--color-accent), var(--color-dark-3), var(--color-accent));
+    background-size: 200% 200%;
+    /* Compatibilidade: Firefox e padrão */
+    mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    /* Compatibilidade: Chrome, Safari, Edge */
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity .3s ease-in-out;
+    animation: border-move 3s linear infinite;
+}
+
+.userBanner:hover::before {
+    opacity: 1;
+}
+
+@keyframes border-move {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.userInfo {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.user_img_wrapper {
+    width: 32px;
+    height: 32px;
+    border-radius: var(--radius-full);
+    background: var(--color-accent);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transition: .4s ease-in-out;
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+
+.user_img {
+    color: var(--color-white);
+    transition: .4s ease-in-out;
+}
+
+.userName {
+    color: var(--color-text-primary);
 }
