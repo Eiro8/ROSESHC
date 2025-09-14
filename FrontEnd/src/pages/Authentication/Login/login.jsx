@@ -17,7 +17,7 @@ import 'react-toastify/dist/ReactToastify.css';
 const Login = () => {
     // usado para navegar entre paginas
     const navigate = useNavigate();
-    const { backendUrl, setIsLoggedin, getUserData, } = useContext(AppContent)
+    const { backendUrl, setIsLoggedin, getUserData,setUserData } = useContext(AppContent)
     const [state, setState] = useState('Sign Up');
 
     // consts dos user inputs
@@ -103,6 +103,7 @@ const Login = () => {
                 if (response.data.success) {
                     setIsLoggedin(true);
                     getUserData();
+                    setUserData(response.data.userData);
                     navigate('/');
                 } else {
                     toast.error(response.data.message);
