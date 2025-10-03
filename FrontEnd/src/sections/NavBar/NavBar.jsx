@@ -109,7 +109,6 @@ const NavBar = () => {
               onClick={() => navigate('/login')}
             />
           )}
-
           {userMenu && (
             <div className="navbar__user-menu">
               <h3 className="navbar__title">Configurações da conta</h3>
