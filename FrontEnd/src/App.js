@@ -6,6 +6,7 @@ import Home from './pages/Home/home.jsx';
 import Login from './pages/Authentication/Login/login.jsx';
 import EmailVerify from './pages/Authentication/emailVerify/emailVerify.jsx';
 import ResetPassword from './pages/Authentication/resetPassword/ResetPassword.jsx';
+import Builder from './pages/Builder/index.jsx';
 
 
 function App() {
@@ -27,6 +28,7 @@ function App() {
         <Route path='/login' element={<Login />} />
         <Route path='/verificação' element={<EmailVerify />} />
         <Route path='/trocar-senha' element={<ResetPassword />} />
+        <Route path='/builder' element={<Builder />} />
       </Routes>
     </div>
 
