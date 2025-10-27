@@ -43,7 +43,7 @@ const nome = 'joao';
           </div>
           <div className='app_header-buttons'>
             <LinkBtnPrimary link='#Comunidade' text={'Ver Comunidade'} />
-            <LinkBtnPrimary link='#Builder' text='Montar PC' />
+            <LinkBtnPrimary link='/builder' text='Montar PC' />
             <LinkBtnPrimary link='#Noticias' text='Ver Noticias' />
             <LinkBtnPrimary link='#Mercado' text='Mercado' />
           </div>
