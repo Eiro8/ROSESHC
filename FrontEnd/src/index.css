@@ -152,6 +152,12 @@
   --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
   --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.15);
   --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.2);
+
+
+  --padding-sm: 4px;
+  --padding-md: 8px;
+  --padding-lg: 12px;
+  --padding-xl: 24px;
 }
 
 /* isso daqui altera tudo pra ficar bem colado na tela toda sem borda */
@@ -173,6 +179,24 @@ body {
 
 a {
   color: unset;
+  text-decoration: none;
+}
+
+ul,
+li,
+a,
+input,
+label,
+form {
+  border: none;
+  text-decoration: none;
+  list-style-type: none;
+  padding: 0px;
+  margin: 0px;
+  margin-block-start: 0px;
+  padding-inline-start: 0px;
+  margin-block-end: 0px;
+  display: block;
   text-decoration: none;
 }
 
