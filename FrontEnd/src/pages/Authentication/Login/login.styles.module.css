@@ -1,8 +1,15 @@
-/* login.styles.module.css */
 .page{
     width: 100%;
+    flex: 0;
+}
+/* login.styles.module.css */
+.container{
     max-width: var(--breakpoint-xl);
-    justify-self: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    justify-items: center;
 }
 
 .companyName{
@@ -10,11 +17,10 @@
 }
 
 .wrapper {
-    height: 100vh;
+    height: 100%;
     display: grid;
     grid-template-columns: 50% 50%;
     width: 100%;
-    justify-content: center;
 }
 
 .bannerWrapper {
