@@ -29,8 +29,8 @@ app.use(cors({ origin: allowedOrigins, credentials: true }));
 app.get('/', (req, res) => res.send("API Funcionando"));
 
 app.get('/api/user/data', userAuth, getUserData);
-app.use('/api/auth', authRouter)
-app.use('/api/user', userRouter)
+app.use('/api/auth', authRouter);
+app.use('/api/user', userRouter);
 
 
 
