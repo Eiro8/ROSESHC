@@ -17,7 +17,7 @@ import 'react-toastify/dist/ReactToastify.css';
 const Login = () => {
     // usado para navegar entre paginas
     const navigate = useNavigate();
-    const { backendUrl, setIsLoggedin, getUserData,setUserData } = useContext(AppContent)
+    const { backendUrl, setIsLoggedin, getUserData, setUserData } = useContext(AppContent)
     const [state, setState] = useState('Sign Up');
 
     // consts dos user inputs
@@ -89,7 +89,7 @@ const Login = () => {
                 if (response.data.success) {
                     setIsLoggedin(true);
                     getUserData();
-                    
+
                     navigate('/');
                 } else {
                     toast.error(response.data.message);
@@ -126,132 +126,133 @@ const Login = () => {
     return (
         <div className={styles.page}>
             <NavBar />
-            <div className={styles.wrapper}>
+            <div className={styles.container}>
+                <div className={styles.wrapper}>
+                    <div className={styles.loginWrapper}>
 
-                <div className={styles.loginWrapper}>
-
-                    {/* titulo da pag e subtitl */}
-                    <h1> Entre na <span className={styles.companyName}>{siteConfig.Name}</span></h1>
-                    <h4 className={styles.title}>{state === 'Sign Up' ? 'Crie uma conta' : 'Entre em sua conta'} para prosseguir.</h4>
-                    <div className={styles.boxWrapper}>
-                        {state === 'Login' && (
-                            <div className={styles.auth}>
-                                <button>ENTRAR COM GOOGLE</button>
-                                <button>ENTRAR COM REDDIT</button>
-                            </div>
-                        )}
-
-                        {/* inputs do usuario login,senha,email */}
-                        <form className={styles.login} onSubmit={handleSubmit}>
-
-                            {/* Input do nome do usuario */}
-                            {state === 'Sign Up' && (
-                                <div className={styles.inputField}>
-                                    <IoMdContact size={25} />
-                                    <InputField
-                                        type="text"
-                                        name="nome"
-                                        placeholder="Digite seu nome de usuario"
-                                        value={name}
-                                        onChange={handleNameChange}
-                                        required
-                                    />
-
-                                    <ButtonSVG
-                                        svg={<IoMdClose />}
-                                        title={'Limpar campo de digitação de nome'}
-                                        onClick={() => (setName(''))}
-                                    />
-
+                        {/* titulo da pag e subtitl */}
+                        <h1> Entre na <span className={styles.companyName}>{siteConfig.Name}</span></h1>
+                        <h4 className={styles.title}>{state === 'Sign Up' ? 'Crie uma conta' : 'Entre em sua conta'} para prosseguir.</h4>
+                        <div className={styles.boxWrapper}>
+                            {state === 'Login' && (
+                                <div className={styles.auth}>
+                                    <button>ENTRAR COM GOOGLE</button>
+                                    <button>ENTRAR COM REDDIT</button>
                                 </div>
                             )}
-                            {/* Input email */}
-                            <div className={styles.inputField}>
-                                <MdEmail size={25} />
-                                <InputField
-                                    type="email"
-                                    placeholder="Digite seu email"
-                                    value={email}
-                                    onChange={(e) => setEmail(e.target.value)}
-                                    required
-                                />
-                                <ButtonSVG
-                                    svg={<IoMdClose />}
-                                    title={'Limpar campo de digitação de email'}
-                                    onClick={() => (setEmail(''))}
-                                />
-                            </div>
-                            {/* Input senha */}
-                            <div className={styles.inputField}>
-                                <RiLockPasswordLine size={25} />
-                                <InputField
-                                    type={showPassword ? 'text' : 'password'}
-                                    placeholder="Digite sua senha"
-                                    value={password}
-                                    onChange={(e) => setPassword(e.target.value)}
-                                    required
-                                />
-                                <ButtonSVG
-                                    svg={showPassword ? <IoMdEyeOff /> : <IoMdEye />}
-                                    title={showPassword ? "Esconder senha" : "Mostrar senha"}
-                                    onClick={() => setShowPassword(!showPassword)}
-                                />
-                            </div>
-                            {/* Input confirmação de senha */}
-                            {state === 'Sign Up' && (
+
+                            {/* inputs do usuario login,senha,email */}
+                            <form className={styles.login} onSubmit={handleSubmit}>
+
+                                {/* Input do nome do usuario */}
+                                {state === 'Sign Up' && (
+                                    <div className={styles.inputField}>
+                                        <IoMdContact size={25} />
+                                        <InputField
+                                            type="text"
+                                            name="nome"
+                                            placeholder="Digite seu nome de usuario"
+                                            value={name}
+                                            onChange={handleNameChange}
+                                            required
+                                        />
+
+                                        <ButtonSVG
+                                            svg={<IoMdClose />}
+                                            title={'Limpar campo de digitação de nome'}
+                                            onClick={() => (setName(''))}
+                                        />
+
+                                    </div>
+                                )}
+                                {/* Input email */}
+                                <div className={styles.inputField}>
+                                    <MdEmail size={25} />
+                                    <InputField
+                                        type="email"
+                                        placeholder="Digite seu email"
+                                        value={email}
+                                        onChange={(e) => setEmail(e.target.value)}
+                                        required
+                                    />
+                                    <ButtonSVG
+                                        svg={<IoMdClose />}
+                                        title={'Limpar campo de digitação de email'}
+                                        onClick={() => (setEmail(''))}
+                                    />
+                                </div>
+                                {/* Input senha */}
                                 <div className={styles.inputField}>
                                     <RiLockPasswordLine size={25} />
                                     <InputField
-                                        type={showConfirmationPassword ? 'text' : 'password'}
-                                        placeholder="confirme sua senha"
-                                        value={confirmationPassword}
-                                        onChange={(e) => setConfirmationPassword(e.target.value)}
+                                        type={showPassword ? 'text' : 'password'}
+                                        placeholder="Digite sua senha"
+                                        value={password}
+                                        onChange={(e) => setPassword(e.target.value)}
                                         required
                                     />
                                     <ButtonSVG
-                                        svg={showConfirmationPassword ? <IoMdEyeOff /> : <IoMdEye />}
-                                        title={showConfirmationPassword ? "Esconder senha" : "Mostrar senha"}
-                                        onClick={() => setShowConfirmationPassword(!showConfirmationPassword)}
+                                        svg={showPassword ? <IoMdEyeOff /> : <IoMdEye />}
+                                        title={showPassword ? "Esconder senha" : "Mostrar senha"}
+                                        onClick={() => setShowPassword(!showPassword)}
                                     />
-
                                 </div>
-                            )}
+                                {/* Input confirmação de senha */}
+                                {state === 'Sign Up' && (
+                                    <div className={styles.inputField}>
+                                        <RiLockPasswordLine size={25} />
+                                        <InputField
+                                            type={showConfirmationPassword ? 'text' : 'password'}
+                                            placeholder="confirme sua senha"
+                                            value={confirmationPassword}
+                                            onChange={(e) => setConfirmationPassword(e.target.value)}
+                                            required
+                                        />
+                                        <ButtonSVG
+                                            svg={showConfirmationPassword ? <IoMdEyeOff /> : <IoMdEye />}
+                                            title={showConfirmationPassword ? "Esconder senha" : "Mostrar senha"}
+                                            onClick={() => setShowConfirmationPassword(!showConfirmationPassword)}
+                                        />
 
-                            {/* Link Esqueceu a senha */}
-                            {state === 'Login' && (
-                                <div className={styles.forgotPassword} onClick={handleForgotPassword} tabIndex={0} role="button" onKeyDown={(e) => e.key === 'Enter' && handleForgotPassword()}>
-                                    Esqueceu a senha?
-                                </div>)}
-                            <Button variant='primary' type={'submit'} text={state === 'Sign Up' ? 'Criar' : 'Entrar'} />
+                                    </div>
+                                )}
+
+                                {/* Link Esqueceu a senha */}
+                                {state === 'Login' && (
+                                    <div className={styles.forgotPassword} onClick={handleForgotPassword} tabIndex={0} role="button" onKeyDown={(e) => e.key === 'Enter' && handleForgotPassword()}>
+                                        Esqueceu a senha?
+                                    </div>)}
+                                <Button variant='primary' type={'submit'} text={state === 'Sign Up' ? 'Criar' : 'Entrar'} />
 
 
-                        </form>
+                            </form>
 
-                        {/* texto de logar ou registrar */}
-                        <div className={styles.division} />
-                        {state === 'Sign Up' ?
-                            (<div className={styles.alert}>
-                                <p>Já tem uma conta? <span onClick={() => setState('Login')} className={styles.span}>
-                                    Entre!
-                                </span>
-                                </p>
-                            </div>)
-                            :
-                            (<div className={styles.alert}>
-                                <p>Ainda não tem uma conta?
-                                    <span onClick={() => setState('Sign Up')} className={styles.span}>
-                                        <> </>Crie uma!
+                            {/* texto de logar ou registrar */}
+                            <div className={styles.division} />
+                            {state === 'Sign Up' ?
+                                (<div className={styles.alert}>
+                                    <p>Já tem uma conta? <span onClick={() => setState('Login')} className={styles.span}>
+                                        Entre!
                                     </span>
-                                </p>
-                            </div>)
-                        }
+                                    </p>
+                                </div>)
+                                :
+                                (<div className={styles.alert}>
+                                    <p>Ainda não tem uma conta?
+                                        <span onClick={() => setState('Sign Up')} className={styles.span}>
+                                            <> </>Crie uma!
+                                        </span>
+                                    </p>
+                                </div>)
+                            }
+                        </div >
+
+
+                        {/* div bannerWrapper, contem banner que ainda nao tenho */}
+
                     </div >
-
-
-                    {/* div bannerWrapper, contem banner que ainda nao tenho */}
-
-                </div >
-                <div className={styles.bannerWrapper}>
+                    <div className={styles.bannerWrapper}>
+                    </div>
                 </div>
             </div>
         </div>
